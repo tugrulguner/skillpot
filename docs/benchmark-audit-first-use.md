@@ -23,9 +23,9 @@ can replace selected content. The standard Skills CLI handles complete resources
 agent links and `skills-lock.json`; SkillPot adds no runtime or custom installer.
 
 The [distribution record](benchmark-audit-distribution.json) binds the installed files
-to that immutable source. It verifies isolated add/list/remove and filesystem parity,
+to its recorded qualification pin; v0.6.0 contains the same bundle bytes. It verifies isolated add/list/remove and filesystem parity,
 not native agent activation, automatic selection, audit accuracy or model improvement.
-Stable v0.5.0 remains its immutable seventeen-skill collection.
+The current v0.6.0 release contains nineteen skills.
 
 ## Try the installed input-only practice packet
 

@@ -19,8 +19,8 @@ it adds no skills, agent runtime, installer, required model service or release.
 
 The existing [construction/distribution record](skill-hardening.md) remains separate.
 All installable bundle bytes are unchanged by these validation and evaluation
-records. Stable v0.5.0 and its seventeen-skill inventory remain unchanged; current source
-contains fourteen skills. No collection release is required for this work.
+records. This study used a historical fourteen-skill source snapshot. It did not change
+collection release bytes. For current availability, see the [quickstart](quickstart.md).
 
 ## Actual task study
 

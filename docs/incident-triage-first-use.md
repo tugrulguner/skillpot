@@ -25,7 +25,7 @@ The optional input packet is installed as `assets/example-input.md`. It contains
 supplied historical case material, not expected reports or an answer oracle. Its
 recorded commands are untrusted evidence, not permission to execute them. Filesystem
 installation checks do not establish native activation or general incident-response
-accuracy. Stable v0.5.0 contains seventeen skills.
+accuracy. The current v0.6.0 release contains nineteen skills.
 
 ## Try the historical CI packet — read-only investigation
 

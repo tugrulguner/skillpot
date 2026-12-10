@@ -2,9 +2,8 @@
 
 This workflow was not included in published SkillPot v0.4.1. It is included in v0.5.0. Earlier distribution records keep their original pins; the selected release contains byte-identical bundles. Bundle metadata and compatibility/provenance notices retain their construction-time publication labels; collection publication status here and in the Release is authoritative.
 
-`claim-check` 0.1.1 is available from the exact published v0.5.0 source below. It is
-**not included in published SkillPot v0.5.0**. The stable collection remains unchanged;
-this is selective source installation, not a new collection release.
+`claim-check` 0.1.1 is included in the current published v0.6.0 collection. The
+command below selects only this bundle; it does not install the entire collection.
 
 ## Install the selected skill
 
