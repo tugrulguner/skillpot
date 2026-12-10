@@ -116,7 +116,7 @@ class PerformanceInvestigationBundleTests(unittest.TestCase):
         self.assertEqual(entry["source"], "tugrulguner/skillpot")
         self.assertEqual(entry["skillPath"], "skills/performance-investigation/SKILL.md")
         guide = (ROOT / "docs/performance-investigation-first-use.md").read_text()
-        self.assertIn("tree/" + pin + " --skill performance-investigation", guide)
+        self.assertIn("tree/v0.6.0 --skill performance-investigation", guide)
         self.assertNotIn("SOURCE_PIN_PENDING", guide)
         self.assertNotIn("tree/v0.5.0 --skill performance-investigation", guide)
         self.assertNotIn("/Users/", json.dumps(record))

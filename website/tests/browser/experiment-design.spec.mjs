@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 for (const width of [1280, 390]) {
-  test(`experiment-design source-only discovery and keyboard navigation ${width}`, async ({ page }, testInfo) => {
+  test(`experiment-design published discovery and keyboard navigation ${width}`, async ({ page }, testInfo) => {
     await page.setViewportSize({ width, height: 900 });
     await page.goto('/catalogue/');
     await expect(page.getByRole('heading', { name: 'Experiment design — published in v0.5.0', exact: true })).toBeVisible();

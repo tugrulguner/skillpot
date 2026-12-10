@@ -12,7 +12,7 @@ prioritized next checks. It does not silently diagnose with certainty or fix a s
 With Node.js 22.20+ and Git, run in an owned project:
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/044213fd00343e94b4d389c3ca2c0f2909feb79f --skill incident-triage
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill incident-triage
 ```
 
 Select your agent, or append `--agent claude-code`, `--agent cursor`, `--agent codex`

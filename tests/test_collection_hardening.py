@@ -49,7 +49,7 @@ class CollectionHardeningTests(unittest.TestCase):
                     self.assertIs(row[field], True, field)
 
     def test_reader_facing_current_source_defaults_select_the_verified_bytes(self):
-        expected = "npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/" + "044213fd00343e94b4d389c3ca2c0f2909feb79f" + " --skill claim-check"
+        expected = "npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill claim-check"
         for relative in ("website/src/content/docs/index.mdx", "catalog/README.md", "website/public/llms.txt"):
             with self.subTest(path=relative):
                 self.assertIn(expected, (ROOT / relative).read_text())

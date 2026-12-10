@@ -87,7 +87,7 @@ class InvariantAuditBundleTests(unittest.TestCase):
         self.assertEqual(entry["source"], "tugrulguner/skillpot")
         self.assertEqual(entry["skillPath"], "skills/invariant-audit/SKILL.md")
         guide = (ROOT / "docs/invariant-audit-first-use.md").read_text()
-        self.assertIn("tree/" + pin + " --skill invariant-audit", guide)
+        self.assertIn("tree/v0.6.0 --skill invariant-audit", guide)
         self.assertNotIn("SOURCE_PIN_PENDING", guide)
         self.assertNotIn("tree/v0.5.0 --skill invariant-audit", guide)
         self.assertNotIn("/Users/", json.dumps(record))

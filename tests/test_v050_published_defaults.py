@@ -40,16 +40,15 @@ class V050PublicationTests(unittest.TestCase):
         self.assertEqual(count, 113)
         self.assertEqual(summary["bundle_files"], count)
 
-    def test_all_active_first_use_selections_use_the_published_revision(self):
+    def test_all_active_first_use_selections_use_the_current_published_tag(self):
         for name in ("claim-check", "change-impact", "bug-repro", "incident-triage",
-                     "benchmark-audit", "experiment-design", "verification-loop"):
+                     "benchmark-audit", "experiment-design", "verification-loop",
+                     "invariant-audit", "performance-investigation"):
             text = (ROOT / "docs" / (name + "-first-use.md")).read_text()
             command = re.search(r"```sh\n([^\n]+)\n```", text)
             self.assertIsNotNone(command)
             assert command is not None
-            self.assertEqual(command[1], "npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/"
-                             + COMMIT + " --skill " + name)
-            self.assertIn("construction-time publication labels", text)
+            self.assertEqual(command[1], "npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill " + name)
 
     def test_active_discovery_and_historical_release_counts_do_not_conflict(self):
         discovery = (ROOT / "website/public/llms.txt").read_text()

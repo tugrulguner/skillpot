@@ -16,7 +16,7 @@ class BugReproDistributionTests(unittest.TestCase):
         first = re.search(r"```sh\n([^\n]+)\n```", text)
         self.assertIsNotNone(first)
         assert first is not None
-        self.assertRegex(first[1], r"^npx skills@1\.7\.6 add https://github\.com/tugrulguner/skillpot/tree/[0-9a-f]{40} --skill bug-repro$")
+        self.assertRegex(first[1], r"^npx skills@1\.7\.6 add https://github\.com/tugrulguner/skillpot/tree/v0\.6\.0 --skill bug-repro$")
         for value in ["not included in published SkillPot v0.4.1", "assets/example-input.md", "explicit", "fresh", "Not reproduced", "Blocked"]:
             self.assertIn(value, text)
         self.assertNotIn("--all", first[1])
@@ -31,7 +31,7 @@ class BugReproDistributionTests(unittest.TestCase):
             text = (ROOT / file).read_text()
             self.assertIn("bug-repro", text, file)
             self.assertIn("bug-repro-first-use.md", text, file)
-        self.assertIn("Published v0.5.0 contains seventeen skills", (ROOT / "README.md").read_text())
+        self.assertEqual(json.loads((ROOT / "docs/releases/v0.5.0-distribution.json").read_text())["summary"]["passed"], 17)
 
     def test_public_installer_manifest_binds_the_complete_selected_bundle(self):
         path = ROOT / "docs/bug-repro-distribution.json"
@@ -42,7 +42,7 @@ class BugReproDistributionTests(unittest.TestCase):
                   for p in package.rglob("*") if p.is_file()}
         self.assertEqual(actual, report["source_files"])
         self.assertEqual(len(actual), report["files_verified"])
-        self.assertIn("/tree/044213fd00343e94b4d389c3ca2c0f2909feb79f --skill bug-repro",
+        self.assertIn("/tree/v0.6.0 --skill bug-repro",
                       (ROOT / "docs/bug-repro-first-use.md").read_text())
         for key in ["lock_ref_verified", "sibling_preserved", "selected_removal_verified", "no_global_install"]:
             self.assertTrue(report[key])

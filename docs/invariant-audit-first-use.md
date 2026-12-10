@@ -1,13 +1,13 @@
 # Invariant-audit: current-source first use
 
-`invariant-audit` 0.1.0 is an original source-only workflow, not part of the published SkillPot v0.5.0 collection. Stable v0.5.0 remains pinned at `044213fd00343e94b4d389c3ca2c0f2909feb79f` with seventeen skills. This workflow is not included there, is not an automatic update, and does not change existing installations. Its authored proposal and example remain historical design material; the implementation bundle and this guide are current-source discovery.
+`invariant-audit` 0.1.0 is included in the published SkillPot v0.6.0 collection of nineteen skills. Its authored proposal and example remain design material; the implementation bundle and this guide describe the published workflow.
 
 ## Install only this bundle
 
 Use the immutable source revision containing this complete bundle. Do not substitute a moving branch or the older stable release:
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/81eddb5bf8c8a0d7e667033af98a546ff6a516cc --skill invariant-audit
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill invariant-audit
 ```
 
 Node.js 22.20+ and Git are required. The standard Skills CLI installs only the selected complete bundle; inspect existing destinations and preserve edits before confirming because an installer may replace selected content. Existing installations are not updated automatically. Installation grants no task authority.

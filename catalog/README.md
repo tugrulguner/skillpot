@@ -52,7 +52,7 @@ source and is included in published v0.5.0. It is one of seventeen bundles. Use 
 skill from the exact reviewed source revision:
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/044213fd00343e94b4d389c3ca2c0f2909feb79f --skill claim-check
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill claim-check
 ```
 
 See the [claim-check first-use guide](../docs/claim-check-first-use.md), with a
@@ -158,7 +158,7 @@ examples. It is one of seventeen bundles included in published v0.5.0; current s
 See the [first-use guide](../docs/verification-loop-first-use.md). Source checks do not
 establish native activation or task efficacy.
 
-## Invariant-audit — current source only
+## Invariant-audit — published in v0.6.0
 
 The original [invariant-audit](../skills/invariant-audit/SKILL.md) 0.1.0 bundle reviews
 one named technical guarantee against bounded source and observations, producing
@@ -166,15 +166,15 @@ one named technical guarantee against bounded source and observations, producing
 counterexamples, proposed negative tests and a permission-aware handoff. Inspection-first;
 use existing bounded execution permission only after inspecting exact commands and effects,
 otherwise propose the smallest next check. It is not formal proof, broad security
-certification or an automatic update. It is not included in published v0.5.0's seventeen
-skills; existing stable defaults and installations remain unchanged. The separately pinned
+certification or an automatic update. It is included in published v0.6.0. Existing
+installations are not automatically updated. The separately pinned
 nine-file bundle passed isolated installation, source/installed hashes, exact lock, listing,
 selected removal and sibling-preservation checks. See the
 [invariant-audit first-use guide](../docs/invariant-audit-first-use.md) and
 [distribution record](../docs/invariant-audit-distribution.json). These are filesystem
 checks, not native activation or task-efficacy evidence.
 
-## Performance-investigation — current source only
+## Performance-investigation — published in v0.6.0
 
 The original [performance-investigation](../skills/performance-investigation/SKILL.md)
 0.1.0 workflow investigates one measured symptom, producing seven-section
@@ -182,8 +182,7 @@ The original [performance-investigation](../skills/performance-investigation/SKI
 unresolved findings, and a prioritized permission-aware handoff. It is distinct from
 benchmark-audit: it diagnoses a bottleneck rather than auditing whether a performance
 claim is supported. Inspection-first; diagnostic execution requires bounded authority and does not authorize optimization or target edits.
-Current source only, not included in stable v0.5.0's seventeen skills, and not an
-automatic update. Its separately pinned eleven-file bundle passed isolated installation, hash, source-lock, listing, selected-removal and sibling-preservation checks. See the [first-use guide](../docs/performance-investigation-first-use.md) and [distribution record](../docs/performance-investigation-distribution.json). Filesystem qualification is not native activation or task-efficacy evidence.
+Included in published v0.6.0; existing installations are not automatically updated. Its separately pinned eleven-file bundle passed isolated installation, hash, source-lock, listing, selected-removal and sibling-preservation checks. See the [first-use guide](../docs/performance-investigation-first-use.md) and [distribution record](../docs/performance-investigation-distribution.json). Filesystem qualification is not native activation or task-efficacy evidence.
 
 ## Selective installation
 
@@ -223,7 +222,7 @@ changed consumer guides and three unchanged imported guides. The refreshed sourc
 packages are included in published SkillPot v0.3.0; v0.2.0 retains its older
 snapshots. Published v0.4.0 added the two original workflows; v0.4.1 distributed bounded
 corrections to those workflows. v0.5.0 retains those corrections and adds seven workflows.
-The stable quickstart selects v0.5.0. Each package distinguishes published upstream
+The stable quickstart selects v0.6.0. Each package distinguishes published upstream
 features from newer-main-only instructions. Historical examples remain at their
 original pins rather than becoming fresh execution evidence.
 

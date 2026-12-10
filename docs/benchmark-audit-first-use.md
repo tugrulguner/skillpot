@@ -13,7 +13,7 @@ artifacts, diagnose causes or authorize promotion/publication.
 With Node.js 22.20+ and Git, run from an owned project:
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/044213fd00343e94b4d389c3ca2c0f2909feb79f --skill benchmark-audit
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill benchmark-audit
 ```
 
 Choose your agent, or append `--agent claude-code`, `--agent cursor`, `--agent codex`

@@ -9,7 +9,7 @@ This workflow was absent from published SkillPot v0.4.1. It is included in v0.5.
 Install the complete selected bundle from this verified immutable source commit. Do not use a stable collection tag that predates this skill.
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/044213fd00343e94b4d389c3ca2c0f2909feb79f --skill experiment-design
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill experiment-design
 ```
 
 Node.js 22.20+ and Git are required. Select a host explicitly if desired; installation is project-local unless global scope is deliberately chosen. Inspect an existing destination before confirming replacement: the ecosystem installer may overwrite local edits. This differs from the report-directory exclusive-create rule. The selected bundle includes SKILL.md, provenance, compatibility, report template, checklist and input-only practice; it excludes the accepted retrospective report and its oracle. No model, client, experiment, benchmark or dependency is run/installed.

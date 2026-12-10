@@ -1,13 +1,13 @@
 # Performance-investigation: current-source first use
 
-`performance-investigation` 0.1.0 diagnoses one measured symptom into an evidence-linked `investigation.md`, with competing explanations and the smallest useful next check. It is source-only, not included in stable SkillPot v0.5.0's seventeen skills. Existing installations are not automatically updated.
+`performance-investigation` 0.1.0 diagnoses one measured symptom into an evidence-linked `investigation.md`, with competing explanations and the smallest useful next check. It is included in published SkillPot v0.6.0. Existing installations are not automatically updated.
 
 ## Install only this bundle
 
 With Node.js 22.20+ and Git, run in the project where you use your agent:
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/ca4246d4c2eabdb22da5d75af7adafbc230d06c2 --skill performance-investigation
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill performance-investigation
 ```
 
 This immutable source pin contains the complete eleven-file bundle. Do not substitute v0.5.0, which lacks this skill. Select your agent in the installer; installation is project-local by default. Inspect existing destinations and preserve local edits before confirming an update: the installer may replace selected content. Installation grants no task authority. The eleven-file bundle passed isolated selected installation, Git/installed hash parity, exact source lock, listing, selected removal and sibling-preservation checks. See the [public distribution record](performance-investigation-distribution.json). These are filesystem checks, not native activation or task-efficacy evidence.

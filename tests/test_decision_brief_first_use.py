@@ -117,9 +117,9 @@ class DecisionBriefFirstUseTests(unittest.TestCase):
 
     def test_pin_prompt_and_release_boundaries_are_explicit(self):
         text = (ROOT / "docs/quickstart.md").read_text()
-        self.assertIn("git -C skillpot-decision-source checkout --detach 044213fd00343e94b4d389c3ca2c0f2909feb79f", text)
-        self.assertIn("044213fd00343e94b4d389c3ca2c0f2909feb79f", text)
-        self.assertIn("included in published v0.5.0", text)
+        self.assertIn("git -C skillpot-decision-source checkout --detach 98475fb636a31c562adc2ef4071cdaf8df61ec35", text)
+        self.assertIn("tree/v0.6.0 --skill decision-brief", text)
+        self.assertIn("included in published v0.6.0", text)
         self.assertIn("decision-brief-example/task.md", text)
         self.assertIn("decision-brief-example/sources.json", text)
         self.assertIn("decision-brief-output/brief.md", text)

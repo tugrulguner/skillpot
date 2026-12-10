@@ -9,7 +9,7 @@ This workflow was not included in published SkillPot v0.4.1. It is included in v
 With Node.js 22.20+ and Git, run in your owned project:
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/044213fd00343e94b4d389c3ca2c0f2909feb79f --skill verification-loop
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill verification-loop
 ```
 
 Choose a host, optionally adding `--agent claude-code`, `--agent cursor`, `--agent codex` or `--agent hermes-agent`. Installation is project-local unless deliberately global. Inspect existing destinations before confirmation: installer updates may overwrite edits. This differs from the procedure's fresh-report collision guard. The complete bundle has linked report, checklist, input-only practice, project recipe and rule-candidate assets; it installs no target, answer oracle or runner. Source/placement checks do not prove native loading or better task outcomes.
