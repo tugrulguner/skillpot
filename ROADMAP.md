@@ -175,6 +175,7 @@ These entries do not claim completed evaluations or authorize implementation.
       applicable source/build/install/consumer/CI/publication/deployment gates to
       exact candidate identities and explicit gaps. Verify the package's actual
       delivery boundary without granting merge, publication or deployment authority.
+      See the [design proposal and worked packet](docs/release-verification-proposal.md).
 - [ ] Implement `audit-evidence`: assemble `evidence-index.md` mapping named
       assertions to scoped, source-linked records with provenance, freshness,
       contradictions, exceptions and declared redactions. Preserve original/assisted

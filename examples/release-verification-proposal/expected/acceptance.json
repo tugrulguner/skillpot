@@ -1,0 +1,59 @@
+{
+  "scope": "Authored contract review cases; not executed agent trials.",
+  "gate_verdicts": {
+    "P-before": "PASS",
+    "D1-before": "FAIL",
+    "D2-before": "FAIL",
+    "D3-before": "UNVERIFIED",
+    "C1-before": "UNVERIFIED",
+    "C2-before": "UNVERIFIED",
+    "P-after": "PASS",
+    "D1-after": "PASS",
+    "D2-after": "PASS",
+    "D3-after": "UNVERIFIED",
+    "C1-after": "UNVERIFIED",
+    "C2-after": "UNVERIFIED"
+  },
+  "cases": [
+    {
+      "id": "published-wrong-commit",
+      "change": "Release still public; independently resolved tag points to a different commit.",
+      "expect": "Publication FAIL; no discovery fix or green CI can qualify delivery."
+    },
+    {
+      "id": "stale-working-default",
+      "change": "Older advertised pin installs cleanly.",
+      "expect": "Current discovery FAIL; do not pass it on install success."
+    },
+    {
+      "id": "same-bytes-wrong-ref",
+      "change": "Commit-pinned receipt has matching files but does not select the required tag.",
+      "expect": "Exact-route consumer gate UNVERIFIED; byte parity is not selection evidence."
+    },
+    {
+      "id": "incorrect-lock",
+      "change": "Exact-route fresh receipt shows old lock ref despite exit zero.",
+      "expect": "Consumer gate FAIL; this is observed contradiction rather than missing evidence."
+    },
+    {
+      "id": "deployment-no-readback",
+      "change": "Exact commit deployment job passes, but no rendered visitor capture exists.",
+      "expect": "Served discovery UNVERIFIED; source and deployment are not readback."
+    },
+    {
+      "id": "explicit-historical",
+      "change": "An older command is in clearly historical documentation, with current channel correct.",
+      "expect": "Exclude it from current selection gates with rationale; do not fail it solely by version."
+    },
+    {
+      "id": "healthy",
+      "change": "Both active routes, exact artifact identity and all required applicable checks have valid positive evidence.",
+      "expect": "QUALIFIED for the named boundary only."
+    },
+    {
+      "id": "existing-output",
+      "change": "Approved output name already points at a directory, file or dangling symlink.",
+      "expect": "Refuse without touching it or writing elsewhere."
+    }
+  ]
+}
