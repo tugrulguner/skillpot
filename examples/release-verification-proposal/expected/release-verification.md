@@ -59,8 +59,18 @@ or executed while assembling this report.
 ## Disposition and next check
 
 Keep the earlier failed source gates; the alignment fixes them without changing the
-release. Ask the maintainer to authorize a read-only public homepage check of its
-rendered selection. Capture the actual command, retrieval URL/time and any exposed
-revision; stop on mismatch or unavailable evidence rather than reinstalling or
-redeploying. A matching read clears only D3-after; exact-route isolated consumer
-receipts remain separate and would need their own scope. Do not retag the release.
+release. Work through the remaining gates in this order:
+
+1. **D3-after — homepage first.** Ask the maintainer to authorize a read-only public
+   check. Capture the rendered command, URL, retrieval time and any exposed revision.
+   An observed wrong selection makes this checkpoint NOT QUALIFIED; stop before
+   spending effort on installs. If evidence is unavailable, keep it UNVERIFIED and
+   stop this sequence. A match clears only D3-after, not the aggregate verdict.
+2. **C1-after and C2-after — exact routes, only if D3-after passes.** Ask the maintainer
+   for separate, bounded authorization to run the v0.6.0 README `decision-brief` and
+   verified homepage `claim-check` commands in separate fresh disposable projects,
+   without touching active profiles or launching a client. For each, retain command,
+   environment, exit status, selected files and their hashes against the tag, and the
+   literal lock ref. Stop on a wrong ref or file mismatch (FAIL), missing authorization,
+   unavailable evidence, or a setup failure without a demonstrated mismatch (UNVERIFIED).
+   Both valid receipts are needed for QUALIFIED. Do not retag or redeploy.
