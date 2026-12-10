@@ -17,6 +17,8 @@ Published v0.6.0 contains nineteen skills, including all previously published wo
 
 - [Release-verification source-only first use](https://github.com/tugrulguner/skillpot/blob/main/docs/release-verification-first-use.md): verifies publication, discovery and consumer results in release-verification.md. Not in v0.6.0; use the separately pinned guide.
 
+- [Audit-evidence source-only first use](https://github.com/tugrulguner/skillpot/blob/main/docs/audit-evidence-first-use.md): maps assertions to records in evidence-index.md. Not in v0.6.0; use the separately pinned guide.
+
 ## Learn and maintain
 - [Authoring contract overview](https://skillpot.modepot.io/authoring/)
 - [Provenance and refresh](https://skillpot.modepot.io/provenance-refresh/)

@@ -1,6 +1,6 @@
 # Proposal: audit-evidence
 
-**Proposal only.** Turn a named assertion list and a bounded record packet into an evidence index another reviewer can navigate. The product is a traceable map of what each record says, what proposition it bears on, and where the record stops. It is not a certification, formal finding, or ship decision. Unlike `claim-check`, do not assess overall truth or rewrite claims; unlike `release-verification`, do not choose or clear delivery gates.
+**Historical design record.** The [source-only implementation](audit-evidence-first-use.md) is tracked separately. Turn a named assertion list and a bounded record packet into an evidence index another reviewer can navigate. The product is a traceable map of what each record says, what proposition it bears on, and where the record stops. It is not a certification, formal finding, or ship decision. Unlike `claim-check`, do not assess overall truth or rewrite claims; unlike `release-verification`, do not choose or clear delivery gates.
 
 ## Inputs and authority
 

@@ -97,6 +97,8 @@ instructions grants no additional authority.
 
 ## Choose a workflow
 
+[Audit-evidence](docs/audit-evidence-first-use.md) maps assertions to records, provenance and limits. It is available from a separate pinned source commit, not the v0.6.0 collection.
+
 [Release-verification](docs/release-verification-first-use.md) is available from a separate pinned source commit, not the v0.6.0 collection. It checks publication, discovery and consumer delivery without granting release authority.
 
 Published v0.6.0 contains nineteen skills, including `decision-brief`,

@@ -177,11 +177,12 @@ These entries do not claim completed evaluations or authorize implementation.
       delivery boundary without granting merge, publication or deployment authority.
       See the [design proposal and worked packet](docs/release-verification-proposal.md)
       and [pinned first use](docs/release-verification-first-use.md).
-- [ ] Implement `audit-evidence`: assemble `evidence-index.md` mapping named
+- [x] Implement `audit-evidence` 0.1.0 (source only): assemble `evidence-index.md` mapping named
       assertions to scoped, source-linked records with provenance, freshness,
       contradictions, exceptions and declared redactions. Preserve original/assisted
       distinctions; indexing evidence does not establish the underlying claim.
-      See the [design proposal and worked index](docs/audit-evidence-proposal.md).
+      See the [design proposal and worked index](docs/audit-evidence-proposal.md) and
+      [pinned first use](docs/audit-evidence-first-use.md).
 - [ ] Implement `architecture-planning`: turn project goals, current code, public
       contracts and constraints into an evidence-linked architecture plan covering
       component responsibilities, data flow, dependencies, alternatives/trade-offs,
