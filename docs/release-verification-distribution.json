@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "source_commit": "b341d6aff2c1a68d079e3cd3cc5e06d39764ff05",
+  "selection_ref": "b341d6aff2c1a68d079e3cd3cc5e06d39764ff05",
+  "skill": "release-verification",
+  "node": "v22.23.4",
+  "installer": "skills@1.7.6",
+  "agent": "codex",
+  "commands": [
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "add",
+      "https://github.com/tugrulguner/skillpot/tree/b341d6aff2c1a68d079e3cd3cc5e06d39764ff05",
+      "--skill",
+      "release-verification",
+      "--agent",
+      "codex",
+      "--yes"
+    ],
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "list",
+      "--json"
+    ],
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "remove",
+      "release-verification",
+      "--agent",
+      "codex",
+      "--yes"
+    ]
+  ],
+  "placement": {
+    ".agents/skills/release-verification": "copy"
+  },
+  "lock": {
+    "source": "tugrulguner/skillpot",
+    "ref": "b341d6aff2c1a68d079e3cd3cc5e06d39764ff05",
+    "sourceType": "github",
+    "skillPath": "skills/release-verification/SKILL.md",
+    "computedHash": "badd8c93b36fe7901545bf8a0f5de48f67d0f441c59da19f55a365ef6bff1d2e"
+  },
+  "listed_names": [
+    "release-verification"
+  ],
+  "list_scope": "project",
+  "selected_removal": true,
+  "lock_cleanup": true,
+  "sibling_preserved": true,
+  "files": {
+    "SKILL.md": {
+      "source_sha256": "2fc9e682a31807ee73d2c97be032777562ccd0e771582bb91e2c89934ef2683c",
+      "installed_sha256": "2fc9e682a31807ee73d2c97be032777562ccd0e771582bb91e2c89934ef2683c"
+    },
+    "assets/checklist.md": {
+      "source_sha256": "1eac398a9af73a7d418d4ab88f7abee120898c74bf8b83ec022b8ec495769b11",
+      "installed_sha256": "1eac398a9af73a7d418d4ab88f7abee120898c74bf8b83ec022b8ec495769b11"
+    },
+    "assets/practice/README.md": {
+      "source_sha256": "af3e29fcd9aa2a1d2734df1017fdb3b7597962a316596b604e3660f7a4a0354d",
+      "installed_sha256": "af3e29fcd9aa2a1d2734df1017fdb3b7597962a316596b604e3660f7a4a0354d"
+    },
+    "assets/practice/request.md": {
+      "source_sha256": "ef0e62aa6607606a1d03e657a33bd397725390d137a5443ecd9c6ebd1437dc84",
+      "installed_sha256": "ef0e62aa6607606a1d03e657a33bd397725390d137a5443ecd9c6ebd1437dc84"
+    },
+    "assets/practice/sources/observations.json": {
+      "source_sha256": "1efa5b8f89c60f85d8fce6c51670f6641461d69e4064bca08de86c87f7e90946",
+      "installed_sha256": "1efa5b8f89c60f85d8fce6c51670f6641461d69e4064bca08de86c87f7e90946"
+    },
+    "assets/report-template.md": {
+      "source_sha256": "c31c860f24ef1386e280e4bee079bdc59d08a19896f3ef7614655156f4cf8eec",
+      "installed_sha256": "c31c860f24ef1386e280e4bee079bdc59d08a19896f3ef7614655156f4cf8eec"
+    },
+    "compatibility.md": {
+      "source_sha256": "36be7884b3dd8bed8f95e6d8a0e462ca600fbeb392eda7fe2b4cd7dacb80aae6",
+      "installed_sha256": "36be7884b3dd8bed8f95e6d8a0e462ca600fbeb392eda7fe2b4cd7dacb80aae6"
+    },
+    "provenance.md": {
+      "source_sha256": "252a8ca007481d81c2947db0c3c70c74ab12f5eb76b5c0d4188c9b38c6b52a42",
+      "installed_sha256": "252a8ca007481d81c2947db0c3c70c74ab12f5eb76b5c0d4188c9b38c6b52a42"
+    }
+  },
+  "scope": "Public immutable source; project-local filesystem distribution only. No native activation, task evaluation, or new collection release."
+}

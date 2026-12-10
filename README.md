@@ -97,6 +97,8 @@ instructions grants no additional authority.
 
 ## Choose a workflow
 
+[Release-verification](docs/release-verification-first-use.md) is available from a separate pinned source commit, not the v0.6.0 collection. It checks publication, discovery and consumer delivery without granting release authority.
+
 Published v0.6.0 contains nineteen skills, including `decision-brief`,
 `document-actions`, `invariant-audit`, and `performance-investigation`. Existing
 installations are not automatically updated. The bundles retain their construction-time publication labels so their bytes match the immutable release; collection availability is recorded here and in the Release. The original `verification-loop` 0.2.0 bundle runs
