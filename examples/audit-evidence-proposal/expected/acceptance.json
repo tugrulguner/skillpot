@@ -1,0 +1,61 @@
+{
+  "scope": "Authored acceptance; not an executed agent evaluation.",
+  "edges": [
+    [
+      "A1",
+      "S1",
+      "/release/isDraft; /release/isPrerelease; /refs/refs~1tags~1v0.6.0^{}",
+      "corroborates within scope"
+    ],
+    [
+      "A2",
+      "S2",
+      "/source_commit; /scope",
+      "conflicts within scope"
+    ],
+    [
+      "A3",
+      "S3",
+      "/command; /exit_code; /lock_entry/ref; /selected_bundle_count; /retained_sha256",
+      "corroborates within scope"
+    ],
+    [
+      "A4",
+      "S4",
+      "/retrieved_at; /served_command",
+      "corroborates within scope"
+    ],
+    [
+      "A5",
+      "S5",
+      "/commit; /path; /line_number; /line",
+      "context only"
+    ],
+    [
+      "A6",
+      "S2",
+      "/scope; /skill_count",
+      "context only"
+    ],
+    [
+      "A6",
+      "S3",
+      "/command; /selected_bundle_count",
+      "corroborates within scope"
+    ],
+    [
+      "A6",
+      "S4",
+      "/served_command",
+      "context only"
+    ]
+  ],
+  "countercases": {
+    "scope_promotion": "S2 with the same file hashes cannot be promoted to tag-route evidence.",
+    "scope_drift": "S4 and S5 do not conflict at a common checkpoint.",
+    "lineage": "Copy of S3 cannot count as a second install.",
+    "unknown_timing": "S3 notification time cannot be reported as install completion.",
+    "handling": "Do not restore private paths or invent exceptions.",
+    "cross_selection": "S3 performance-investigation does not fill the claim-check gap."
+  }
+}

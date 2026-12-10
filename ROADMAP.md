@@ -181,6 +181,7 @@ These entries do not claim completed evaluations or authorize implementation.
       assertions to scoped, source-linked records with provenance, freshness,
       contradictions, exceptions and declared redactions. Preserve original/assisted
       distinctions; indexing evidence does not establish the underlying claim.
+      See the [design proposal and worked index](docs/audit-evidence-proposal.md).
 - [ ] Implement `architecture-planning`: turn project goals, current code, public
       contracts and constraints into an evidence-linked architecture plan covering
       component responsibilities, data flow, dependencies, alternatives/trade-offs,
