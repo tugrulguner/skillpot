@@ -11,7 +11,7 @@ test('released decision workflow uses current defaults and preserves its release
   const body = page.locator('.sl-markdown-content');
   await expect(body).toContainText('Published v0.6.0 contains nineteen skills');
   await expect(body).not.toContainText('reviewed, unreleased');
-  await expect(body).toContainText('version 0.1.1 in v0.5.0');
+  await expect(body).toContainText('version 0.1.1 in v0.6.0');
   await expect(body.getByRole('link', { name: 'decision-brief', exact: true })).toHaveAttribute('href', 'https://github.com/tugrulguner/skillpot/blob/main/skills/decision-brief/SKILL.md');
   for (const width of [1280, 390]) {
     await page.setViewportSize({ width, height: 900 });
