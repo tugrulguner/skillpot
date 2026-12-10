@@ -1,0 +1,89 @@
+{
+  "S1": {
+    "kind": "public release metadata and Git refs readback",
+    "release": {
+      "isDraft": false,
+      "isPrerelease": false,
+      "publishedAt": "2026-11-24T02:15:01Z",
+      "tagName": "v0.6.0",
+      "url": "https://github.com/tugrulguner/skillpot/releases/tag/v0.6.0"
+    },
+    "refs": {
+      "refs/tags/v0.6.0": "7a776df3e751b384789738e8d2478f846de7b5be",
+      "refs/tags/v0.6.0^{}": "98475fb636a31c562adc2ef4071cdaf8df61ec35"
+    },
+    "collected_date_utc": "2026-12-10"
+  },
+  "S2": {
+    "kind": "projection of published preparation receipt",
+    "url": "https://github.com/tugrulguner/skillpot/blob/98475fb636a31c562adc2ef4071cdaf8df61ec35/docs/releases/v0.6.0-distribution.json",
+    "full_record_sha256": "315e846f45c9f84e6e61cfc3a5756365f4c9d02243c2ba31df5ca2eff8d38716",
+    "source_commit": "d91297f4d388a5c98a069e70dc3d7e7ea752479f",
+    "scope": "19 isolated selected filesystem installations; exact Git/source/installed bytes, lock/list/removal/sibling preservation. No agent/native-client/model tasks, benchmarks or efficacy claim. Preparation baseline, not a published v0.6.0 tag.",
+    "bundle_files": 133,
+    "skill_count": 19
+  },
+  "S3": {
+    "kind": "bounded historical install receipt plus later retained-files readback",
+    "command": [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "add",
+      "https://github.com/tugrulguner/skillpot/tree/v0.6.0",
+      "--skill",
+      "performance-investigation",
+      "--agent",
+      "codex",
+      "--yes"
+    ],
+    "notification_at_utc": "2026-12-10T02:01:22.041+00:00",
+    "exit_code": 0,
+    "expected_commit": "98475fb636a31c562adc2ef4071cdaf8df61ec35",
+    "lock_entry": {
+      "source": "tugrulguner/skillpot",
+      "ref": "v0.6.0",
+      "sourceType": "github",
+      "skillPath": "skills/performance-investigation/SKILL.md",
+      "computedHash": "7bc7b9a696ac519977fd550b99748893071dddd520b55b6ab424849132d4c4a3"
+    },
+    "selected_bundle_count": 1,
+    "retained_sha256": {
+      "provenance.md": "73ea6b0a7ff890fd83c08931dca50aa75a08d60f7fee7ab3d3fa3dc17abcdfce",
+      "SKILL.md": "ada8e1b494e6c6aa3d7f7c0bf549c8173e54c3a009d4dcaf1f0a9e813187e7b0",
+      "compatibility.md": "602c38b33a01fc9c4c48f3f539b357fc2da141d5be4f11bcc8a2d90e3b58f8f9",
+      "assets/report-template.md": "9d01d32e804f49467d8185d6105f6cca0be7d7297ef3ee4f5e155bdd26b4c1c3",
+      "assets/checklist.md": "6a3b31d45df8eb49f9e5c6c4a57a03bb6f3f864335c01045a4f0a1dfa54565e8",
+      "assets/practice/provenance.json": "bc09b29bd8287bce0c7c621d31a7a48f4edbd27e964fb30a56001b3e2faf4b3e",
+      "assets/practice/README.md": "50fba359610af079795d870db4c3834f0d77adfe50cbddc8cd149a5297077769",
+      "assets/practice/request.md": "8dfbc8b1658ac9abd378332003a9b09cefc4c77d935630e50976440c353e596a",
+      "assets/practice/sources/linux-screen.json": "6537c1aeb85abe9afd5bdcdcf69dd1013ee12f3100efe6523094838599b06f9c",
+      "assets/practice/sources/candidate-scalar-response.py.txt": "428066da516d10bd43e76f22146e31976340cb02dd3715162aac6b46a51f87fb",
+      "assets/practice/sources/DEXPOT-LICENSE": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+    },
+    "omissions": [
+      "Private absolute project/home paths and unrelated CLI output omitted; not a full transcript.",
+      "Command completion timestamp not independently recorded; notification time is not installation time.",
+      "No list/removal/native execution evidence in this receipt."
+    ]
+  },
+  "S4": {
+    "kind": "bounded browser readback projection",
+    "retrieved_at": "2026-12-10T04:42:05+00:00",
+    "url": "https://skillpot.modepot.io/?evidence=audit-evidence-v060",
+    "served_command": "npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill claim-check",
+    "omissions": [
+      "Browser workspace identifier omitted; only the selected command, URL and retrieval time retained.",
+      "No deployed commit observed by this probe; cache-busted retrieval is not all-visitor evidence."
+    ]
+  },
+  "S5": {
+    "kind": "historical source selection, not served HTML",
+    "commit": "903b076b3c9707d89e4f0177a6d796fbfb148220",
+    "path": "website/src/content/docs/index.mdx",
+    "line_number": 20,
+    "line": "<div className=\"install\"><strong>Install one published skill</strong><code>{'npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/044213fd00343e94b4d389c3ca2c0f2909feb79f --skill claim-check'}</code><a href=\"https://github.com/tugrulguner/skillpot/blob/main/docs/claim-check-first-use.md\">Claim-check first-use guide \u2192</a></div>",
+    "blob": "5a8d57abe1b449cf442f7abdeaab02b1251105ce",
+    "full_blob_sha256": "2fcc989f617408fb625cf103b86a679be14498530154f4544ac452946ff78f74"
+  }
+}

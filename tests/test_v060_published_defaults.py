@@ -17,9 +17,10 @@ class V060PublishedDefaultsTests(unittest.TestCase):
         self.assertEqual(record["passed"], True)
         skills = record["skills"]
         source = {p.parent.name: p.parent for p in (ROOT / "skills").glob("*/SKILL.md")}
-        # The current source-only bundle has an independent distribution receipt.
-        self.assertIn("release-verification", source)
-        del source["release-verification"]
+        # The current source-only bundles have independent distribution receipts.
+        for name in ("release-verification", "audit-evidence"):
+            self.assertIn(name, source)
+            del source[name]
         self.assertEqual(set(skills), set(source))
         self.assertEqual(len(skills), 19)
         total = 0

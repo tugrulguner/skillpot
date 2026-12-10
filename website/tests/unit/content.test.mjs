@@ -24,6 +24,9 @@ test('published discovery selects v0.6.0 and describes nineteen available bundle
   assert.match(map, /releases\/tag\/v0\.6\.0/);
   assert.match(map, /Release-verification source-only first use.*release-verification-first-use\.md.*Not in v0\.6\.0/);
   assert.match(catalogue, /Release verification — source only/);
+  assert.match(catalogue, /Audit evidence — source only/);
+  assert.match(map, /Audit-evidence source-only first use.*audit-evidence-first-use\.md.*Not in v0\.6\.0/);
+  assert.match(home, /Source only:.*Audit evidence.*audit-evidence-first-use\.md.*not in v0\.6\.0/);
   assert.match(home, /Source only:.*Release verification.*release-verification-first-use\.md.*not in v0\.6\.0/);
 });
 

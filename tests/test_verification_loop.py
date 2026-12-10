@@ -123,7 +123,7 @@ class VerificationLoopContractTests(unittest.TestCase):
 
     def test_discovery_counts_and_historical_collection_count(self):
         count = sum(1 for _ in (ROOT / "skills").glob("*/SKILL.md"))
-        self.assertEqual(count, 20)
+        self.assertEqual(count, 21)
         readme = (ROOT / "README.md").read_text()
         self.assertEqual(json.loads((ROOT / "docs/releases/v0.5.0-distribution.json").read_text())["summary"]["passed"], 17)
         source_catalog = json.loads((ROOT / "catalog/modepot-sources.json").read_text())
