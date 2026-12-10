@@ -100,6 +100,10 @@ or models. It is included in the current v0.6.0 release.
 See the [first-use guide](../docs/benchmark-audit-first-use.md).
 Source availability is not evidence of task efficacy.
 
+## Release verification — source only
+
+`release-verification` 0.1.0 checks publication identity, advertised selection, served discovery and observed consumer results in one `release-verification.md`. It is not in v0.6.0. See the [pinned first-use guide](../docs/release-verification-first-use.md).
+
 ## General decision workflow — version 0.1.1 in v0.6.0
 
 Published v0.6.0 contains nineteen skills. Ten early workflows are the seven imported

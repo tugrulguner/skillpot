@@ -15,6 +15,8 @@ Published v0.6.0 contains nineteen skills, including all previously published wo
 
 - [Performance-investigation published first use](https://github.com/tugrulguner/skillpot/blob/main/docs/performance-investigation-first-use.md): 0.1.0 investigates one measured symptom into seven-section investigation.md; distinguishes causal diagnosis from benchmark-claim audit, separates known from unresolved findings, and proposes the smallest permission-aware follow-up. Eleven-file installation/hash/lock/list/removal and sibling preservation verified; no default execution, native activation or efficacy claim.
 
+- [Release-verification source-only first use](https://github.com/tugrulguner/skillpot/blob/main/docs/release-verification-first-use.md): verifies publication, discovery and consumer results in release-verification.md. Not in v0.6.0; use the separately pinned guide.
+
 ## Learn and maintain
 - [Authoring contract overview](https://skillpot.modepot.io/authoring/)
 - [Provenance and refresh](https://skillpot.modepot.io/provenance-refresh/)

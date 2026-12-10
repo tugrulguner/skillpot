@@ -22,7 +22,9 @@ test('published discovery selects v0.6.0 and describes nineteen available bundle
   assert.match(catalogue, /Invariant-audit — published in v0\.6\.0/);
   assert.match(catalogue, /Performance-investigation — published in v0\.6\.0/);
   assert.match(map, /releases\/tag\/v0\.6\.0/);
-  assert.doesNotMatch(map, /current source-only first use/);
+  assert.match(map, /Release-verification source-only first use.*release-verification-first-use\.md.*Not in v0\.6\.0/);
+  assert.match(catalogue, /Release verification — source only/);
+  assert.match(home, /Source only:.*Release verification.*release-verification-first-use\.md.*not in v0\.6\.0/);
 });
 
 test('first-use workflows retain scope and permission boundaries', async () => {

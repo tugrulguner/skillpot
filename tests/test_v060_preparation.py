@@ -17,6 +17,9 @@ class V060PreparationTests(unittest.TestCase):
         self.assertEqual(record["schema_version"], 1)
         self.assertIs(record["passed"], True)
         bundles = {p.parent.name: p.parent for p in (ROOT / "skills").glob("*/SKILL.md")}
+        # The current source-only bundle has an independent distribution receipt.
+        self.assertIn("release-verification", bundles)
+        del bundles["release-verification"]
         self.assertEqual(len(bundles), 19)
         self.assertEqual(set(record["skills"]), set(bundles))
         total = 0

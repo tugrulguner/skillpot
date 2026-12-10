@@ -37,13 +37,13 @@ class ClaimCheckDistributionTests(unittest.TestCase):
         self.assertNotIn("still being integrated", text)
         self.assertNotIn("--all", first[1])
 
-    def test_current_source_nineteen_and_stable_ten_remain_separate(self):
+    def test_current_source_twenty_and_stable_ten_remain_separate(self):
         imported = json.loads((ROOT / "catalog/modepot-sources.json").read_text())["skills"]
         expected = {row["name"] for row in imported} | {
-            "repository-readiness", "decision-brief", "document-actions", "claim-check", "change-impact", "bug-repro", "incident-triage", "benchmark-audit", "verification-loop", "experiment-design", "invariant-audit", "performance-investigation"}
+            "repository-readiness", "decision-brief", "document-actions", "claim-check", "change-impact", "bug-repro", "incident-triage", "benchmark-audit", "verification-loop", "experiment-design", "invariant-audit", "performance-investigation", "release-verification"}
         actual = {p.parent.name for p in (ROOT / "skills").glob("*/SKILL.md")}
         self.assertEqual(actual, expected)
-        self.assertEqual(len(actual), 19)
+        self.assertEqual(len(actual), 20)
         self.assertEqual(json.loads((ROOT / "docs/releases/v0.5.0-distribution.json").read_text())["summary"]["passed"], 17)
 
     def test_original_public_replay_record_is_preserved_separately_from_current_matrix(self):

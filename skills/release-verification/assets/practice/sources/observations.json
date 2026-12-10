@@ -1,0 +1,66 @@
+{
+  "repository": "tugrulguner/skillpot",
+  "release_api": {
+    "tag_name": "v0.6.0",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-11-24T02:15:01Z",
+    "html_url": "https://github.com/tugrulguner/skillpot/releases/tag/v0.6.0"
+  },
+  "tag_refs": [
+    "7a776df3e751b384789738e8d2478f846de7b5be\trefs/tags/v0.6.0",
+    "98475fb636a31c562adc2ef4071cdaf8df61ec35\trefs/tags/v0.6.0^{}"
+  ],
+  "tag_commit": "98475fb636a31c562adc2ef4071cdaf8df61ec35",
+  "tag_skill_entrypoints": [
+    "benchmark-audit",
+    "bug-repro",
+    "change-impact",
+    "claim-check",
+    "decision-brief",
+    "dexpot",
+    "document-actions",
+    "experiment-design",
+    "incident-triage",
+    "intpot-cli",
+    "intpot-python",
+    "invariant-audit",
+    "performance-investigation",
+    "refpot-database",
+    "repository-readiness",
+    "summonpot",
+    "summonpot-code-review",
+    "summonpot-pr-review",
+    "verification-loop"
+  ],
+  "pre_alignment": "903b076b3c9707d89e4f0177a6d796fbfb148220",
+  "post_alignment": "24b22e5b82d7b022517463430cad2f276756a365",
+  "discovery_source": {
+    "903b076b3c9707d89e4f0177a6d796fbfb148220": {
+      "README.md": {
+        "line": 44,
+        "text": "npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.5.0 --skill decision-brief"
+      },
+      "website/src/content/docs/index.mdx": {
+        "line": 20,
+        "text": "<div className=\"install\"><strong>Install one published skill</strong><code>{'npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/044213fd00343e94b4d389c3ca2c0f2909feb79f --skill claim-check'}</code><a href=\"https://github.com/tugrulguner/skillpot/blob/main/docs/claim-check-first-use.md\">Claim-check first-use guide \u2192</a></div>"
+      }
+    },
+    "24b22e5b82d7b022517463430cad2f276756a365": {
+      "README.md": {
+        "line": 45,
+        "text": "npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill decision-brief"
+      },
+      "website/src/content/docs/index.mdx": {
+        "line": 20,
+        "text": "<div className=\"install\"><strong>Install one published skill</strong><code>{'npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill claim-check'}</code><a href=\"https://github.com/tugrulguner/skillpot/blob/main/docs/claim-check-first-use.md\">Claim-check first-use guide \u2192</a></div>"
+      }
+    }
+  },
+  "preparation_receipt": {
+    "source_commit": "d91297f4d388a5c98a069e70dc3d7e7ea752479f",
+    "passed": true,
+    "scope": "19 isolated selected filesystem installations; exact Git/source/installed bytes, lock/list/removal/sibling preservation. No agent/native-client/model tasks, benchmarks or efficacy claim. Preparation baseline, not a published v0.6.0 tag."
+  },
+  "preparation_to_tag_skill_diff_names": []
+}
