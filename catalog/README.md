@@ -45,11 +45,11 @@ branch, separate from the seven imported public guidance files. Video tooling is
 not included. Private authoring, release, marketing and operational workflows require
 individual source/rights/privacy review before any later extraction.
 
-## Claim-check — published in v0.5.0
+## Claim-check — included in v0.6.0
 
 The original **[claim-check](../skills/claim-check/SKILL.md)** bundle is in current
-source and is included in published v0.5.0. It is one of seventeen bundles. Use the standard Skills CLI to install only this
-skill from the exact reviewed source revision:
+source and in the published v0.6.0 collection. Use the standard Skills CLI to
+install only this skill from the release tag:
 
 ```sh
 npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill claim-check
@@ -59,18 +59,18 @@ See the [claim-check first-use guide](../docs/claim-check-first-use.md), with a
 [GitHub main fallback](https://github.com/tugrulguner/skillpot/blob/main/docs/claim-check-first-use.md).
 This discovery describes source availability and installation, not task efficacy.
 
-## Change-impact — published in v0.5.0
+## Change-impact — included in v0.6.0
 
 The original [change-impact](../skills/change-impact/SKILL.md) bundle maps a specified
 diff to callers, contracts, configuration, docs and focused verification needs. It
 produces exactly `impact.md` and `verification.md`, linking static evidence and
 explicit unknowns without claiming runtime reachability or automatically running tests.
-It is one of seventeen bundles included in published v0.5.0; current source has nineteen bundles.
+It is included in the current v0.6.0 release.
 Use the [one-command first-use guide](../docs/change-impact-first-use.md), also
 [available on GitHub](https://github.com/tugrulguner/skillpot/blob/main/docs/change-impact-first-use.md).
 This is instruction distribution, not a custom dependency analyzer or task-efficacy claim.
 
-## Bug-repro — published in v0.5.0
+## Bug-repro — included in v0.6.0
 
 The original [bug-repro](../skills/bug-repro/SKILL.md) workflow turns a reported failure
 into a minimal runnable reproducer, a regression test and `repro.md` with actual command
@@ -78,9 +78,9 @@ evidence. Execution/dependencies require explicit permission in an owned isolate
 Not reproduced and Blocked are honest outcomes; an unrelated failure is not reproduction,
 and an authored control is not a released product fix. See the [one-command first-use guide](../docs/bug-repro-first-use.md),
 also [available on GitHub](https://github.com/tugrulguner/skillpot/blob/main/docs/bug-repro-first-use.md).
-It is one of seventeen bundles included in stable v0.5.0; current source has nineteen bundles.
+It is included in the current v0.6.0 release.
 
-## Incident-triage — published in v0.5.0
+## Incident-triage — included in v0.6.0
 
 The original [incident-triage](../skills/incident-triage/SKILL.md) workflow turns bounded
 symptoms and logs into `incident.md` and `timeline.md`: observed impact, source-linked
@@ -89,27 +89,25 @@ Inspection-only by default; it does not silently run diagnostics or apply fixes.
 A failed CI gate is not automatically a customer outage, and a passing retry is not
 proof of a resolved cause. See the [one-command first-use guide](../docs/incident-triage-first-use.md),
 also [available on GitHub](https://github.com/tugrulguner/skillpot/blob/main/docs/incident-triage-first-use.md).
-It is one of seventeen bundles included in stable v0.5.0; current source has nineteen bundles.
+It is included in the current v0.6.0 release.
 
-## Benchmark-audit — published in v0.5.0
+## Benchmark-audit — included in v0.6.0
 
 The original [benchmark-audit](../skills/benchmark-audit/SKILL.md) workflow reviews
 existing benchmark evidence and produces `benchmark-audit.md` with four claim-level
 verdicts and explicit evidence boundaries. Inspection-only: it does not run benchmarks
-or models. It is one of seventeen bundles included in stable v0.5.0; current source has nineteen bundles.
+or models. It is included in the current v0.6.0 release.
 See the [first-use guide](../docs/benchmark-audit-first-use.md).
 Source availability is not evidence of task efficacy.
 
-## General decision workflow — version 0.1.1 in v0.5.0
+## General decision workflow — version 0.1.1 in v0.6.0
 
-Published v0.5.0 contains seventeen skills. Ten retained workflows are the seven imported
+Published v0.6.0 contains nineteen skills. Ten early workflows are the seven imported
 public guides, experimental repository-readiness, **[decision-brief](../skills/decision-brief/SKILL.md)**
-and **[document-actions](../skills/document-actions/SKILL.md)**. Seven additional workflows
+and **[document-actions](../skills/document-actions/SKILL.md)**. The nine other workflows
 are described in their own sections above and below.
-The stable quickstart selects that published release. Current-source
-[field-consistency patches](../docs/field-consistency.md) for both original workflows
-are included in that release; current-source publication labels do not rewrite its
-prepublication metadata. Use the
+The stable quickstart selects v0.6.0, which retains the
+[field-consistency corrections](../docs/field-consistency.md) for both workflows. Use the
 [decision-brief first-use guide](../docs/quickstart.md#try-decision-brief-from-reviewed-source)
 for its exact release commit, safe copy steps and task prompt.
 
@@ -123,38 +121,37 @@ archives three actual, bounded attempts without claiming broad reliability or ga
 Its [provenance](../skills/decision-brief/provenance.md) records narrow public-source
 use and exclusions; the seven-package upstream catalogue remains unchanged.
 
-## Document actions — version 0.1.2 in v0.5.0
+## Document actions — version 0.1.2 in v0.6.0
 
 Use [document-actions](../skills/document-actions/SKILL.md) to extract source-stated
 assignments and requirements, separate proposals and historical items, preserve exact
 deadline wording, and expose conflicting or missing fields without inventing commitments.
 It produces `actions.md` and `questions.md`; it creates no tickets or messages.
-This workflow is included in v0.5.0. Follow the
+This workflow is included in v0.6.0. Follow the
 [document-actions first-use guide](../docs/quickstart.md#try-document-actions-from-pinned-source)
 for a pinned source checkout, complete selected bundle, bounded input packet and prompt.
 The [worked example](../examples/document-actions/README.md) and executable offline checks
 validate authored fixtures and setup, not semantic extraction quality or native activation.
 
-## Experiment design — published in v0.5.0
+## Experiment design — included in v0.6.0
 
 The original [experiment-design](../skills/experiment-design/SKILL.md) workflow turns a
 bounded decision question and evidence into a prospective, falsifiable `experiment.md`.
 It names competing explanations, contrasts, controls, invariants, units, repetitions,
 full schedule/budget, frozen analysis and a permission-aware handoff. It is inspection
 and planning only: no experiment, benchmark, model or client runs. It permits blocked
-and no-new-experiment outcomes. It is one of seventeen bundles included in published
-v0.5.0; current source has nineteen bundles. The accepted retrospective fixture and its expected report/oracle
+and no-new-experiment outcomes. It is included in the current v0.6.0 release. The accepted retrospective fixture and its expected report/oracle
 are separate from the installed bundle's input-only practice. See the
 [experiment-design first-use guide](../docs/experiment-design-first-use.md).
 
-## Verification loop — published in v0.5.0
+## Verification loop — included in v0.6.0
 
 The original [verification-loop](../skills/verification-loop/SKILL.md) 0.2.0 bundle runs
 criterion-linked checks within existing authorization and produces `verification.md`
 with actual-byte evidence. It discovers project commands, plans when execution is not
 authorized, and offers optional qualified project recipes and owner-reviewed diff-triggered
 rule candidates. Input-only practice stays separate from authored generated-input worked
-examples. It is one of seventeen bundles included in published v0.5.0; current source has nineteen bundles.
+examples. It is included in the current v0.6.0 release.
 See the [first-use guide](../docs/verification-loop-first-use.md). Source checks do not
 establish native activation or task efficacy.
 

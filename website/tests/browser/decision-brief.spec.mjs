@@ -9,7 +9,7 @@ test('released decision workflow uses current defaults and preserves its release
   await expect(page.locator('.overview').getByRole('link', { name: 'v0.6.0', exact: true })).toHaveAttribute('href', 'https://github.com/tugrulguner/skillpot/releases/tag/v0.6.0');
   await page.goto('/catalogue/');
   const body = page.locator('.sl-markdown-content');
-  await expect(body).toContainText('Published v0.5.0 contains seventeen skills');
+  await expect(body).toContainText('Published v0.6.0 contains nineteen skills');
   await expect(body).not.toContainText('reviewed, unreleased');
   await expect(body).toContainText('version 0.1.1 in v0.5.0');
   await expect(body.getByRole('link', { name: 'decision-brief', exact: true })).toHaveAttribute('href', 'https://github.com/tugrulguner/skillpot/blob/main/skills/decision-brief/SKILL.md');
@@ -21,7 +21,7 @@ test('released decision workflow uses current defaults and preserves its release
   }
   const markdown = await request.get('/downloads/catalogue.md');
   expect(markdown.ok()).toBe(true);
-  expect(await markdown.text()).toContain('Published v0.5.0 contains seventeen skills');
+  expect(await markdown.text()).toContain('Published v0.6.0 contains nineteen skills');
   expect(await markdown.text()).toContain('Invariant-audit — published in v0.6.0');
   expect(await markdown.text()).toContain('Performance-investigation — published in v0.6.0');
   const map = await request.get('/llms.txt');

@@ -7,7 +7,7 @@ test('released document actions and release-pinned first-use are discoverable', 
     await expect(page.locator('.overview')).toContainText('document-actions');
     await page.goto('/catalogue/');
     const content = page.locator('.sl-markdown-content');
-    await expect(content).toContainText('Published v0.5.0 contains seventeen skills');
+    await expect(content).toContainText('Published v0.6.0 contains nineteen skills');
     await expect(content).toContainText('document-actions');
     await expect(content).toContainText('included in v0.5.0');
     const guide = content.getByRole('link', { name: 'document-actions first-use guide', exact: true });

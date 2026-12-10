@@ -1,8 +1,10 @@
 # Incident-triage: one-command installation
 
-This workflow was not included in published SkillPot v0.4.1. It is included in v0.5.0. Earlier distribution records keep their original pins; the selected release contains byte-identical bundles. Bundle metadata and compatibility/provenance notices retain their construction-time publication labels; collection publication status here and in the Release is authoritative.
-
-`incident-triage` 0.1.0 is published SkillPot v0.5.0 instruction workflow.
+`incident-triage` 0.1.0 is included in the current v0.6.0 release and was also
+included in v0.5.0. It was not included in published SkillPot v0.4.1.
+Earlier distribution receipts retain their original pins;
+v0.6.0 contains byte-identical bundle files. In-bundle notices retain their
+construction-time labels.
 It turns a bounded incident packet into `incident.md` and `timeline.md`: observed
 impact, source-linked events, supported and contradicted hypotheses, unknowns and
 prioritized next checks. It does not silently diagnose with certainty or fix a system.
