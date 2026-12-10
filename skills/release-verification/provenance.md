@@ -1,0 +1,3 @@
+# Provenance
+
+Original SkillPot procedure under the repository MIT license. Adapts the [accepted proposal](https://github.com/tugrulguner/skillpot/blob/af400eb12dfbe1f384398b6a0a7c0814c3e0800f/docs/release-verification-proposal.md). The practice request and observation JSON are byte-for-byte copies of the input-only files from the [retrospective packet](https://github.com/tugrulguner/skillpot/tree/af400eb12dfbe1f384398b6a0a7c0814c3e0800f/examples/release-verification-proposal). Their repository locations and readback limitations are recorded there. The expected report and acceptance oracle are not bundled.
