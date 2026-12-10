@@ -107,7 +107,7 @@ class VerificationLoopContractTests(unittest.TestCase):
         self.assertTrue(record["selected_removal_verified"])
         self.assertFalse(record["client_or_model_launched"])
         guide = (ROOT / "docs/verification-loop-first-use.md").read_text()
-        self.assertIn("/tree/044213fd00343e94b4d389c3ca2c0f2909feb79f --skill verification-loop", guide)
+        self.assertIn("/tree/v0.6.0 --skill verification-loop", guide)
         self.assertNotIn("<FULL_COMMIT>", guide)
 
     def test_historical_distribution_record_is_preserved(self):
@@ -125,7 +125,7 @@ class VerificationLoopContractTests(unittest.TestCase):
         count = sum(1 for _ in (ROOT / "skills").glob("*/SKILL.md"))
         self.assertEqual(count, 19)
         readme = (ROOT / "README.md").read_text()
-        self.assertIn("Published v0.5.0 contains seventeen skills", readme)
+        self.assertEqual(json.loads((ROOT / "docs/releases/v0.5.0-distribution.json").read_text())["summary"]["passed"], 17)
         source_catalog = json.loads((ROOT / "catalog/modepot-sources.json").read_text())
         self.assertEqual(len(source_catalog["skills"]), 7)
 

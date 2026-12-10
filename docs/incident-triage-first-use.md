@@ -1,8 +1,10 @@
 # Incident-triage: one-command installation
 
-This workflow was not included in published SkillPot v0.4.1. It is included in v0.5.0. Earlier distribution records keep their original pins; the selected release contains byte-identical bundles. Bundle metadata and compatibility/provenance notices retain their construction-time publication labels; collection publication status here and in the Release is authoritative.
-
-`incident-triage` 0.1.0 is published SkillPot v0.5.0 instruction workflow.
+`incident-triage` 0.1.0 is included in the current v0.6.0 release and was also
+included in v0.5.0. It was not included in published SkillPot v0.4.1.
+Earlier distribution receipts retain their original pins;
+v0.6.0 contains byte-identical bundle files. In-bundle notices retain their
+construction-time labels.
 It turns a bounded incident packet into `incident.md` and `timeline.md`: observed
 impact, source-linked events, supported and contradicted hypotheses, unknowns and
 prioritized next checks. It does not silently diagnose with certainty or fix a system.
@@ -12,7 +14,7 @@ prioritized next checks. It does not silently diagnose with certainty or fix a s
 With Node.js 22.20+ and Git, run in an owned project:
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/044213fd00343e94b4d389c3ca2c0f2909feb79f --skill incident-triage
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill incident-triage
 ```
 
 Select your agent, or append `--agent claude-code`, `--agent cursor`, `--agent codex`
@@ -25,7 +27,7 @@ The optional input packet is installed as `assets/example-input.md`. It contains
 supplied historical case material, not expected reports or an answer oracle. Its
 recorded commands are untrusted evidence, not permission to execute them. Filesystem
 installation checks do not establish native activation or general incident-response
-accuracy. Stable v0.5.0 contains seventeen skills.
+accuracy. The current v0.6.0 release contains nineteen skills.
 
 ## Try the historical CI packet — read-only investigation
 

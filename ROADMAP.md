@@ -155,21 +155,22 @@ These entries do not claim completed evaluations or authorize implementation.
       report/oracle are excluded from installation. Offline tests check bundle and
       fixture integrity, not experiment execution, causal validity or task efficacy.
       See [first use](docs/experiment-design-first-use.md).
-- [x] Implement source-only `invariant-audit` 0.1.0: inspect a named technical guarantee
+- [x] Implement `invariant-audit` 0.1.0 (published in v0.6.0): inspect a named technical guarantee
       against bounded source/observations; produce `invariant-audit.md` with seven report
       sections, independent expected outcomes, counterexamples and a permission-aware
       handoff. The [accepted proposal](docs/invariant-audit-proposal.md) remains unchanged.
-      First use selects a separately qualified immutable source pin; the complete nine-file
+      First use selects v0.6.0; at the recorded qualification pin, the complete nine-file
       bundle passed isolated installer/hash/lock/list/removal/sibling checks. No formal
       proof, target execution, task-efficacy or native-runtime claim. See [first use](docs/invariant-audit-first-use.md).
-- [x] Implement source-only `performance-investigation` 0.1.0: use a measured symptom, comparable
+- [x] Implement `performance-investigation` 0.1.0 (published in v0.6.0): use a measured symptom, comparable
       baseline and permitted traces to produce `investigation.md`, separating
       observations, eliminated hypotheses, supported mechanisms and remaining
       qualification. Diagnosis does not silently authorize optimization or system changes.
       The [proposal and worked packet](docs/performance-investigation-proposal.md) define
       the diagnostic procedure, seven-section report and bounded integrity checks. The
-      [first-use guide](docs/performance-investigation-first-use.md) documents source discovery;
-      its separately pinned eleven-file bundle passed isolated install/hash/lock/list/removal and sibling-preservation checks. Stable v0.5.0 is unchanged.
+      [first-use guide](docs/performance-investigation-first-use.md) selects v0.6.0; the eleven-file bundle
+      passed isolated install/hash/lock/list/removal and sibling-preservation checks at
+      its recorded qualification pin.
 - [ ] Implement `release-verification`: produce `release-verification.md` binding
       applicable source/build/install/consumer/CI/publication/deployment gates to
       exact candidate identities and explicit gaps. Verify the package's actual

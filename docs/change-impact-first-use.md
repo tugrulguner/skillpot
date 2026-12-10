@@ -12,7 +12,7 @@ Neither workflow certifies correctness, security or merge readiness.
 With Node.js 22.20+ and Git, run this in your owned project:
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/044213fd00343e94b4d389c3ca2c0f2909feb79f --skill change-impact
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill change-impact
 ```
 
 The standard Skills CLI installs the complete selected directory and records its source

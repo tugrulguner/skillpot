@@ -12,7 +12,7 @@ actual command evidence—or an honest Not reproduced / Blocked handoff.
 With Node.js 22.20+ and Git available, run this in your owned project:
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/044213fd00343e94b4d389c3ca2c0f2909feb79f --skill bug-repro
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill bug-repro
 ```
 
 Select your agent, or append `--agent claude-code`, `--agent cursor`, `--agent codex`

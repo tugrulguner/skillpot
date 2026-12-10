@@ -31,17 +31,18 @@
 
 ## Quick start
 
-The published collection is **[v0.5.0](https://github.com/tugrulguner/skillpot/releases/tag/v0.5.0)**,
-adding seven workflows to the ten-skill v0.4.1 collection.
-Its immutable release commit is `044213fd00343e94b4d389c3ca2c0f2909feb79f`.
+The published collection is **[v0.6.0](https://github.com/tugrulguner/skillpot/releases/tag/v0.6.0)**,
+with nineteen skills, including invariant-audit and performance-investigation.
+Its immutable release commit is `98475fb636a31c562adc2ef4071cdaf8df61ec35`.
+The preceding published v0.5.0 release contained seventeen skills; its
+[historical publication record](docs/releases/v0.5.0.md) preserves that snapshot.
 Per-package prerequisites and upstream unreleased-feature boundaries still apply.
-See the [release Discussion](https://github.com/tugrulguner/skillpot/discussions/68)
-and [preparation/publication record](docs/releases/v0.5.0.md).
+See the [preparation/publication record](docs/releases/v0.6.0.md).
 
 Install one skill with one command (Node.js 22.20+ and Git):
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.5.0 --skill decision-brief
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill decision-brief
 ```
 
 The existing open-source skills CLI downloads the selected complete bundle, creates
@@ -62,7 +63,7 @@ project scope and the published collection. Run it from a new source location yo
 ```sh
 (
   set -eu
-  git clone --branch v0.5.0 --depth 1 https://github.com/tugrulguner/skillpot.git skillpot-source
+  git clone --branch v0.6.0 --depth 1 https://github.com/tugrulguner/skillpot.git skillpot-source
   cd skillpot-source
   # Replace with an existing project you own.
   SKILL_ROOT="/absolute/owned-project/.claude/skills"
@@ -73,9 +74,9 @@ project scope and the published collection. Run it from a new source location yo
 ```
 
 The plain `mkdir` refuses an existing destination, including a same-name symlink.
-The immutable v0.5.0 archive retains older setup commands that select v0.4.1 and
-prepublication metadata. Keep the selected v0.5.0 checkout; use this current host guide or the Release's
-setup override instead of rerunning an older checkout command from tagged docs.
+The immutable v0.6.0 archive retains older setup commands that select v0.5.0 and
+prepublication metadata. Keep the selected v0.6.0 checkout; use this current host guide
+instead of rerunning an older checkout command from tagged docs.
 Preserve local edits rather than merging over them. The selected bundle includes
 `SKILL.md`, its pinned upstream guide and complete license notices; downloading the
 source does not activate every other skill or install Intpot.
@@ -96,10 +97,9 @@ instructions grants no additional authority.
 
 ## Choose a workflow
 
-Published v0.5.0 contains seventeen skills, including `decision-brief` and
-`document-actions`. Current source also contains the separately implemented, source-only
-`invariant-audit` 0.1.0; it is not in the stable release, does not update existing
-installations, and is not an automatic update. The bundles retain their construction-time publication labels so their bytes match the immutable release; collection availability is recorded here and in the Release. The original `verification-loop` 0.2.0 bundle runs
+Published v0.6.0 contains nineteen skills, including `decision-brief`,
+`document-actions`, `invariant-audit`, and `performance-investigation`. Existing
+installations are not automatically updated. The bundles retain their construction-time publication labels so their bytes match the immutable release; collection availability is recorded here and in the Release. The original `verification-loop` 0.2.0 bundle runs
 acceptance-linked checks within existing local authorization, producing `verification.md`
 and actual-byte evidence. Without execution permission it plans only. Optional setup
 qualifies reusable project recipes; recurring misses become owner-reviewed diff-triggered
@@ -112,11 +112,11 @@ Published workflows are described in their individual first-use guides:
 [bug-repro](docs/bug-repro-first-use.md), [incident-triage](docs/incident-triage-first-use.md),
 and [benchmark-audit](docs/benchmark-audit-first-use.md). Benchmark-audit produces
 `benchmark-audit.md` with four claim-level verdicts, and reviews existing evidence
-without running benchmarks or models. The stable v0.5.0 release contains these workflows.
+without running benchmarks or models. The stable v0.6.0 release contains these workflows.
 The original two workflows retain
 [published field-consistency corrections](docs/field-consistency.md) to those two
 skills. The stable clone above selects their published snapshot; the first-use guides
-use its exact commit.
+select v0.6.0.
 Publication does not promote repository-readiness beyond its experimental scope.
 
 The original `experiment-design` bundle turns a decision and bounded evidence into a
@@ -126,37 +126,36 @@ Inspection/planning only; no experiment, model or benchmark is run. Its accepted
 retrospective fixture and its expected oracle remain outside the installed input-only practice.
 See the [experiment-design first-use guide](docs/experiment-design-first-use.md).
 
-Current-source `invariant-audit` 0.1.0 reviews one named technical guarantee against
+Published `invariant-audit` 0.1.0 reviews one named technical guarantee against
 bounded source/observations and produces seven-section `invariant-audit.md`. Inspection-
 first, not formal proof; use existing bounded execution permission only after inspecting
-commands and side effects, otherwise propose the smallest next check. It is not in stable
-v0.5.0 and does not update existing installs. Its complete nine-file installation, exact source lock, listing and selected removal were verified in an isolated project; see the [first-use guide](docs/invariant-audit-first-use.md).
+commands and side effects, otherwise propose the smallest next check. It does not update existing installs. Its complete nine-file installation, exact source lock, listing and selected removal were verified in an isolated project; see the [first-use guide](docs/invariant-audit-first-use.md).
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/81eddb5bf8c8a0d7e667033af98a546ff6a516cc --skill invariant-audit
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill invariant-audit
 ```
 
-Current source also includes **performance-investigation 0.1.0**, a source-only
+Published **performance-investigation 0.1.0** is a
 inspection-first workflow for diagnosing one measured symptom. It produces a
 seven-section `investigation.md` with competing hypotheses, discriminators, known
 and unresolved findings, and a smallest permission-aware follow-up. It is distinct
-from benchmark-claim auditing and does not optimize systems. Stable v0.5.0 remains
-at its original seventeen skills; this source-only bundle is not an automatic update.
+from benchmark-claim auditing and does not optimize systems. Existing installations are
+not automatically updated.
 See the [performance-investigation first-use guide](docs/performance-investigation-first-use.md).
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/ca4246d4c2eabdb22da5d75af7adafbc230d06c2 --skill performance-investigation
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill performance-investigation
 ```
 
-The immutable source pin above contains the complete eleven-file bundle; stable
-v0.5.0 does not contain this workflow. Its isolated installation, exact eleven-file hashes, source lock, listing, removal and sibling preservation were verified; see the first-use guide.
+The published v0.6.0 source above contains the complete eleven-file bundle.
+Its isolated installation, exact eleven-file hashes, source lock, listing, removal and sibling preservation were verified; see the first-use guide.
 Inspect existing installation destinations before confirming: installation may
 replace local edits, and existing copies are not automatically updated.
 
-The [current-source hardening guide](docs/skill-hardening.md) records a review of all
+The [collection hardening guide](docs/skill-hardening.md) records a review of all
 fourteen bundles at the historical snapshot it records, corrected standalone references
 and worked-output consistency, and a fresh individual-installation matrix for every
-bundle at that snapshot. Current source now has nineteen bundles, including source-only `invariant-audit` and `performance-investigation`; the published seventeen-skill release remains unchanged.
+bundle at that historical snapshot. The published v0.6.0 collection contains nineteen bundles, including `invariant-audit` and `performance-investigation`.
 
 Current source also contains a [Dexpot-only published-guide refresh](docs/published-upstream-refresh.md):
 instruction version 0.3.0 targets Dexpot v0.8.1's path-annotation correction and is included
@@ -178,8 +177,8 @@ Existing installations are not automatically updated.
 | Minimize a reported failure into a runnable reproducer and regression test | [bug-repro](skills/bug-repro/SKILL.md) 0.1.0, published in v0.5.0; [one-command setup](docs/bug-repro-first-use.md); execution requires explicit permission |
 | Map a code change to evidenced impacts and focused checks | [change-impact](skills/change-impact/SKILL.md) 0.1.0, published in v0.5.0; produces `impact.md` and `verification.md`; [one-command setup](docs/change-impact-first-use.md) |
 | Audit a performance claim against existing benchmark evidence, without rerunning trials | [benchmark-audit](skills/benchmark-audit/SKILL.md) 0.1.0, published in v0.5.0; inspection-only; [first-use guide](docs/benchmark-audit-first-use.md) |
-| Audit a named technical guarantee against bounded source and observations | [invariant-audit](skills/invariant-audit/SKILL.md) 0.1.0, current source-only (not in v0.5.0); produces `invariant-audit.md`; inspection-first; [first-use guide](docs/invariant-audit-first-use.md) |
-| Diagnose one measured performance symptom and distinguish plausible causes | [performance-investigation](skills/performance-investigation/SKILL.md) 0.1.0, current source-only (not in v0.5.0); produces seven-section `investigation.md`; [first-use guide](docs/performance-investigation-first-use.md) |
+| Audit a named technical guarantee against bounded source and observations | [invariant-audit](skills/invariant-audit/SKILL.md) 0.1.0, published in v0.6.0; produces `invariant-audit.md`; inspection-first; [first-use guide](docs/invariant-audit-first-use.md) |
+| Diagnose one measured performance symptom and distinguish plausible causes | [performance-investigation](skills/performance-investigation/SKILL.md) 0.1.0, published in v0.6.0; produces seven-section `investigation.md`; [first-use guide](docs/performance-investigation-first-use.md) |
 | Plan a falsifiable, permission-aware experiment before new observations | [experiment-design](skills/experiment-design/SKILL.md) 0.1.0, published in v0.5.0; `experiment.md`; [first-use guide](docs/experiment-design-first-use.md); no execution by default |
 | Verify a code change against user-visible criteria | [verification-loop](skills/verification-loop/SKILL.md) 0.2.0, published in v0.5.0; `verification.md`, optional qualified recipe and rule candidates; executes within authorization, plans otherwise; [first-use guide](docs/verification-loop-first-use.md) |
 | Review a draft's factual claims against bounded evidence | [claim-check](skills/claim-check/SKILL.md) 0.1.1, published in v0.5.0; [one-command setup](docs/claim-check-first-use.md) |

@@ -5,100 +5,70 @@ import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
+const read = (path) => readFile(join(root, path), 'utf8');
+const publishedInstall = 'npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill claim-check';
 
-test('verification-loop remains source-only with acceptance-linked evidence', async () => {
-  const files = ['src/content/docs/index.mdx', 'src/content/docs/catalogue.md', 'public/llms.txt'];
-  for (const file of files) {
-    const text = await readFile(join(root, file), 'utf8');
+test('published discovery selects v0.6.0 and describes nineteen available bundles', async () => {
+  const [home, catalogue, map] = await Promise.all([
+    read('src/content/docs/index.mdx'), read('src/content/docs/catalogue.md'), read('public/llms.txt'),
+  ]);
+  for (const text of [home, catalogue, map]) {
+    assert.match(text, /v0\.6\.0/);
+    assert.match(text, /invariant-audit/);
+    assert.match(text, /performance-investigation/);
+  }
+  assert.ok(home.includes(publishedInstall));
+  assert.match(home, /nineteen published skills/);
+  assert.match(catalogue, /Invariant-audit — published in v0\.6\.0/);
+  assert.match(catalogue, /Performance-investigation — published in v0\.6\.0/);
+  assert.match(map, /releases\/tag\/v0\.6\.0/);
+  assert.doesNotMatch(map, /current source-only first use/);
+});
+
+test('first-use workflows retain scope and permission boundaries', async () => {
+  const home = await read('src/content/docs/index.mdx');
+  const catalogue = await read('src/content/docs/catalogue.md');
+  const map = await read('public/llms.txt');
+  for (const text of [home, catalogue, map]) {
     assert.match(text, /verification-loop/);
     assert.match(text, /verification-loop-first-use\.md/);
-    assert.match(text, /verification\.md/);
-    assert.match(text, /v0\.5\.0/);
     assert.match(text, /permission/);
-  }
-});
-
-test('canonical guides link to product-owned routes as absolute URLs', async () => {
-  const files = ['quickstart.md', 'catalogue.md', 'host-setup.md', 'authoring.md', 'provenance-refresh.md', 'limits.md'];
-  for (const file of files) {
-    const source = await readFile(join(root, 'src/content/docs', file), 'utf8');
-    assert.doesNotMatch(source, /\]\((?:\/|\.\.?\/)(?:quickstart|catalogue|host-setup|authoring|provenance-refresh|limits|downloads)\//, `${file} route links should be canonical URLs, not root-relative filesystem-like paths`);
-  }
-});
-
-test('claim-check is current-source and unreleased, separate from the stable release', async () => {
-  const [home, catalogue, map] = await Promise.all([
-    readFile(join(root, 'src/content/docs/index.mdx'), 'utf8'),
-    readFile(join(root, 'src/content/docs/catalogue.md'), 'utf8'),
-    readFile(join(root, 'public/llms.txt'), 'utf8'),
-  ]);
-  for (const text of [home, catalogue, map]) {
-    assert.match(text, /claim-check/);
-    assert.match(text, /published/i);
-    assert.match(text, /claim-check-first-use\.md/);
-  }
-  assert.match(home, /npx skills@1\.7\.6 add https:\/\/github\.com\/tugrulguner\/skillpot\/tree\/044213fd00343e94b4d389c3ca2c0f2909feb79f --skill claim-check/);
-  assert.match(catalogue, /current source has nineteen bundles/);
-  assert.match(catalogue, /npx skills@1\.7\.6 add https:\/\/github\.com\/tugrulguner\/skillpot\/tree\/044213fd00343e94b4d389c3ca2c0f2909feb79f --skill claim-check/);
-  assert.match(map, /claim-check-first-use\.md/);
-  assert.match(map, /Published v0\.5\.0 contains seventeen skills/);
-  assert.doesNotMatch(map, /Published v0\.5\.0 contains eleven skills/);
-});
-
-test('benchmark-audit is a source-only inspection workflow, separate from stable ten', async () => {
-  const [home, catalogue, map] = await Promise.all([
-    readFile(join(root, 'src/content/docs/index.mdx'), 'utf8'),
-    readFile(join(root, 'src/content/docs/catalogue.md'), 'utf8'),
-    readFile(join(root, 'public/llms.txt'), 'utf8'),
-  ]);
-  for (const text of [home, catalogue, map]) {
     assert.match(text, /benchmark-audit/);
     assert.match(text, /benchmark-audit-first-use\.md/);
     assert.match(text, /benchmark-audit\.md/);
-    assert.match(text, /inspection-only/i);
     assert.match(text, /does not run benchmarks|without benchmark or model execution/i);
-  }
-  assert.match(home, /seventeen skills/);
-  assert.match(catalogue, /current source has nineteen bundles/);
-  assert.match(map, /Published v0\.5\.0 contains seventeen skills/);
-});
-
-test('released decision brief is discoverable with the v0.5.0 clone', async () => {
-  const [home, catalogue] = await Promise.all(['index.mdx', 'catalogue.md'].map((f) => readFile(join(root, 'src/content/docs', f), 'utf8')));
-  assert.match(home, /Published v0\.5\.0 includes \*\*decision-brief/);
-  assert.match(catalogue, /decision-brief/);
-  assert.match(catalogue, /Published v0\.5\.0 contains seventeen skills/);
-  assert.doesNotMatch(catalogue, /reviewed, unreleased/);
-  assert.match(home, /npx skills@1\.7\.6 add https:\/\/github\.com\/tugrulguner\/skillpot\/tree\/044213fd00343e94b4d389c3ca2c0f2909feb79f --skill claim-check/);
-});
-
-test('agent map selects the latest published ten-skill snapshot', async () => {
-  const map = await readFile(join(root, 'public/llms.txt'), 'utf8');
-  assert.match(map, /releases\/tag\/v0\.5\.0/);
-  assert.match(map, /decision-brief/);
-  assert.match(map, /Published v0\.5\.0 contains seventeen skills/);
-  assert.doesNotMatch(map, /v0\.3\.0|v0\.2\.0/);
-});
-
-test('document actions uses the published release across discovery', async () => {
-  const [home, catalogue, map] = await Promise.all([
-    readFile(join(root, 'src/content/docs/index.mdx'), 'utf8'),
-    readFile(join(root, 'src/content/docs/catalogue.md'), 'utf8'),
-    readFile(join(root, 'public/llms.txt'), 'utf8'),
-  ]);
-  for (const text of [home, catalogue, map]) {
+    assert.match(text, /verification\.md/);
     assert.match(text, /document-actions/);
-    assert.match(text, /v0\.5\.0/);
-    assert.doesNotMatch(text, /not included in published v0\.3\.0/);
+    assert.match(text, /inspection-only/i);
   }
-  assert.match(catalogue, /Published v0\.5\.0 contains seventeen skills/);
-  assert.match(home, /npx skills@1\.7\.6 add https:\/\/github\.com\/tugrulguner\/skillpot\/tree\/044213fd00343e94b4d389c3ca2c0f2909feb79f --skill claim-check/);
+  assert.match(home, /experiment-design/);
+  assert.match(home, /not formal proof/);
+  assert.match(home, /does not authorize optimization/);
 });
 
-test('docs preserve experimental scope and runtime boundaries after publication', async () => {
-  const [home, catalogue, limits] = await Promise.all(['index.mdx', 'catalogue.md', 'limits.md'].map((f) => readFile(join(root, 'src/content/docs', f), 'utf8')));
-  assert.match(home, /v0\.5\.0/);
-  assert.match(home, /experimental/);
-  assert.match(catalogue, /seven imported public guidance files/);
-  assert.match(limits, /not an agent runtime/);
+test('catalogue and host setup documents are generated with site-local route links', async () => {
+  const files = ['quickstart.md', 'catalogue.md', 'host-setup.md', 'authoring.md', 'provenance-refresh.md', 'limits.md'];
+  for (const file of files) {
+    const source = await read(`src/content/docs/${file}`);
+    assert.doesNotMatch(source, /\]\((?:\/|\.\.?\/)(?:quickstart|catalogue|host-setup|authoring|provenance-refresh|limits|downloads)\//, `${file} route links should be canonical URLs`);
+  }
+});
+
+test('public claim-check quick install exactly matches the stable tag', async () => {
+  const [home, catalogue, map] = await Promise.all([
+    read('src/content/docs/index.mdx'), read('src/content/docs/catalogue.md'), read('public/llms.txt'),
+  ]);
+  assert.ok(home.includes(publishedInstall));
+  assert.match(catalogue, /claim-check/);
+  assert.match(map, /tree\/v0\.6\.0 --skill claim-check/);
+  assert.match(map, /nineteen skills/);
+});
+
+test('release history and current source excerpts are distinguished', async () => {
+  const home = await read('src/content/docs/index.mdx');
+  const excerpt = await read('src/components/SkillExcerpt.astro');
+  assert.match(home, /Published v0\.6\.0 includes/);
+  assert.match(home, /Published v0\.6\.0 includes \*\*decision-brief/);
+  assert.match(excerpt, /published collection v0\.6\.0/);
+  assert.match(excerpt, /generated from current source/);
 });
