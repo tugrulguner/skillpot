@@ -14,7 +14,7 @@ class IncidentTriageDistributionTests(unittest.TestCase):
             text = (ROOT / name).read_text()
             for token in ["incident-triage", "incident-triage-first-use.md", "incident.md", "timeline.md"]:
                 self.assertIn(token, text, name)
-        self.assertIn("Published v0.6.0 contains nineteen skills", (ROOT / "catalog/README.md").read_text())
+        self.assertIn("Published v0.7.0 contains twenty-one skills", (ROOT / "catalog/README.md").read_text())
         self.assertEqual(json.loads((ROOT / "docs/releases/v0.5.0-distribution.json").read_text())["summary"]["passed"], 17)
         self.assertIn("benchmark-audit", (ROOT / "catalog/README.md").read_text())
 
@@ -30,8 +30,8 @@ class IncidentTriageDistributionTests(unittest.TestCase):
         first = re.search(r"```sh\n([^\n]+)\n```", guide)
         self.assertIsNotNone(first)
         assert first is not None
-        self.assertRegex(first[1], r"^npx skills@1\.7\.6 add https://github\.com/tugrulguner/skillpot/tree/v0\.6\.0 --skill incident-triage$")
-        self.assertIn("included in the current v0.6.0 release", guide)
+        self.assertRegex(first[1], r"^npx skills@1\.7\.6 add https://github\.com/tugrulguner/skillpot/tree/v0\.7\.0 --skill incident-triage$")
+        self.assertIn("included in the current v0.7.0 release", guide)
         self.assertEqual(set(record["agents"]), {"claude-code", "cursor", "codex", "hermes-agent"})
         for field in ["lock_ref_verified", "sibling_preserved", "selected_removal_verified", "no_global_install"]:
             self.assertTrue(record[field])

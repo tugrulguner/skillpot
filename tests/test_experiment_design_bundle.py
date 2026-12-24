@@ -83,7 +83,7 @@ class ExperimentDesignBundleTests(unittest.TestCase):
         guide = (ROOT / "docs/experiment-design-first-use.md").read_text()
         import json
         record = json.loads((ROOT / "evaluations/experiment-design/distribution-001/summary.json").read_text())
-        self.assertIn("/tree/v0.6.0 --skill experiment-design", guide)
+        self.assertIn("/tree/v0.7.0 --skill experiment-design", guide)
         self.assertNotIn("SOURCE_COMMIT", guide)
         actual = {p.relative_to(BUNDLE).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
                   for p in BUNDLE.rglob("*") if p.is_file()}
@@ -96,9 +96,9 @@ class ExperimentDesignBundleTests(unittest.TestCase):
         self.assertIn("--skill experiment-design", guide)
         self.assertIn("permission-aware", guide)
         discovery = (ROOT / "website/public/llms.txt").read_text()
-        self.assertIn("nineteen bundles", discovery)
+        self.assertIn("twenty-one bundles", discovery)
         self.assertIn("experiment-design-first-use.md", discovery)
-        self.assertIn("nineteen bundles", discovery)
+        self.assertIn("twenty-one bundles", discovery)
 
 
 if __name__ == "__main__":

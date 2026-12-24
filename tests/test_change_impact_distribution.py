@@ -16,7 +16,7 @@ class ChangeImpactDistributionTests(unittest.TestCase):
         command = re.search(r"```sh\n([^\n]+)\n```", text)
         self.assertIsNotNone(command)
         assert command is not None
-        self.assertRegex(command[1], r"^npx skills@1\.7\.6 add https://github\.com/tugrulguner/skillpot/tree/v0\.6\.0 --skill change-impact$")
+        self.assertRegex(command[1], r"^npx skills@1\.7\.6 add https://github\.com/tugrulguner/skillpot/tree/v0\.7\.0 --skill change-impact$")
         self.assertNotIn("--all", command[1])
         self.assertIn("not included in published SkillPot v0.4.1", text)
         self.assertIn("assets/example-input.md", text)
@@ -34,7 +34,7 @@ class ChangeImpactDistributionTests(unittest.TestCase):
         self.assertEqual(actual, record["source_files"])
         self.assertEqual(len(actual), record["files_verified"])
         self.assertEqual(len(actual), 7)
-        self.assertIn("/tree/v0.6.0 --skill change-impact",
+        self.assertIn("/tree/v0.7.0 --skill change-impact",
                       (ROOT / "docs/change-impact-first-use.md").read_text())
         for field in ["lock_ref_verified", "selected_removal_verified", "sibling_preserved", "no_global_install"]:
             self.assertTrue(record[field])

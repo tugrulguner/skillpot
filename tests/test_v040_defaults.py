@@ -7,16 +7,16 @@ import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-RELEASE = "98475fb636a31c562adc2ef4071cdaf8df61ec35"
+RELEASE = "6aeda1277d72525cdbebc1ade7cfc902cfdb3ec4"
 V040_RELEASE = "3624eaaf2aa6c870e1dad6190ac3466e4e378f35"
 
 
 class V040DefaultsTests(unittest.TestCase):
-    def test_readme_selects_published_nineteen_skill_release(self):
+    def test_readme_selects_published_twenty_one_skill_release(self):
         text = (ROOT / "README.md").read_text()
-        self.assertIn("git clone --branch v0.6.0 --depth 1", text)
-        self.assertIn("Published v0.6.0 contains nineteen skills", text)
-        self.assertIn("docs/releases/v0.6.0.md", text)
+        self.assertIn("git clone --branch v0.7.0 --depth 1", text)
+        self.assertIn("Published v0.7.0 contains twenty-one skills", text)
+        self.assertIn("docs/releases/v0.7.0.md", text)
         self.assertNotIn("not included in published v0.3.0", text)
 
     def test_readme_clone_failure_cannot_continue_to_copy(self):
@@ -71,7 +71,7 @@ class V040DefaultsTests(unittest.TestCase):
             text = (ROOT / filename).read_text()
             for name in ["decision-brief", "document-actions"]:
                 self.assertIn(name.lower(), text.lower())
-            self.assertIn("v0.6.0", text)
+            self.assertIn("v0.7.0", text)
             self.assertNotIn("not included in published v0.3.0", text)
             self.assertNotIn("reviewed, unreleased", text)
 

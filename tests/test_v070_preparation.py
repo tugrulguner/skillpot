@@ -20,7 +20,10 @@ class V070PreparationTests(unittest.TestCase):
         self.assertEqual(set(record["skills"]), NEW)
         commands = re.findall(r"^npx skills@1\.7\.6 add https://github\.com/tugrulguner/skillpot/tree/v0\.7\.0 --skill (\S+)$", notes, re.M)
         self.assertCountEqual(commands, NEW)
-        self.assertIn("**Not published.**", notes)
+        publication, historical = notes.split("\n---\n", 1)
+        self.assertIn("**Published:** [SkillPot v0.7.0]", publication)
+        self.assertIn("6aeda1277d72525cdbebc1ade7cfc902cfdb3ec4", publication)
+        self.assertIn("**Not published.**", historical)
         self.assertIn("**Older-command warning:**", notes)
         previous = json.loads((RELEASES / "v0.6.0-distribution.json").read_text())
         bundles = {p.parent.name: p.parent for p in (ROOT / "skills").glob("*/SKILL.md")}

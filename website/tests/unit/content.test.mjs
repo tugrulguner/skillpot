@@ -6,28 +6,28 @@ import test from 'node:test';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const read = (path) => readFile(join(root, path), 'utf8');
-const publishedInstall = 'npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill claim-check';
+const publishedInstall = 'npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.7.0 --skill claim-check';
 
-test('published discovery selects v0.6.0 and describes nineteen available bundles', async () => {
+test('published discovery selects v0.7.0 and describes twenty-one available bundles', async () => {
   const [home, catalogue, map] = await Promise.all([
     read('src/content/docs/index.mdx'), read('src/content/docs/catalogue.md'), read('public/llms.txt'),
   ]);
   for (const text of [home, catalogue, map]) {
-    assert.match(text, /v0\.6\.0/);
+    assert.match(text, /v0\.7\.0/);
     assert.match(text, /invariant-audit/);
     assert.match(text, /performance-investigation/);
   }
-  assert.ok(home.includes(publishedInstall));
-  assert.match(home, /nineteen published skills/);
-  assert.match(catalogue, /Invariant-audit — published in v0\.6\.0/);
-  assert.match(catalogue, /Performance-investigation — published in v0\.6\.0/);
-  assert.match(map, /releases\/tag\/v0\.6\.0/);
-  assert.match(map, /Release-verification source-only first use.*release-verification-first-use\.md.*Not in v0\.6\.0/);
-  assert.match(catalogue, /Release verification — source only/);
-  assert.match(catalogue, /Audit evidence — source only/);
-  assert.match(map, /Audit-evidence source-only first use.*audit-evidence-first-use\.md.*Not in v0\.6\.0/);
-  assert.match(home, /Source only:.*Audit evidence.*audit-evidence-first-use\.md.*not in v0\.6\.0/);
-  assert.match(home, /Source only:.*Release verification.*release-verification-first-use\.md.*not in v0\.6\.0/);
+  for (const text of [home, catalogue, map]) assert.ok(text.includes(publishedInstall));
+  assert.match(home, /twenty-one published skills/);
+  assert.match(catalogue, /Invariant-audit — published in v0\.7\.0/);
+  assert.match(catalogue, /Performance-investigation — published in v0\.7\.0/);
+  assert.match(map, /releases\/tag\/v0\.7\.0/);
+  assert.match(map, /Release-verification published first use.*release-verification-first-use\.md.*Included in v0\.7\.0/);
+  assert.match(catalogue, /Release verification — included in v0.7.0/);
+  assert.match(catalogue, /Audit evidence — included in v0.7.0/);
+  assert.match(map, /Audit-evidence published first use.*audit-evidence-first-use\.md.*Included in v0\.7\.0/);
+  assert.match(home, /New in v0\.7\.0:.*Audit evidence.*audit-evidence-first-use\.md/);
+  assert.match(home, /New in v0\.7\.0:.*Release verification.*release-verification-first-use\.md/);
 });
 
 test('first-use workflows retain scope and permission boundaries', async () => {
@@ -63,17 +63,17 @@ test('public claim-check quick install exactly matches the stable tag', async ()
   const [home, catalogue, map] = await Promise.all([
     read('src/content/docs/index.mdx'), read('src/content/docs/catalogue.md'), read('public/llms.txt'),
   ]);
-  assert.ok(home.includes(publishedInstall));
+  for (const text of [home, catalogue, map]) assert.ok(text.includes(publishedInstall));
   assert.match(catalogue, /claim-check/);
-  assert.match(map, /tree\/v0\.6\.0 --skill claim-check/);
-  assert.match(map, /nineteen skills/);
+  assert.match(map, /tree\/v0\.7\.0 --skill claim-check/);
+  assert.match(map, /twenty-one skills/);
 });
 
 test('release history and current source excerpts are distinguished', async () => {
   const home = await read('src/content/docs/index.mdx');
   const excerpt = await read('src/components/SkillExcerpt.astro');
-  assert.match(home, /Published v0\.6\.0 includes/);
-  assert.match(home, /Published v0\.6\.0 includes \*\*decision-brief/);
-  assert.match(excerpt, /published collection v0\.6\.0/);
+  assert.match(home, /Published v0\.7\.0 includes/);
+  assert.match(home, /Published v0\.7\.0 includes \*\*decision-brief/);
+  assert.match(excerpt, /published collection v0\.7\.0/);
   assert.match(excerpt, /generated from current source/);
 });

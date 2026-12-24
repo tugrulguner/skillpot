@@ -5,9 +5,9 @@ standalone resources and worked examples. It adds no new skill or collection rel
 Published v0.5.0 is the immutable seventeen-skill snapshot; these changes are current
 source, not an update applied to existing installations.
 
-Current source contains twenty-one bundles; published v0.6.0 contains nineteen.
-[Release-verification](release-verification-first-use.md) and [audit-evidence](audit-evidence-first-use.md) are source-only and have separate distribution records. The fourteen-bundle record below
-retains its original scope; later additions are `benchmark-audit`, `verification-loop`,
+Published v0.7.0 contains twenty-one bundles, up from nineteen in v0.6.0.
+[Release-verification](release-verification-first-use.md) and [audit-evidence](audit-evidence-first-use.md) first shipped in v0.7.0 and have separate distribution records. The fourteen-bundle record below
+retains its original scope; the five additions through v0.6.0 are `benchmark-audit`, `verification-loop`,
 `experiment-design`, `invariant-audit` and `performance-investigation`. The last two
 were absent from v0.5.0 and first shipped in v0.6.0. Their individual
 first-use guides distinguish installation qualification from this historical record.

@@ -107,7 +107,7 @@ class VerificationLoopContractTests(unittest.TestCase):
         self.assertTrue(record["selected_removal_verified"])
         self.assertFalse(record["client_or_model_launched"])
         guide = (ROOT / "docs/verification-loop-first-use.md").read_text()
-        self.assertIn("/tree/v0.6.0 --skill verification-loop", guide)
+        self.assertIn("/tree/v0.7.0 --skill verification-loop", guide)
         self.assertNotIn("<FULL_COMMIT>", guide)
 
     def test_historical_distribution_record_is_preserved(self):

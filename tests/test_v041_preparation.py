@@ -21,10 +21,10 @@ class V041PreparationTests(unittest.TestCase):
                        "ten skills", "assisted", "not a controlled comparison",
                        "only after the tag and public archives exist", "Do not rerun"]:
             self.assertIn(phrase, text)
-        self.assertIn("git clone --branch v0.6.0", (ROOT / "README.md").read_text())
+        self.assertIn("git clone --branch v0.7.0", (ROOT / "README.md").read_text())
         setup = (ROOT / "docs/quickstart.md").read_text()
-        self.assertIn("98475fb636a31c562adc2ef4071cdaf8df61ec35", setup)
-        self.assertIn("v0.5.0", setup)
+        self.assertIn("6aeda1277d72525cdbebc1ade7cfc902cfdb3ec4", setup)
+        self.assertIn("v0.7.0 archive retains older setup commands that select v0.6.0", setup)
         for name in ["decision-brief", "document-actions"]:
             self.assertIn('status: "published"', (ROOT / "skills" / name / "SKILL.md").read_text())
 
