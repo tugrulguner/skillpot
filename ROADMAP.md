@@ -159,7 +159,7 @@ These entries do not claim completed evaluations or authorize implementation.
       against bounded source/observations; produce `invariant-audit.md` with seven report
       sections, independent expected outcomes, counterexamples and a permission-aware
       handoff. The [accepted proposal](docs/invariant-audit-proposal.md) remains unchanged.
-      First use selects v0.6.0; at the recorded qualification pin, the complete nine-file
+      First use selects v0.7.0; at the recorded qualification pin, the complete nine-file
       bundle passed isolated installer/hash/lock/list/removal/sibling checks. No formal
       proof, target execution, task-efficacy or native-runtime claim. See [first use](docs/invariant-audit-first-use.md).
 - [x] Implement `performance-investigation` 0.1.0 (published in v0.6.0): use a measured symptom, comparable
@@ -168,16 +168,16 @@ These entries do not claim completed evaluations or authorize implementation.
       qualification. Diagnosis does not silently authorize optimization or system changes.
       The [proposal and worked packet](docs/performance-investigation-proposal.md) define
       the diagnostic procedure, seven-section report and bounded integrity checks. The
-      [first-use guide](docs/performance-investigation-first-use.md) selects v0.6.0; the eleven-file bundle
+      [first-use guide](docs/performance-investigation-first-use.md) selects v0.7.0; the eleven-file bundle
       passed isolated install/hash/lock/list/removal and sibling-preservation checks at
       its recorded qualification pin.
-- [x] Implement `release-verification` 0.1.0 (source only): produce `release-verification.md` binding
+- [x] Implement `release-verification` 0.1.0 (published in v0.7.0): produce `release-verification.md` binding
       applicable source/build/install/consumer/CI/publication/deployment gates to
       exact candidate identities and explicit gaps. Verify the package's actual
       delivery boundary without granting merge, publication or deployment authority.
       See the [design proposal and worked packet](docs/release-verification-proposal.md)
       and [pinned first use](docs/release-verification-first-use.md).
-- [x] Implement `audit-evidence` 0.1.0 (source only): assemble `evidence-index.md` mapping named
+- [x] Implement `audit-evidence` 0.1.0 (published in v0.7.0): assemble `evidence-index.md` mapping named
       assertions to scoped, source-linked records with provenance, freshness,
       contradictions, exceptions and declared redactions. Preserve original/assisted
       distinctions; indexing evidence does not establish the underlying claim.

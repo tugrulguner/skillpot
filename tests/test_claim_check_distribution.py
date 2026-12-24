@@ -18,7 +18,7 @@ class ClaimCheckDistributionTests(unittest.TestCase):
             self.assertIsNotNone(first)
             assert first is not None
             self.assertIn("npx skills@1.7.6 add", first[1])
-            self.assertIn("/tree/v0.6.0", first[1])
+            self.assertIn("/tree/v0.7.0", first[1])
             self.assertIn("--skill decision-brief", first[1])
             self.assertNotIn("git clone", first[1])
         text = (ROOT / "README.md").read_text()
@@ -29,7 +29,7 @@ class ClaimCheckDistributionTests(unittest.TestCase):
         first = re.search(r"```sh\n(.*?)\n```", text, re.S)
         self.assertIsNotNone(first)
         assert first is not None
-        self.assertIn("/tree/v0.6.0 --skill claim-check", first[1])
+        self.assertIn("/tree/v0.7.0 --skill claim-check", first[1])
         self.assertNotRegex(first[1], r"(?m)^\s*(?:cp|mkdir|git clone)\b")
         self.assertIn("not included in published SkillPot v0.4.1", text)
         for asset in ["example-draft.md", "example-sources.md"]:

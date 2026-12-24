@@ -5,7 +5,7 @@ for (const width of [1280, 390]) {
     await page.setViewportSize({ width, height: 900 });
     await page.goto('/');
     const paragraph = page.locator('.overview p').filter({ hasText: /^Performance-investigation 0\.1\.0/ });
-    await expect(paragraph).toContainText('published in v0.6.0');
+    await expect(paragraph).toContainText('published in v0.7.0');
     await expect(paragraph).toContainText('investigation.md');
     await expect(paragraph).toContainText('benchmark-audit');
     await expect(paragraph).toContainText('eleven-file bundle passed isolated installation');

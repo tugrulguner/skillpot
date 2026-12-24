@@ -3,15 +3,15 @@ import { test, expect } from '@playwright/test';
 test('released decision workflow uses current defaults and preserves its release history', async ({ page, request }, info) => {
   await page.goto('/');
   await expect(page.locator('.overview')).toContainText('decision-brief');
-  await expect(page.locator('.overview')).toContainText('Published v0.6.0 includes');
-  await expect(page.locator('.install code')).toHaveText('npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill claim-check');
-  await expect(page.locator('.overview')).toContainText('Published v0.6.0 contains nineteen skills');
-  await expect(page.locator('.overview').getByRole('link', { name: 'v0.6.0', exact: true })).toHaveAttribute('href', 'https://github.com/tugrulguner/skillpot/releases/tag/v0.6.0');
+  await expect(page.locator('.overview')).toContainText('Published v0.7.0 includes');
+  await expect(page.locator('.install code')).toHaveText('npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.7.0 --skill claim-check');
+  await expect(page.locator('.overview')).toContainText('Published v0.7.0 contains twenty-one skills');
+  await expect(page.locator('.overview').getByRole('link', { name: 'v0.7.0', exact: true })).toHaveAttribute('href', 'https://github.com/tugrulguner/skillpot/releases/tag/v0.7.0');
   await page.goto('/catalogue/');
   const body = page.locator('.sl-markdown-content');
-  await expect(body).toContainText('Published v0.6.0 contains nineteen skills');
+  await expect(body).toContainText('Published v0.7.0 contains twenty-one skills');
   await expect(body).not.toContainText('reviewed, unreleased');
-  await expect(body).toContainText('version 0.1.1 in v0.6.0');
+  await expect(body).toContainText('version 0.1.1 in v0.7.0');
   await expect(body.getByRole('link', { name: 'decision-brief', exact: true })).toHaveAttribute('href', 'https://github.com/tugrulguner/skillpot/blob/main/skills/decision-brief/SKILL.md');
   for (const width of [1280, 390]) {
     await page.setViewportSize({ width, height: 900 });
@@ -21,15 +21,15 @@ test('released decision workflow uses current defaults and preserves its release
   }
   const markdown = await request.get('/downloads/catalogue.md');
   expect(markdown.ok()).toBe(true);
-  expect(await markdown.text()).toContain('Published v0.6.0 contains nineteen skills');
-  expect(await markdown.text()).toContain('Invariant-audit — published in v0.6.0');
-  expect(await markdown.text()).toContain('Performance-investigation — published in v0.6.0');
+  expect(await markdown.text()).toContain('Published v0.7.0 contains twenty-one skills');
+  expect(await markdown.text()).toContain('Invariant-audit — published in v0.7.0');
+  expect(await markdown.text()).toContain('Performance-investigation — published in v0.7.0');
   const map = await request.get('/llms.txt');
   expect(map.ok()).toBe(true);
   const text = await map.text();
-  expect(text).toContain('Published collection v0.6.0');
+  expect(text).toContain('Published collection v0.7.0');
   expect(text).toContain('invariant-audit');
-  expect(text).toContain('releases/tag/v0.6.0');
+  expect(text).toContain('releases/tag/v0.7.0');
   expect(text).not.toContain('v0.2.0');
 });
 
@@ -43,9 +43,9 @@ test('catalogue opens the release-pinned first-use steps', async ({ page }, info
     await expect(page).toHaveURL(/\/host-setup\/#try-decision-brief-from-reviewed-source$/);
     await expect(page.getByRole('heading', { name: 'Try decision-brief from reviewed source', exact: true })).toBeVisible();
     const content = page.locator('.sl-markdown-content');
-    await expect(content).toContainText('98475fb636a31c562adc2ef4071cdaf8df61ec35');
+    await expect(content).toContainText('6aeda1277d72525cdbebc1ade7cfc902cfdb3ec4');
     await expect(content).toContainText('decision-brief-output/evidence.md');
-    await expect(content).toContainText('included in published v0.6.0');
+    await expect(content).toContainText('included in published v0.7.0');
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     await page.screenshot({ path: info.outputPath(`decision-first-use-${width}.png`) });
   }

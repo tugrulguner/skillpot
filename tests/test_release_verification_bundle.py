@@ -61,7 +61,7 @@ class ReleaseVerificationBundleTests(unittest.TestCase):
         self.assertFalse(set(actual) & {"expected/release-verification.md", "expected/acceptance.json"})
         url = f"https://github.com/tugrulguner/skillpot/tree/{pin}"
         guide = (ROOT / "docs/release-verification-first-use.md").read_text()
-        self.assertIn(f"npx skills@1.7.6 add {url} --skill release-verification\n", guide)
-        self.assertIn("not included in published SkillPot v0.6.0", guide)
+        self.assertIn("npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.7.0 --skill release-verification\n", guide)
+        self.assertIn("included in published SkillPot v0.7.0", guide)
         self.assertEqual(receipt["commands"][0], ["npx", "--yes", "skills@1.7.6", "add", url,
                                                   "--skill", BUNDLE.name, "--agent", "codex", "--yes"])

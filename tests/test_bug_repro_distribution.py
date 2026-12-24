@@ -16,7 +16,7 @@ class BugReproDistributionTests(unittest.TestCase):
         first = re.search(r"```sh\n([^\n]+)\n```", text)
         self.assertIsNotNone(first)
         assert first is not None
-        self.assertRegex(first[1], r"^npx skills@1\.7\.6 add https://github\.com/tugrulguner/skillpot/tree/v0\.6\.0 --skill bug-repro$")
+        self.assertRegex(first[1], r"^npx skills@1\.7\.6 add https://github\.com/tugrulguner/skillpot/tree/v0\.7\.0 --skill bug-repro$")
         for value in ["not included in published SkillPot v0.4.1", "assets/example-input.md", "explicit", "fresh", "Not reproduced", "Blocked"]:
             self.assertIn(value, text)
         self.assertNotIn("--all", first[1])
@@ -42,7 +42,7 @@ class BugReproDistributionTests(unittest.TestCase):
                   for p in package.rglob("*") if p.is_file()}
         self.assertEqual(actual, report["source_files"])
         self.assertEqual(len(actual), report["files_verified"])
-        self.assertIn("/tree/v0.6.0 --skill bug-repro",
+        self.assertIn("/tree/v0.7.0 --skill bug-repro",
                       (ROOT / "docs/bug-repro-first-use.md").read_text())
         for key in ["lock_ref_verified", "sibling_preserved", "selected_removal_verified", "no_global_install"]:
             self.assertTrue(report[key])

@@ -5,7 +5,7 @@ for (const width of [1280, 390]) {
     await page.setViewportSize({ width, height: 900 });
     await page.goto('/');
     const paragraph = page.locator('.overview p').filter({ hasText: /^Invariant-audit 0\.1\.0/ });
-    await expect(paragraph).toContainText('published in v0.6.0');
+    await expect(paragraph).toContainText('published in v0.7.0');
     await expect(paragraph).toContainText('invariant-audit.md');
     await expect(paragraph).toContainText('not formal proof');
     await expect(paragraph).toContainText('nine-file bundle passed isolated installation');
@@ -16,7 +16,7 @@ for (const width of [1280, 390]) {
     const link = paragraph.getByRole('link', { name: 'first-use guide', exact: true });
     await expect(link).toHaveAttribute('href', 'https://github.com/tugrulguner/skillpot/blob/main/docs/invariant-audit-first-use.md');
     await page.goto('/catalogue/');
-    const heading = page.getByRole('heading', { name: 'Invariant-audit — published in v0.6.0', exact: true });
+    const heading = page.getByRole('heading', { name: 'Invariant-audit — published in v0.7.0', exact: true });
     await expect(heading).toBeVisible();
     await expect(page.locator('body')).toContainText('nine-file bundle passed isolated installation');
   });

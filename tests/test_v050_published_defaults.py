@@ -48,7 +48,7 @@ class V050PublicationTests(unittest.TestCase):
             command = re.search(r"```sh\n([^\n]+)\n```", text)
             self.assertIsNotNone(command)
             assert command is not None
-            self.assertEqual(command[1], "npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill " + name)
+            self.assertEqual(command[1], "npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.7.0 --skill " + name)
 
     def test_active_discovery_and_historical_release_counts_do_not_conflict(self):
         discovery = (ROOT / "website/public/llms.txt").read_text()

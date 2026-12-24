@@ -2,7 +2,7 @@
 
 This workflow was not included in published SkillPot v0.4.1. It is included in v0.5.0. Earlier distribution records keep their original pins; the selected release contains byte-identical bundles. Bundle metadata and compatibility/provenance notices retain their construction-time publication labels; collection publication status here and in the Release is authoritative.
 
-`claim-check` 0.1.1 is included in the current published v0.6.0 collection. The
+`claim-check` 0.1.1 is included in the current published v0.7.0 collection. The
 command below selects only this bundle; it does not install the entire collection.
 
 ## Install the selected skill
@@ -11,7 +11,7 @@ With Node.js 22.20+ and Git available, run this directly in the project where yo
 your agent. No repository clone, folder management or manual input copying is needed:
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.6.0 --skill claim-check
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.7.0 --skill claim-check
 ```
 
 Select your agent in the installer if prompted. The installer may detect the invoking
