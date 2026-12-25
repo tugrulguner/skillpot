@@ -1,0 +1,7 @@
+# Worked case: two plausible install commands
+
+Give the planner only [the task](task.md) and [the input packet](inputs/packet.json), plus a fresh approved location. Keep the [authored plan](expected/architecture-plan.md) and [review criteria](expected/acceptance.md) separate. See the [proposal](../../docs/architecture-planning-proposal.md). No bundle or target modification is part of this case.
+
+The packet contains literal UTF-8 line ranges (inclusive, one-based) from [SkillPot at fcdb87a](https://github.com/tugrulguner/skillpot/tree/fcdb87aaf70e30eea46180f10a56d8327b2fd540), under this repository's license. `MAP` is complete. The probe section is a derived summary of actual isolated test runs, not raw logs or a user incident. The first export lacked the Markdown dependency and stopped before testing. A fresh export reused installed website dependencies from the identical lockfile, synchronized the guides with `node scripts/sync-docs.mjs` and ran the recorded argv in `website/` once per case. Only the selected test ran; the stale-only failure was the `publishedInstall` inclusion assertion at line 20. The other cases passed that test.
+
+The comparison is retrospective. No proposed guard, broader mutation campaign, production behavior or model performance was tested. The offline repository test checks packet identity, mutation hashes, recorded outcomes and worked-example structure, not the quality of arbitrary plans.

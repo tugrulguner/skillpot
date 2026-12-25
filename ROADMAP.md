@@ -188,6 +188,7 @@ These entries do not claim completed evaluations or authorize implementation.
       component responsibilities, data flow, dependencies, alternatives/trade-offs,
       risks and incremental implementation/verification steps. Keep assumptions and
       open decisions explicit; planning does not authorize implementation.
+      See the [design proposal and worked plan](docs/architecture-planning-proposal.md).
 - [ ] Implement `example-regression-check`: reuse and create runnable examples under
       `examples/` covering the package's functionalities and real use cases. Maintain
       a feature/use-case-to-example coverage map with expected outcomes and assertions;
