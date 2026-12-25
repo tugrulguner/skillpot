@@ -44,3 +44,41 @@ class ArchitecturePlanningBundleTests(unittest.TestCase):
             "LICENSE", "SKILL.md", "compatibility.md", "provenance.md", "assets/report-template.md",
             "assets/checklist.md", "assets/practice/README.md", "assets/practice/request.md",
             "assets/practice/inputs/packet.json"})
+
+    def test_distribution_receipt_matches_all_bytes_and_advertised_selection(self):
+        receipt = json.loads((ROOT / "docs/architecture-planning-distribution.json").read_text())
+        pin = receipt["source_commit"]
+        self.assertRegex(pin, r"^[0-9a-f]{40}$")
+        self.assertEqual(receipt["selection_ref"], pin)
+        self.assertEqual(receipt["skill"], BUNDLE.name)
+        self.assertEqual(receipt["listed_names"], [BUNDLE.name])
+        self.assertEqual(receipt["list_scope"], "project")
+        self.assertEqual(receipt["placement"], {".agents/skills/architecture-planning": "copy"})
+        for key in ("selected_removal", "lock_cleanup", "sibling_preserved", "no_global_install"):
+            self.assertIs(receipt[key], True)
+        self.assertEqual(receipt["selected_lock_names"], [BUNDLE.name])
+        lock = receipt["lock"]
+        self.assertEqual((lock["source"], lock["sourceType"], lock["ref"], lock["skillPath"]),
+                         ("tugrulguner/skillpot", "github", pin, "skills/architecture-planning/SKILL.md"))
+        actual = {}
+        for p in BUNDLE.rglob("*"):
+            self.assertFalse(p.is_symlink(), p)
+            if p.is_file():
+                actual[p.relative_to(BUNDLE).as_posix()] = hashlib.sha256(p.read_bytes()).hexdigest()
+        self.assertEqual(len(actual), 9)
+        self.assertEqual(receipt["files"], {k: {"source_sha256": v, "installed_sha256": v} for k, v in actual.items()})
+        self.assertFalse(set(actual) & {"expected/architecture-plan.md", "expected/acceptance.md"})
+        url = f"https://github.com/tugrulguner/skillpot/tree/{pin}"
+        guide = (ROOT / "docs/architecture-planning-first-use.md").read_text()
+        self.assertIn(f"npx skills@1.7.6 add {url} --skill architecture-planning\n", guide)
+        self.assertIn("not included in published SkillPot v0.7.0", guide)
+        self.assertEqual(receipt["commands"][0], ["npx", "--yes", "skills@1.7.6", "add", url,
+                                                  "--skill", BUNDLE.name, "--agent", "codex", "--yes"])
+        self.assertEqual(receipt["commands"][1:], [
+            ["npx", "--yes", "skills@1.7.6", "list", "--json"],
+            ["npx", "--yes", "skills@1.7.6", "remove", BUNDLE.name, "--agent", "codex", "--yes"],
+        ])
+        for path in ("README.md", "catalog/README.md", "website/src/content/docs/index.mdx", "website/public/llms.txt"):
+            text = (ROOT / path).read_text()
+            self.assertIn("architecture-planning-first-use.md", text)
+            self.assertNotIn("tree/v0.7.0 --skill architecture-planning", text)

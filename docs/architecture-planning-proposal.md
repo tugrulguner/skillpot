@@ -1,6 +1,6 @@
 # Proposal: architecture-planning
 
-**Design only.** A maintainer has a change in mind but needs to decide where it belongs, which existing guarantees it could break and what to build first. Produce one `architecture-plan.md` that an engineer can challenge before anyone writes code. A small change to an existing component, no change, or a scoped deferral can be the right answer.
+**Historical design record.** See the [source-only implementation](architecture-planning-first-use.md). A maintainer has a change in mind but needs to decide where it belongs, which existing guarantees it could break and what to build first. Produce one `architecture-plan.md` that an engineer can challenge before anyone writes code. A small change to an existing component, no change, or a scoped deferral can be the right answer.
 
 Use `change-impact` to assess consequences of an already specified change, `decision-brief` for a recommendation without an engineering design, and `release-verification` to establish what actually shipped. Here the work is to choose a structure and show how its parts would satisfy an agreed contract.
 

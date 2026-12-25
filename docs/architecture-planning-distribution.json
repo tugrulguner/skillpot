@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "source_commit": "c2c2715cf9cf51b0e1a5abaf069df177dd91ea67",
+  "selection_ref": "c2c2715cf9cf51b0e1a5abaf069df177dd91ea67",
+  "skill": "architecture-planning",
+  "node": "v26.12.1",
+  "installer": "skills@1.7.6",
+  "agent": "codex",
+  "commands": [
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "add",
+      "https://github.com/tugrulguner/skillpot/tree/c2c2715cf9cf51b0e1a5abaf069df177dd91ea67",
+      "--skill",
+      "architecture-planning",
+      "--agent",
+      "codex",
+      "--yes"
+    ],
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "list",
+      "--json"
+    ],
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "remove",
+      "architecture-planning",
+      "--agent",
+      "codex",
+      "--yes"
+    ]
+  ],
+  "placement": {
+    ".agents/skills/architecture-planning": "copy"
+  },
+  "lock": {
+    "source": "tugrulguner/skillpot",
+    "ref": "c2c2715cf9cf51b0e1a5abaf069df177dd91ea67",
+    "sourceType": "github",
+    "skillPath": "skills/architecture-planning/SKILL.md",
+    "computedHash": "561b37828980021c72b06f580903b51dec3742c2791adbff98b0c796fb991564"
+  },
+  "listed_names": [
+    "architecture-planning"
+  ],
+  "list_scope": "project",
+  "selected_removal": true,
+  "lock_cleanup": true,
+  "sibling_preserved": true,
+  "files": {
+    "LICENSE": {
+      "source_sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958",
+      "installed_sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+    },
+    "SKILL.md": {
+      "source_sha256": "7e6e0c242b71162368de4bd271b6e2c31ed473a815d4d809e849154b21310a75",
+      "installed_sha256": "7e6e0c242b71162368de4bd271b6e2c31ed473a815d4d809e849154b21310a75"
+    },
+    "assets/checklist.md": {
+      "source_sha256": "bcac7f99379604fc861f7b4852c73502a8a76ffdec4d5392bdd8fc3ec562ac52",
+      "installed_sha256": "bcac7f99379604fc861f7b4852c73502a8a76ffdec4d5392bdd8fc3ec562ac52"
+    },
+    "assets/practice/README.md": {
+      "source_sha256": "b3417dd69c3129750008029e7c041c7ab381e6df417f1f067c2c9b78eeb3e0fa",
+      "installed_sha256": "b3417dd69c3129750008029e7c041c7ab381e6df417f1f067c2c9b78eeb3e0fa"
+    },
+    "assets/practice/inputs/packet.json": {
+      "source_sha256": "506b95a2b900e436fbe6b6ea7c299fa79bc417230d7116719e19aba2c3260a22",
+      "installed_sha256": "506b95a2b900e436fbe6b6ea7c299fa79bc417230d7116719e19aba2c3260a22"
+    },
+    "assets/practice/request.md": {
+      "source_sha256": "68b371fad974744da647326ab0d35ca5c7cd9bae789c488275594ca0cf4459e3",
+      "installed_sha256": "68b371fad974744da647326ab0d35ca5c7cd9bae789c488275594ca0cf4459e3"
+    },
+    "assets/report-template.md": {
+      "source_sha256": "b88cf542d91362fc9aefee5cb23aac0314230bbfbf8424e53e6b6f954e1da6e2",
+      "installed_sha256": "b88cf542d91362fc9aefee5cb23aac0314230bbfbf8424e53e6b6f954e1da6e2"
+    },
+    "compatibility.md": {
+      "source_sha256": "c3a8a74f9f716eace83b1fd995a99d6ec020323a0c67e7d166c948891205dde8",
+      "installed_sha256": "c3a8a74f9f716eace83b1fd995a99d6ec020323a0c67e7d166c948891205dde8"
+    },
+    "provenance.md": {
+      "source_sha256": "946b0334e0605887613495563c982afc8d390d7b224c64b57de50acda8246933",
+      "installed_sha256": "946b0334e0605887613495563c982afc8d390d7b224c64b57de50acda8246933"
+    }
+  },
+  "selected_lock_names": [
+    "architecture-planning"
+  ],
+  "no_global_install": true,
+  "scope": "Public immutable source; project-local filesystem distribution only. No native activation, task evaluation, or universal compatibility."
+}
