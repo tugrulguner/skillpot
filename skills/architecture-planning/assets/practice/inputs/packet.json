@@ -1,0 +1,104 @@
+{
+  "repository": "tugrulguner/skillpot",
+  "revision": "fcdb87aaf70e30eea46180f10a56d8327b2fd540",
+  "sources": {
+    "MAP": {
+      "path": "website/public/llms.txt",
+      "start": 1,
+      "end": 30,
+      "text": "# SkillPot\n\nSkillPot is a library of practical, selectively installable agent instructions. It is not an agent runtime, registry, or installer. Published collection v0.7.0 is pinned at commit 6aeda1277d72525cdbebc1ade7cfc902cfdb3ec4 and contains twenty-one bundles, including invariant-audit 0.1.0 and performance-investigation 0.1.0. Upstream product projects remain canonical.\n\n## Start\nPublished v0.7.0 contains twenty-one skills, including all previously published workflows plus release-verification and audit-evidence. Install only claim-check with `npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.7.0 --skill claim-check` (Node.js 22.20+ and Git required). See the [claim-check first-use guide](https://github.com/tugrulguner/skillpot/blob/main/docs/claim-check-first-use.md). Change-impact maps a specified code change to evidence-backed consequences in impact.md and focused check recommendations in verification.md, without modifying code or running tests by default. Static dependency evidence is not runtime reachability. See its [one-command first-use guide](https://github.com/tugrulguner/skillpot/blob/main/docs/change-impact-first-use.md). Bug-repro produces a minimized runnable reproducer, regression test and repro.md with actual command evidence under explicit execution permission, without silently fixing the target. Not reproduced and Blocked are valid outcomes. See the [bug-repro first-use guide](https://github.com/tugrulguner/skillpot/blob/main/docs/bug-repro-first-use.md). Incident-triage produces incident.md and timeline.md from bounded symptoms/logs, with observed impact, source-linked events, supporting/contradicting hypotheses and next checks. Inspection-only by default; no implicit diagnostics, production changes or claimed fix from a passing retry. See its [incident-triage first-use guide](https://github.com/tugrulguner/skillpot/blob/main/docs/incident-triage-first-use.md). Benchmark-audit reviews existing evidence into benchmark-audit.md with four claim-level verdicts and explicit evidence boundaries; inspection-only, without benchmark or model execution. See the [benchmark-audit first-use guide](https://github.com/tugrulguner/skillpot/blob/main/docs/benchmark-audit-first-use.md). This discovery establishes availability, not task efficacy. Document-actions extracts source-stated assignments and requirements into actions.md and questions.md, keeping proposals and completed/cancelled history separate, deadlines verbatim and conflicts explicit. It does not invent acceptance or operate a task tracker. Decision-brief produces a proposed recommendation and evidence ledger from a bounded input packet; it does not accept or implement the decision. Use the stable v0.7.0 checkout for any selected released workflow; current first-use steps select the immutable v0.7.0 tag. Refpot is a preview and repository-readiness remains experimental. Claude Code, Cursor, Codex and Hermes use their documented native skill mechanisms. Installation copies instructions, not product dependencies or additional authority. Full MIT source notices are retained per package.\n\n- [Experiment-design published first use](https://github.com/tugrulguner/skillpot/blob/main/docs/experiment-design-first-use.md): prospective, permission-aware experiment.md with causal contrasts and frozen schedule/analysis; no execution by default.\n- [Verification-loop published first use](https://github.com/tugrulguner/skillpot/blob/main/docs/verification-loop-first-use.md): version 0.2.0 executes within existing local authorization, discovers documented commands and produces acceptance-linked verification.md. It plans without execution permission, offers optional qualified project recipes and incident-backed diff-triggered rule candidates, and requires separate repair/policy approval.\n- [Invariant-audit published first use](https://github.com/tugrulguner/skillpot/blob/main/docs/invariant-audit-first-use.md): 0.1.0 inspects one named guarantee against bounded source/observations and produces seven-section invariant-audit.md; inspection-first, not formal proof or execution evidence. Nine-file installation, exact lock/list/removal and sibling preservation verified; not native activation or task efficacy.\n- [Quick start](https://skillpot.modepot.io/quickstart/)\n- [Catalogue](https://skillpot.modepot.io/catalogue/)\n- [Host setup](https://skillpot.modepot.io/host-setup/)\n- [Document-actions release-pinned first use](https://skillpot.modepot.io/host-setup/#try-document-actions-from-pinned-source)\n\n- [Performance-investigation published first use](https://github.com/tugrulguner/skillpot/blob/main/docs/performance-investigation-first-use.md): 0.1.0 investigates one measured symptom into seven-section investigation.md; distinguishes causal diagnosis from benchmark-claim audit, separates known from unresolved findings, and proposes the smallest permission-aware follow-up. Eleven-file installation/hash/lock/list/removal and sibling preservation verified; no default execution, native activation or efficacy claim.\n\n- [Release-verification published first use](https://github.com/tugrulguner/skillpot/blob/main/docs/release-verification-first-use.md): verifies publication, discovery and consumer results in release-verification.md. Included in v0.7.0.\n\n- [Audit-evidence published first use](https://github.com/tugrulguner/skillpot/blob/main/docs/audit-evidence-first-use.md): maps assertions to records in evidence-index.md. Included in v0.7.0.\n\n## Learn and maintain\n- [Authoring contract overview](https://skillpot.modepot.io/authoring/)\n- [Provenance and refresh](https://skillpot.modepot.io/provenance-refresh/)\n- [Limits and guarantees](https://skillpot.modepot.io/limits/)\n\n## Canonical source\n- [SkillPot repository](https://github.com/tugrulguner/skillpot)\n- [Source skill contract](https://github.com/tugrulguner/skillpot/blob/main/docs/skill-contract.md)\n- [Pinned release v0.7.0](https://github.com/tugrulguner/skillpot/releases/tag/v0.7.0)\n"
+    },
+    "HOME": {
+      "path": "website/src/content/docs/index.mdx",
+      "start": 18,
+      "end": 22,
+      "text": "Published v0.7.0 contains twenty-one skills, including invariant-audit 0.1.0 and performance-investigation 0.1.0. Each keeps its existing task permissions and maturity boundaries; publication is not an efficacy claim. Choose one task from the [catalogue](/catalogue/). Claude Code, Cursor, Codex and Hermes are example hosts, not SkillPot dependencies.\n\n<div className=\"install\"><strong>Install one published skill</strong><code>{'npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.7.0 --skill claim-check'}</code><a href=\"https://github.com/tugrulguner/skillpot/blob/main/docs/claim-check-first-use.md\">Claim-check first-use guide →</a></div>\n\nThis installs only claim-check from the immutable v0.7.0 release using the standard Skills CLI; Node.js 22.20+ and Git are required. Publication does not establish task efficacy. For the stable release, see [v0.7.0](https://github.com/tugrulguner/skillpot/releases/tag/v0.7.0) and the [quick start](/quickstart/). Installation does not install product dependencies. Use the host's existing permissions and ask before dependencies, paid services or publication.\n"
+    },
+    "CAT": {
+      "path": "catalog/README.md",
+      "start": 48,
+      "end": 56,
+      "text": "## Claim-check — included in v0.7.0\n\nThe original **[claim-check](../skills/claim-check/SKILL.md)** bundle is in current\nsource and in the published v0.7.0 collection. Use the standard Skills CLI to\ninstall only this skill from the release tag:\n\n```sh\nnpx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.7.0 --skill claim-check\n```\n"
+    },
+    "GUIDE": {
+      "path": "docs/quickstart.md",
+      "start": 70,
+      "end": 79,
+      "text": "That immutable public revision is the published `v0.7.0` collection and includes all\ntwenty-one skills, including decision-brief, document-actions, invariant-audit and performance-investigation, and their worked examples. Examples retain their\nown historical product pins; they are not new runtime evidence for these guides.\nYou may choose a newer reviewed published revision, but record its exact commit; do\nnot silently refresh instructions. Read the chosen `SKILL.md`, provenance, compatibility\nand complete license before granting access or running commands.\n\nThe immutable v0.7.0 archive retains older setup commands that select v0.6.0 and prepublication metadata.\nKeep this selected v0.7.0 checkout when following the current guide; do not rerun older\ncheckout commands from tagged documentation. Current publication labels do not rewrite the archive.\n"
+    },
+    "UNIT": {
+      "path": "website/tests/unit/content.test.mjs",
+      "start": 9,
+      "end": 20,
+      "text": "const publishedInstall = 'npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.7.0 --skill claim-check';\n\ntest('published discovery selects v0.7.0 and describes twenty-one available bundles', async () => {\n  const [home, catalogue, map] = await Promise.all([\n    read('src/content/docs/index.mdx'), read('src/content/docs/catalogue.md'), read('public/llms.txt'),\n  ]);\n  for (const text of [home, catalogue, map]) {\n    assert.match(text, /v0\\.7\\.0/);\n    assert.match(text, /invariant-audit/);\n    assert.match(text, /performance-investigation/);\n  }\n  for (const text of [home, catalogue, map]) assert.ok(text.includes(publishedInstall));\n"
+    },
+    "SYNC": {
+      "path": "website/scripts/sync-docs.mjs",
+      "start": 7,
+      "end": 19,
+      "text": "const pages = [\n  ['quickstart', 'Quick start', 'README.md', 'Quick start', 'Choose a workflow'],\n  ['catalogue', 'Catalogue', 'catalog/README.md'],\n  ['host-setup', 'Host setup', 'docs/quickstart.md'],\n  ['authoring', 'Authoring reference', 'docs/skill-contract.md'],\n  ['provenance-refresh', 'Provenance and refresh', 'docs/release-policy.md'],\n  ['limits', 'Boundaries', 'README.md', 'Boundaries', 'Community and contributing'],\n];\nawait mkdir(resolve(site, 'src/content/docs'), { recursive: true });\nfor (const [slug, title, filename, start, end] of pages) {\n  const source = await readFile(resolve(repo, filename), 'utf8');\n  const text = rewriteLinks(canonicalBody(source, filename, start, end), filename);\n  await writeFile(resolve(site, `src/content/docs/${slug}.md`), `---\\ntitle: ${title}\\ndescription: Canonical SkillPot ${title.toLowerCase()} guidance.\\n---\\n\\n<!-- Generated from ${filename}; edit the repository source, not this file. -->\\n\\n${text}\\n\\n[Download this guide as Markdown](https://skillpot.modepot.io/downloads/${slug}.md).\\n`);\n"
+    },
+    "DOWNLOAD": {
+      "path": "website/scripts/emit-markdown-downloads.mjs",
+      "start": 6,
+      "end": 16,
+      "text": "const source = join(root, 'src/content/docs');\nconst out = join(root, 'dist/downloads');\nconst pages = ['quickstart', 'catalogue', 'host-setup', 'authoring', 'provenance-refresh', 'limits'];\nawait mkdir(out, { recursive: true });\nfor (const page of pages) {\n  const raw = await readFile(join(source, `${page}.md`), 'utf8');\n  const match = raw.match(/^---\\r?\\n([\\s\\S]*?)\\r?\\n---\\r?\\n([\\s\\S]*)$/);\n  if (!match) throw new Error(`Missing frontmatter or content for ${page}`);\n  const title = match[1].match(/^title:\\s*(.+)$/m)?.[1];\n  if (!title || !match[2].trim()) throw new Error(`Incomplete canonical Markdown source: ${page}`);\n  await writeFile(join(out, `${page}.md`), `# ${title}\\n\\n${match[2].trim()}\\n`);\n"
+    },
+    "BUILD": {
+      "path": "website/package.json",
+      "start": 10,
+      "end": 14,
+      "text": "    \"dev\": \"astro dev\",\n    \"sync:docs\": \"node scripts/sync-docs.mjs\",\n    \"check\": \"npm run sync:docs && astro check\",\n    \"test\": \"node --test tests/unit/*.test.mjs\",\n    \"build\": \"npm run check && npm test && astro build && node scripts/emit-markdown-downloads.mjs && npm run test:output\",\n"
+    },
+    "VERIFY": {
+      "path": "website/scripts/verify-site.mjs",
+      "start": 4,
+      "end": 18,
+      "text": "const routes = ['', 'quickstart/', 'catalogue/', 'host-setup/', 'authoring/', 'provenance-refresh/', 'limits/'];\nconst assets = ['assets/skillpot-lockup.png', 'assets/skillpot-mark.svg', 'assets/skillpot-workflow.png', 'llms.txt', 'robots.txt', 'sitemap.xml', ...['quickstart','catalogue','host-setup','authoring','provenance-refresh','limits'].map(p => `downloads/${p}.md`)];\nconst digest = bytes => createHash('sha256').update(bytes).digest('hex');\nfor (const route of routes) {\n  const response = await fetch(new URL('/' + route, origin), { signal: AbortSignal.timeout(15000) });\n  if (!response.ok) throw new Error(`${route || '/'}: HTTP ${response.status}`);\n  const actual = await response.text();\n  const expected = await readFile(`dist/${route}index.html`, 'utf8');\n  if (digest(actual) !== digest(expected)) throw new Error(`${route || '/'} does not match this built artifact`);\n}\nfor (const path of assets) {\n  const response = await fetch(new URL('/' + path, origin), { signal: AbortSignal.timeout(15000) });\n  if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);\n  if (digest(Buffer.from(await response.arrayBuffer())) !== digest(await readFile(`dist/${path}`))) throw new Error(`${path} byte mismatch`);\n}\n"
+    },
+    "DEPLOY": {
+      "path": ".github/workflows/deploy-website.yml",
+      "start": 44,
+      "end": 62,
+      "text": "      - run: npm run build\n        working-directory: website\n      - run: npm run test:browser\n        working-directory: website\n      - name: Deploy the verified static artifact\n        working-directory: website\n        env:\n          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}\n          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}\n        run: |\n          test -n \"$CLOUDFLARE_ACCOUNT_ID\" || { echo 'Configure CLOUDFLARE_ACCOUNT_ID for production'; exit 1; }\n          test -n \"$CLOUDFLARE_API_TOKEN\" || { echo 'Configure CLOUDFLARE_API_TOKEN for production'; exit 1; }\n          node node_modules/wrangler/bin/wrangler.js deploy\n      - name: Verify public content after DNS and TLS propagation\n        working-directory: website\n        run: |\n          for attempt in $(seq 1 20); do\n            echo \"Verifying deployed content (attempt $attempt/20)\"\n            if node scripts/verify-site.mjs; then exit 0; fi\n"
+    },
+    "BROWSER": {
+      "path": "website/tests/browser/decision-brief.spec.mjs",
+      "start": 5,
+      "end": 10,
+      "text": "  await expect(page.locator('.overview')).toContainText('decision-brief');\n  await expect(page.locator('.overview')).toContainText('Published v0.7.0 includes');\n  await expect(page.locator('.install code')).toHaveText('npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.7.0 --skill claim-check');\n  await expect(page.locator('.overview')).toContainText('Published v0.7.0 contains twenty-one skills');\n  await expect(page.locator('.overview').getByRole('link', { name: 'v0.7.0', exact: true })).toHaveAttribute('href', 'https://github.com/tugrulguner/skillpot/releases/tag/v0.7.0');\n  await page.goto('/catalogue/');\n"
+    }
+  },
+  "probe": {
+    "commit": "fcdb87aaf70e30eea46180f10a56d8327b2fd540",
+    "node": "v26.12.1",
+    "argv": [
+      "node",
+      "--test",
+      "--test-name-pattern=^published discovery",
+      "tests/unit/content.test.mjs"
+    ],
+    "results": [
+      {
+        "case": "baseline",
+        "exit": 0,
+        "map_sha256": "079e7290db8bcaa3fd9eded851ef1cb805b30cd1420a55655894a819623e28a9"
+      },
+      {
+        "case": "stale-only",
+        "exit": 1,
+        "map_sha256": "ac53e8ff1108c323f59da5c3b3f912307b7dc3596ac92ac7b2480888b6f8e30b"
+      },
+      {
+        "case": "conflict",
+        "exit": 0,
+        "map_sha256": "732ce49064cd5ef2fa742b1a0147dfd11058e0fe0bc4f7db6c6890118c2f2b85"
+      },
+      {
+        "case": "restored",
+        "exit": 0,
+        "map_sha256": "079e7290db8bcaa3fd9eded851ef1cb805b30cd1420a55655894a819623e28a9"
+      }
+    ]
+  }
+}
