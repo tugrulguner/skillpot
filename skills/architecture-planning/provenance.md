@@ -1,0 +1,3 @@
+# Provenance
+
+Original SkillPot instructions, maintained by tugrulguner under the included MIT license. Derived from the [accepted design](https://github.com/tugrulguner/skillpot/blob/ba748a7321e2eff1c1b73551b7142722a528834c/docs/architecture-planning-proposal.md). The [practice task and input packet](https://github.com/tugrulguner/skillpot/tree/ba748a7321e2eff1c1b73551b7142722a528834c/examples/architecture-planning-proposal) are copied unchanged. The packet includes excerpts from [SkillPot](https://github.com/tugrulguner/skillpot/tree/fcdb87aaf70e30eea46180f10a56d8327b2fd540) under the same license and a derived isolated test summary, not evidence of a production incident. Preserve those revisions when refreshing the procedure. Expected answers are excluded.

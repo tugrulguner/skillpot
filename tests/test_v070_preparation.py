@@ -27,6 +27,9 @@ class V070PreparationTests(unittest.TestCase):
         self.assertIn("**Older-command warning:**", notes)
         previous = json.loads((RELEASES / "v0.6.0-distribution.json").read_text())
         bundles = {p.parent.name: p.parent for p in (ROOT / "skills").glob("*/SKILL.md")}
+        # Only the published inventory belongs in the frozen release check.
+        self.assertIn("architecture-planning", bundles)
+        del bundles["architecture-planning"]
         self.assertEqual(set(bundles) - set(previous["skills"]), NEW)
         self.assertEqual(len(bundles), 21)
         self.assertEqual(sum(p.is_file() for d in bundles.values() for p in d.rglob("*")), 150)

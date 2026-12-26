@@ -77,3 +77,12 @@ test('release history and current source excerpts are distinguished', async () =
   assert.match(excerpt, /published collection v0\.7\.0/);
   assert.match(excerpt, /generated from current source/);
 });
+
+test('architecture planning stays separate from the published install', async () => {
+  for (const path of ['src/content/docs/index.mdx', 'src/content/docs/catalogue.md', 'public/llms.txt']) {
+    const text = await read(path);
+    assert.match(text, /source only[^\n]*architecture-planning-first-use\.md[^\n]*not in v0\.7\.0|Architecture planning — source only\n\n[^\n]*not in v0\.7\.0[^\n]*architecture-planning-first-use\.md/i);
+    assert.ok(text.includes(publishedInstall));
+    assert.doesNotMatch(text, /tree\/v0\.7\.0 --skill architecture-planning/);
+  }
+});

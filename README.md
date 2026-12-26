@@ -97,6 +97,8 @@ instructions grants no additional authority.
 
 ## Choose a workflow
 
+**Source only:** [Architecture planning](docs/architecture-planning-first-use.md) compares designs and maps requirements to staged checks and rollback in `architecture-plan.md`. It is not in v0.7.0; use the separately pinned guide.
+
 [Audit-evidence](docs/audit-evidence-first-use.md) maps assertions to records, provenance and limits. It is included in v0.7.0.
 
 [Release-verification](docs/release-verification-first-use.md) is included in v0.7.0. It checks publication, discovery and consumer delivery without granting release authority.
