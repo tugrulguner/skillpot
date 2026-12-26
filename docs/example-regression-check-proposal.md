@@ -1,6 +1,6 @@
 # Proposal: example-regression-check
 
-**Design only.** A maintainer upgrading a dependency needs to know which real workflows still work. Running every example and comparing exit codes misses two important cases: both versions can be wrong, and the new version can be right precisely where its behavior differs. Start with the consumer contract, not a snapshot of the old output.
+**Historical design record.** See the [source-only implementation](example-regression-check-first-use.md). A maintainer upgrading a dependency needs to know which real workflows still work. Running every example and comparing exit codes misses two important cases: both versions can be wrong, and the new version can be right precisely where its behavior differs. Start with the consumer contract, not a snapshot of the old output.
 
 Use this for feature-to-example coverage and paired behavior checks. Use `bug-repro` for reducing one failure, `verification-loop` for the wider acceptance process and `release-verification` for publication and delivery. This is not a performance test or a ship decision.
 
