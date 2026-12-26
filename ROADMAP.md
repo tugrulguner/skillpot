@@ -198,7 +198,8 @@ These entries do not claim completed evaluations or authorize implementation.
       Record actual commands, package/runtime versions and results, distinguish setup
       failures from regressions, and name coverage gaps. Execution, dependency changes
       and external-service access require explicit scope; example presence alone does
-      not establish coverage or a passing regression check.
+      not establish coverage or a passing regression check. See the
+      [design proposal and executed Dexpot comparison](docs/example-regression-check-proposal.md).
 - [ ] Implement `change-qualification`: agree on scope, baseline, and ship/no-ship
       criteria before implementation. For authorized work, compare exact baseline
       and candidate builds with independent correctness checks, relevant failure
