@@ -6,6 +6,10 @@ This is an executed, retrospective comparison of two published Dexpot versions, 
 
 The [repeated query example](inputs/examples/repeated_query.py) and [MIT notice](inputs/LICENSE) are unchanged from [Dexpot 0.11.1](https://github.com/tugrulguner/dexpot/tree/339acdf54293692bc805af223fc0e67fc4344491) and [0.11.2](https://github.com/tugrulguner/dexpot/tree/3fc1b457044df4b464af80a247dd2e5fc87eeec1). The [order example](inputs/examples/order_summary.py) and [HTTP client](inputs/check.py) are authored for this proposal. The [filter guide](https://github.com/tugrulguner/dexpot/blob/3fc1b457044df4b464af80a247dd2e5fc87eeec1/examples/README.md#repeated-query-filters), [release fix](https://github.com/tugrulguner/dexpot/blob/3fc1b457044df4b464af80a247dd2e5fc87eeec1/CHANGELOG.md#0112---2026-12-21) and [response tests](https://github.com/tugrulguner/dexpot/blob/3fc1b457044df4b464af80a247dd2e5fc87eeec1/tests/test_response_preparation.py#L55) informed the contract. This is not a blind discovery.
 
+## Checker revision
+
+The [original receipts](history/a009b53/observations.json) belong to the [original checker](https://github.com/tugrulguner/skillpot/blob/a009b531f0b6fe21ca74ae5c1fc477abf11c2974/examples/example-regression-check-proposal/inputs/check.py). Offline review found that a repeated JSON key could hide an earlier value and malformed JSON could interrupt the run. These were simulated checker failures, not observed leaks in Dexpot. The current observations come from a fresh run on both installations with duplicate-key rejection and per-response diagnostics. The case results did not change.
+
 ## Optional authorized reproduction
 
 Only on a trusted POSIX machine with explicit installation, execution and loopback permission. Start in `inputs/` with `ENV_ROOT` set to a new absolute directory path outside the checkout under an owned parent, CPython 3.14.7 available and uv installed. Inspect the scripts first. Keep the environments separate. This installs public wheels into fresh environments and starts short-lived local servers. No external API, credential or database is needed. Run each command separately, checking setup before continuing.

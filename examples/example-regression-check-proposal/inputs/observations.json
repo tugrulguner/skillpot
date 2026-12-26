@@ -20,7 +20,7 @@
     ],
     "cwd": "inputs",
     "exit": 1,
-    "stdout_sha256": "1c12f075b2ca6a46dec1711ef8bfdb7f9e275fc90a5f2539f0ae0723850b0a34",
+    "stdout_sha256": "64a7f660ac6126efcccfccf4a2bdada67ad7bd4ca3f435a9f5cc67909218ad57",
     "stderr_sha256": "8a18f2bcd0be260aa1d70609972391dead0349430d4209ebd8d8a5795631fa32",
     "stdout": {
       "machine": "arm64",
@@ -101,7 +101,7 @@
         ]
       },
       "sources": {
-        "check.py": "9611fe407762f550191f3ee095f3773bb153d49129d99ec9ec4a6522d3a936b1",
+        "check.py": "d6d629dccbe2d5766c4d2861cf0523d8dc78644cfef61f928795e177efc9ceef",
         "examples/order_summary.py": "9678732ab4e17f8c037c7750757556e3592d3a23b2b7d3d2d5292fcf663909b4",
         "examples/repeated_query.py": "40a8049735fb7f6dff7de35525c006d252eb0252c0c48b569b5b130007d2276a"
       }
@@ -117,7 +117,7 @@
     ],
     "cwd": "inputs",
     "exit": 0,
-    "stdout_sha256": "723999c0ee7d53ed8efbd44ecc0b9fa85343185d83faa6b54e97b88d80f08a5e",
+    "stdout_sha256": "074d3592f0b6c9b37a8a11f57e0ee66118c86cdbb385a1fa2c6926a09c520aa6",
     "stderr_sha256": "12312535ab6a917316e41dbb0cb7ee689dc8266d592e59bd16a9180c7391254f",
     "stdout": {
       "machine": "arm64",
@@ -198,7 +198,7 @@
         ]
       },
       "sources": {
-        "check.py": "9611fe407762f550191f3ee095f3773bb153d49129d99ec9ec4a6522d3a936b1",
+        "check.py": "d6d629dccbe2d5766c4d2861cf0523d8dc78644cfef61f928795e177efc9ceef",
         "examples/order_summary.py": "9678732ab4e17f8c037c7750757556e3592d3a23b2b7d3d2d5292fcf663909b4",
         "examples/repeated_query.py": "40a8049735fb7f6dff7de35525c006d252eb0252c0c48b569b5b130007d2276a"
       }

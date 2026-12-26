@@ -1,0 +1,222 @@
+{
+  "0.11.1": {
+    "wheel": "dexpot-0.11.1-py3-none-any.whl",
+    "sha256": "c5aef2133295b7aa2e8ec82a4b8fcb64a839a617fc1b0d48ef30e869d2bdf471",
+    "matched_package_files": 23,
+    "tag_commit": "339acdf54293692bc805af223fc0e67fc4344491"
+  },
+  "0.11.2": {
+    "wheel": "dexpot-0.11.2-py3-none-any.whl",
+    "sha256": "2f8cd7f474fe4a6aa168c7a5df41a4c39c1a6b428dcdd4cb2012d7e55c04a3da",
+    "matched_package_files": 23,
+    "tag_commit": "3fc1b457044df4b464af80a247dd2e5fc87eeec1"
+  },
+  "baseline": {
+    "argv": [
+      "<0.11.1>/bin/python",
+      "-IB",
+      "check.py",
+      "0.11.1"
+    ],
+    "cwd": "inputs",
+    "exit": 1,
+    "stdout_sha256": "1c12f075b2ca6a46dec1711ef8bfdb7f9e275fc90a5f2539f0ae0723850b0a34",
+    "stderr_sha256": "8a18f2bcd0be260aa1d70609972391dead0349430d4209ebd8d8a5795631fa32",
+    "stdout": {
+      "machine": "arm64",
+      "os": "Darwin",
+      "packages": {
+        "dexpot": [
+          "0.11.1",
+          "lib/python3.14/site-packages/dexpot/__init__.py",
+          "e262b296ac1a92aa18f1339e1d183af53794dd1611c83b59a7eeddcd8f8e8146"
+        ],
+        "msgspec": [
+          "0.20.0",
+          "lib/python3.14/site-packages/msgspec/__init__.py",
+          "d5330f3406745b0ffde3a1ed17bc20dc5ec47bc5362939520138d710d2202f26"
+        ]
+      },
+      "python": "3.14.7",
+      "results": {
+        "order_summary.py": [
+          {
+            "body": "{\"available\":2}",
+            "case": "plain",
+            "passed": true,
+            "path": "/stock",
+            "status": 200
+          },
+          {
+            "body": "{\"detail\":\"internal server error\"}",
+            "case": "mixed",
+            "passed": false,
+            "path": "/order",
+            "status": 500
+          },
+          {
+            "body": "[\"packed\",2]",
+            "case": "tagged",
+            "passed": true,
+            "path": "/packed",
+            "status": 200
+          },
+          {
+            "body": "{\"detail\":\"internal server error\"}",
+            "case": "invalid",
+            "passed": true,
+            "path": "/bad",
+            "status": 500
+          },
+          {
+            "body": "{\"available\":2}",
+            "case": "recovery",
+            "passed": true,
+            "path": "/stock",
+            "status": 200
+          }
+        ],
+        "repeated_query.py": [
+          {
+            "body": "{\"items\":[\"tea\",\"bread\"]}",
+            "case": "both",
+            "passed": true,
+            "path": "/items?category=food&category=drinks",
+            "status": 200
+          },
+          {
+            "body": "{\"items\":[\"tea\",\"bread\",\"soap\"]}",
+            "case": "omitted",
+            "passed": true,
+            "path": "/items",
+            "status": 200
+          },
+          {
+            "body": "{\"items\":[]}",
+            "case": "empty",
+            "passed": true,
+            "path": "/items?category=",
+            "status": 200
+          }
+        ]
+      },
+      "sources": {
+        "check.py": "9611fe407762f550191f3ee095f3773bb153d49129d99ec9ec4a6522d3a936b1",
+        "examples/order_summary.py": "9678732ab4e17f8c037c7750757556e3592d3a23b2b7d3d2d5292fcf663909b4",
+        "examples/repeated_query.py": "40a8049735fb7f6dff7de35525c006d252eb0252c0c48b569b5b130007d2276a"
+      }
+    },
+    "diagnostic": null
+  },
+  "candidate": {
+    "argv": [
+      "<0.11.2>/bin/python",
+      "-IB",
+      "check.py",
+      "0.11.2"
+    ],
+    "cwd": "inputs",
+    "exit": 0,
+    "stdout_sha256": "723999c0ee7d53ed8efbd44ecc0b9fa85343185d83faa6b54e97b88d80f08a5e",
+    "stderr_sha256": "12312535ab6a917316e41dbb0cb7ee689dc8266d592e59bd16a9180c7391254f",
+    "stdout": {
+      "machine": "arm64",
+      "os": "Darwin",
+      "packages": {
+        "dexpot": [
+          "0.11.2",
+          "lib/python3.14/site-packages/dexpot/__init__.py",
+          "e262b296ac1a92aa18f1339e1d183af53794dd1611c83b59a7eeddcd8f8e8146"
+        ],
+        "msgspec": [
+          "0.20.0",
+          "lib/python3.14/site-packages/msgspec/__init__.py",
+          "d5330f3406745b0ffde3a1ed17bc20dc5ec47bc5362939520138d710d2202f26"
+        ]
+      },
+      "python": "3.14.7",
+      "results": {
+        "order_summary.py": [
+          {
+            "body": "{\"available\":2}",
+            "case": "plain",
+            "passed": true,
+            "path": "/stock",
+            "status": 200
+          },
+          {
+            "body": "{\"available\":2}",
+            "case": "mixed",
+            "passed": true,
+            "path": "/order",
+            "status": 200
+          },
+          {
+            "body": "[\"packed\",2]",
+            "case": "tagged",
+            "passed": true,
+            "path": "/packed",
+            "status": 200
+          },
+          {
+            "body": "{\"detail\":\"internal server error\"}",
+            "case": "invalid",
+            "passed": true,
+            "path": "/bad",
+            "status": 500
+          },
+          {
+            "body": "{\"available\":2}",
+            "case": "recovery",
+            "passed": true,
+            "path": "/stock",
+            "status": 200
+          }
+        ],
+        "repeated_query.py": [
+          {
+            "body": "{\"items\":[\"tea\",\"bread\"]}",
+            "case": "both",
+            "passed": true,
+            "path": "/items?category=food&category=drinks",
+            "status": 200
+          },
+          {
+            "body": "{\"items\":[\"tea\",\"bread\",\"soap\"]}",
+            "case": "omitted",
+            "passed": true,
+            "path": "/items",
+            "status": 200
+          },
+          {
+            "body": "{\"items\":[]}",
+            "case": "empty",
+            "passed": true,
+            "path": "/items?category=",
+            "status": 200
+          }
+        ]
+      },
+      "sources": {
+        "check.py": "9611fe407762f550191f3ee095f3773bb153d49129d99ec9ec4a6522d3a936b1",
+        "examples/order_summary.py": "9678732ab4e17f8c037c7750757556e3592d3a23b2b7d3d2d5292fcf663909b4",
+        "examples/repeated_query.py": "40a8049735fb7f6dff7de35525c006d252eb0252c0c48b569b5b130007d2276a"
+      }
+    },
+    "diagnostic": null
+  },
+  "wrong-version": {
+    "argv": [
+      "<0.11.2>/bin/python",
+      "-IB",
+      "check.py",
+      "0.11.1"
+    ],
+    "cwd": "inputs",
+    "exit": 2,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "58d4b6413c03ca04577654a8464b687e32c6c139ed05331b14f6c395a577e6c6",
+    "stdout": null,
+    "diagnostic": "Incomplete comparison: RuntimeError wrong consumer environment: dexpot\n"
+  }
+}

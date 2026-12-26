@@ -24,9 +24,21 @@ def table(text, columns):
 
 
 class ExampleRegressionProposal(unittest.TestCase):
+    def test_original_receipts_are_not_relabelled_as_the_strict_replay(self):
+        original = (ROOT / 'history/a009b53/observations.json').read_bytes()
+        self.assertEqual(digest(original), '05ee72d9a6fa1399906887256315e20505c9d161016d27fc65597e115d462614')
+        old = json.loads(original)
+        new = json.loads((INPUT / 'observations.json').read_bytes())
+        for side in ('baseline', 'candidate'):
+            previous = old[side]['stdout']
+            self.assertEqual(previous['sources']['check.py'],
+                             '9611fe407762f550191f3ee095f3773bb153d49129d99ec9ec4a6522d3a936b1')
+            self.assertNotEqual(previous['sources']['check.py'], new[side]['stdout']['sources']['check.py'])
+            self.assertEqual(previous['results'], new[side]['stdout']['results'])
+
     def test_recorded_consumers_and_physical_coverage(self):
         raw = (INPUT / 'observations.json').read_bytes()
-        self.assertEqual(digest(raw), '05ee72d9a6fa1399906887256315e20505c9d161016d27fc65597e115d462614')
+        self.assertEqual(digest(raw), 'a1d675d8b7ef88423976592d0c6dbbb1aefae6e4a718b13f81458a1bb98a4334')
         record = json.loads(raw)
         tree = ast.parse((INPUT / 'check.py').read_text())
         cases, = [ast.literal_eval(n.value) for n in tree.body if isinstance(n, ast.Assign)

@@ -62,6 +62,32 @@ def canonical(value):
     return json.dumps(value, sort_keys=True, allow_nan=False)
 
 
+class DuplicateKey(ValueError):
+    pass
+
+
+def unique_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise DuplicateKey
+        result[key] = value
+    return result
+
+
+def check_response(case, path, status, expected, actual, body):
+    row = dict(case=case, path=path, status=actual, body=body, passed=False)
+    try:
+        decoded = canonical(json.loads(body, object_pairs_hook=unique_object))
+    except DuplicateKey:
+        row['diagnostic'] = 'duplicate JSON object key'
+    except (ValueError, RecursionError):
+        row['diagnostic'] = 'malformed JSON or decoder limit exceeded'
+    else:
+        row['passed'] = actual == status and decoded == canonical(expected)
+    return row
+
+
 def run(script, version, packages):
     with socket.socket() as sock:
         sock.bind(('127.0.0.1', 0))
@@ -85,8 +111,7 @@ def run(script, version, packages):
             actual, body = fetch(port, path)
             if child.poll() is not None:
                 raise RuntimeError('server exited during case')
-            passed = actual == status and canonical(json.loads(body)) == canonical(expected)
-            rows.append(dict(case=case, path=path, status=actual, body=body, passed=passed))
+            rows.append(check_response(case, path, status, expected, actual, body))
     finally:
         if child.poll() is None:
             child.terminate()
