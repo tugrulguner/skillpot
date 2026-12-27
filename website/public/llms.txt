@@ -21,6 +21,8 @@ Published v0.7.0 contains twenty-one skills, including all previously published 
 
 - [Architecture planning — source only](https://github.com/tugrulguner/skillpot/blob/main/docs/architecture-planning-first-use.md): compare designs and plan verification and rollback in architecture-plan.md. Not in v0.7.0; use the separately pinned guide.
 
+- [Example regression check — source only](https://github.com/tugrulguner/skillpot/blob/main/docs/example-regression-check-first-use.md): map workflows to examples and paired observations in example-regression.md. Not in v0.7.0; use the pinned guide.
+
 ## Learn and maintain
 - [Authoring contract overview](https://skillpot.modepot.io/authoring/)
 - [Provenance and refresh](https://skillpot.modepot.io/provenance-refresh/)

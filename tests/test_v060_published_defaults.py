@@ -18,7 +18,7 @@ class V060PublishedDefaultsTests(unittest.TestCase):
         skills = record["skills"]
         source = {p.parent.name: p.parent for p in (ROOT / "skills").glob("*/SKILL.md")}
         # The post-v0.6.0 additions have independent distribution receipts.
-        for name in ("release-verification", "audit-evidence", "architecture-planning"):
+        for name in ("release-verification", "audit-evidence", "architecture-planning", "example-regression-check"):
             self.assertIn(name, source)
             del source[name]
         self.assertEqual(set(skills), set(source))

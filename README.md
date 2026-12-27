@@ -97,6 +97,8 @@ instructions grants no additional authority.
 
 ## Choose a workflow
 
+**Source only:** [Example regression check](docs/example-regression-check-first-use.md) compares runnable examples across two versions and identifies coverage gaps in `example-regression.md`. It is not in v0.7.0; use the pinned guide.
+
 **Source only:** [Architecture planning](docs/architecture-planning-first-use.md) compares designs and maps requirements to staged checks and rollback in `architecture-plan.md`. It is not in v0.7.0; use the separately pinned guide.
 
 [Audit-evidence](docs/audit-evidence-first-use.md) maps assertions to records, provenance and limits. It is included in v0.7.0.

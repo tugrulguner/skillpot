@@ -86,3 +86,16 @@ test('architecture planning stays separate from the published install', async ()
     assert.doesNotMatch(text, /tree\/v0\.7\.0 --skill architecture-planning/);
   }
 });
+
+test('example regression check is discoverable without changing the stable selection', async () => {
+  for (const path of ['src/content/docs/index.mdx', 'src/content/docs/catalogue.md', 'public/llms.txt']) {
+    const text = await read(path);
+    const section = text.split(/^## /m).find(part => part.includes('example-regression-check-first-use.md'));
+    assert.ok(section, path);
+    assert.match(section, /source only/i);
+    assert.match(section, /not in v0\.7\.0/i);
+    assert.match(section, /example-regression\.md/);
+    assert.ok(text.includes(publishedInstall));
+    assert.doesNotMatch(text, /tree\/v0\.7\.0 --skill example-regression-check/);
+  }
+});

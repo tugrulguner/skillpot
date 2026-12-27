@@ -25,8 +25,8 @@ class BugReproDistributionTests(unittest.TestCase):
         imported = json.loads((ROOT / "catalog/modepot-sources.json").read_text())["skills"]
         names = {p.parent.name for p in (ROOT / "skills").glob("*/SKILL.md")}
         self.assertEqual(names, {row["name"] for row in imported} | {
-            "repository-readiness", "decision-brief", "document-actions", "claim-check", "change-impact", "bug-repro", "incident-triage", "benchmark-audit", "verification-loop", "experiment-design", "invariant-audit", "performance-investigation", "release-verification", "audit-evidence", "architecture-planning"})
-        self.assertEqual(len(names), 22)
+            "repository-readiness", "decision-brief", "document-actions", "claim-check", "change-impact", "bug-repro", "incident-triage", "benchmark-audit", "verification-loop", "experiment-design", "invariant-audit", "performance-investigation", "release-verification", "audit-evidence", "architecture-planning", "example-regression-check"})
+        self.assertEqual(len(names), 23)
         for file in ["README.md", "catalog/README.md", "website/src/content/docs/index.mdx", "website/public/llms.txt"]:
             text = (ROOT / file).read_text()
             self.assertIn("bug-repro", text, file)

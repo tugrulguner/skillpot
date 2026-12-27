@@ -191,7 +191,7 @@ These entries do not claim completed evaluations or authorize implementation.
       See the [design proposal and worked plan](docs/architecture-planning-proposal.md) and
       [pinned first use](docs/architecture-planning-first-use.md). Isolated installation
       passed; no task evaluation or inclusion in v0.7.0 is claimed.
-- [ ] Implement `example-regression-check`: reuse and create runnable examples under
+- [x] Implement `example-regression-check` 0.1.0 (source only): reuse and create runnable examples under
       `examples/` covering the package's functionalities and real use cases. Maintain
       a feature/use-case-to-example coverage map with expected outcomes and assertions;
       compare baseline and candidate versions, including failure and boundary cases.
@@ -199,7 +199,9 @@ These entries do not claim completed evaluations or authorize implementation.
       failures from regressions, and name coverage gaps. Execution, dependency changes
       and external-service access require explicit scope; example presence alone does
       not establish coverage or a passing regression check. See the
-      [design proposal and executed Dexpot comparison](docs/example-regression-check-proposal.md).
+      [design proposal and executed Dexpot comparison](docs/example-regression-check-proposal.md)
+      and [pinned first use](docs/example-regression-check-first-use.md). Isolated
+      installation and example replay passed; no agent task evaluation is claimed.
 - [ ] Implement `change-qualification`: agree on scope, baseline, and ship/no-ship
       criteria before implementation. For authorized work, compare exact baseline
       and candidate builds with independent correctness checks, relevant failure

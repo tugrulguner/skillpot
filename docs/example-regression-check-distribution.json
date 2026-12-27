@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "source_commit": "f4cf12f86173cf0e340845f692d66c8d946802e4",
+  "selection_ref": "f4cf12f86173cf0e340845f692d66c8d946802e4",
+  "skill": "example-regression-check",
+  "node": "v26.12.1",
+  "installer": "skills@1.7.6",
+  "agent": "codex",
+  "commands": [
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "add",
+      "https://github.com/tugrulguner/skillpot/tree/f4cf12f86173cf0e340845f692d66c8d946802e4",
+      "--skill",
+      "example-regression-check",
+      "--agent",
+      "codex",
+      "--yes"
+    ],
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "list",
+      "--json"
+    ],
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "remove",
+      "example-regression-check",
+      "--agent",
+      "codex",
+      "--yes"
+    ]
+  ],
+  "placement": {
+    ".agents/skills/example-regression-check": "copy"
+  },
+  "lock": {
+    "source": "tugrulguner/skillpot",
+    "ref": "f4cf12f86173cf0e340845f692d66c8d946802e4",
+    "sourceType": "github",
+    "skillPath": "skills/example-regression-check/SKILL.md",
+    "computedHash": "4ec72833fbb82998f270fcc37cbcdd6843f21714c184a375036c54eff142fad5"
+  },
+  "listed_names": [
+    "example-regression-check"
+  ],
+  "list_scope": "project",
+  "selected_removal": true,
+  "lock_cleanup": true,
+  "sibling_preserved": true,
+  "files": {
+    "SKILL.md": {
+      "source_sha256": "1fd035cd445d47d05649162176f453a37c5d226821056fab4f9475d11d3c2fa9",
+      "installed_sha256": "1fd035cd445d47d05649162176f453a37c5d226821056fab4f9475d11d3c2fa9"
+    },
+    "assets/checklist.md": {
+      "source_sha256": "2d58daa525ee208b0ec7485102e93f194aa0d9db5265346de39c8edb7a2a9da5",
+      "installed_sha256": "2d58daa525ee208b0ec7485102e93f194aa0d9db5265346de39c8edb7a2a9da5"
+    },
+    "assets/practice/README.md": {
+      "source_sha256": "ce22ebae4f26c889ca8f09cb3520d34fa83b39ef7976833d24d09ac3a2c9d4e0",
+      "installed_sha256": "ce22ebae4f26c889ca8f09cb3520d34fa83b39ef7976833d24d09ac3a2c9d4e0"
+    },
+    "assets/practice/inputs/LICENSE": {
+      "source_sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958",
+      "installed_sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+    },
+    "assets/practice/inputs/check.py": {
+      "source_sha256": "d6d629dccbe2d5766c4d2861cf0523d8dc78644cfef61f928795e177efc9ceef",
+      "installed_sha256": "d6d629dccbe2d5766c4d2861cf0523d8dc78644cfef61f928795e177efc9ceef"
+    },
+    "assets/practice/inputs/examples/order_summary.py": {
+      "source_sha256": "9678732ab4e17f8c037c7750757556e3592d3a23b2b7d3d2d5292fcf663909b4",
+      "installed_sha256": "9678732ab4e17f8c037c7750757556e3592d3a23b2b7d3d2d5292fcf663909b4"
+    },
+    "assets/practice/inputs/examples/repeated_query.py": {
+      "source_sha256": "40a8049735fb7f6dff7de35525c006d252eb0252c0c48b569b5b130007d2276a",
+      "installed_sha256": "40a8049735fb7f6dff7de35525c006d252eb0252c0c48b569b5b130007d2276a"
+    },
+    "assets/practice/inputs/observations.json": {
+      "source_sha256": "a1d675d8b7ef88423976592d0c6dbbb1aefae6e4a718b13f81458a1bb98a4334",
+      "installed_sha256": "a1d675d8b7ef88423976592d0c6dbbb1aefae6e4a718b13f81458a1bb98a4334"
+    },
+    "assets/practice/task.md": {
+      "source_sha256": "129ecb312839156d8133b53fcf68b00b651e0f1ee4747e63fc16428d20d28760",
+      "installed_sha256": "129ecb312839156d8133b53fcf68b00b651e0f1ee4747e63fc16428d20d28760"
+    },
+    "assets/report-template.md": {
+      "source_sha256": "8278b5a635ed99d08946e9e2c57fa62d7069c661d62d5e2bfdcf801436ec3f00",
+      "installed_sha256": "8278b5a635ed99d08946e9e2c57fa62d7069c661d62d5e2bfdcf801436ec3f00"
+    },
+    "compatibility.md": {
+      "source_sha256": "eb7aea65dbe3aa7c6602bc3f96c8594d6fa40d764719dac8e273ebadf51d3121",
+      "installed_sha256": "eb7aea65dbe3aa7c6602bc3f96c8594d6fa40d764719dac8e273ebadf51d3121"
+    },
+    "provenance.md": {
+      "source_sha256": "2ca63f360a8227500a0b2af9a8d3aebd2edb02f1d1ab51e33dc79643f0482bbd",
+      "installed_sha256": "2ca63f360a8227500a0b2af9a8d3aebd2edb02f1d1ab51e33dc79643f0482bbd"
+    }
+  },
+  "selected_lock_names": [
+    "example-regression-check"
+  ],
+  "no_global_install": true,
+  "scope": "Public immutable source; project-local filesystem distribution only. No native activation, task evaluation, or universal compatibility."
+}

@@ -112,6 +112,10 @@ Source availability is not evidence of task efficacy.
 
 Choose where a system change belongs before implementing it. `architecture-planning` 0.1.0 produces one `architecture-plan.md` with alternatives, interfaces, verification stages and rollback. It is not in v0.7.0. Use the [pinned first-use guide](../docs/architecture-planning-first-use.md).
 
+## Example regression check — source only
+
+`example-regression-check` 0.1.0 maps real workflows to runnable examples, compares two versions and reports missing coverage in `example-regression.md`. See the [pinned first-use guide](../docs/example-regression-check-first-use.md). It is not in v0.7.0.
+
 ## General decision workflow — version 0.1.1 in v0.7.0
 
 Published v0.7.0 contains twenty-one skills. Ten early workflows are the seven imported
