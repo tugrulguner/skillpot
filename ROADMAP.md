@@ -211,7 +211,8 @@ These entries do not claim completed evaluations or authorize implementation.
       the decision, decisive evidence, and limits. Open and verify a pull request
       only for a qualified change and when authorized; otherwise report an
       evidence-backed no-ship decision or an explicit blocker, not a placeholder
-      pull request. Merge and release require separate approval.
+      pull request. Merge and release require separate approval. See the
+      [design proposal and executed verifier trial](docs/change-qualification-proposal.md).
 - [ ] Evaluate `control-evidence-map` as a later, conditional extension: first select
       an exact framework/customer checklist, version, applicability scope, owners and
       assessment period, and review authoritative requirements. Produce `control-map.md`
