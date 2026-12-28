@@ -112,6 +112,10 @@ Source availability is not evidence of task efficacy.
 
 Choose where a system change belongs before implementing it. `architecture-planning` 0.1.0 produces one `architecture-plan.md` with alternatives, interfaces, verification stages and rollback. It is not in v0.7.0. Use the [pinned first-use guide](../docs/architecture-planning-first-use.md).
 
+## Change qualification — source only
+
+`change-qualification` 0.1.0 produces a qualified, no-ship or blocked decision in `change-qualification.md` for one exact candidate. It is not in v0.7.0. See the [pinned guide](../docs/change-qualification-first-use.md).
+
 ## Example regression check — source only
 
 `example-regression-check` 0.1.0 maps real workflows to runnable examples, compares two versions and reports missing coverage in `example-regression.md`. See the [pinned first-use guide](../docs/example-regression-check-first-use.md). It is not in v0.7.0.

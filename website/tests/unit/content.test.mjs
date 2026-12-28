@@ -99,3 +99,16 @@ test('example regression check is discoverable without changing the stable selec
     assert.doesNotMatch(text, /tree\/v0\.7\.0 --skill example-regression-check/);
   }
 });
+
+test('change qualification is discoverable without changing the stable selection', async () => {
+  for (const path of ['src/content/docs/index.mdx', 'src/content/docs/catalogue.md', 'public/llms.txt']) {
+    const text = await read(path);
+    const section = text.split(/\n\n|\n(?=- )/).find(part => part.includes('change-qualification-first-use.md'));
+    assert.ok(section, path);
+    assert.match(text, /change qualification[^\n]*source only|source only[^\n]*change qualification/i);
+    assert.match(section, /not in v0\.7\.0/i);
+    assert.match(section, /change-qualification\.md/);
+    assert.ok(text.includes(publishedInstall));
+    assert.doesNotMatch(text, /tree\/v0\.7\.0 --skill change-qualification/);
+  }
+});

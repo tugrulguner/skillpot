@@ -202,7 +202,7 @@ These entries do not claim completed evaluations or authorize implementation.
       [design proposal and executed Dexpot comparison](docs/example-regression-check-proposal.md)
       and [pinned first use](docs/example-regression-check-first-use.md). Isolated
       installation and example replay passed; no agent task evaluation is claimed.
-- [ ] Implement `change-qualification`: agree on scope, baseline, and ship/no-ship
+- [x] Implement `change-qualification` 0.1.0 (source only): agree on scope, baseline, and ship/no-ship
       criteria before implementation. For authorized work, compare exact baseline
       and candidate builds with independent correctness checks, relevant failure
       cases, controlled experiments, and repeated paired benchmarks. Measure the
@@ -212,7 +212,9 @@ These entries do not claim completed evaluations or authorize implementation.
       only for a qualified change and when authorized; otherwise report an
       evidence-backed no-ship decision or an explicit blocker, not a placeholder
       pull request. Merge and release require separate approval. See the
-      [design proposal and executed verifier trial](docs/change-qualification-proposal.md).
+      [design proposal and executed verifier trial](docs/change-qualification-proposal.md)
+      and [pinned first use](docs/change-qualification-first-use.md). Installation and
+      recorded decision arithmetic verified; no agent task evaluation claimed.
 - [ ] Evaluate `control-evidence-map` as a later, conditional extension: first select
       an exact framework/customer checklist, version, applicability scope, owners and
       assessment period, and review authoritative requirements. Produce `control-map.md`

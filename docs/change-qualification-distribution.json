@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "source_commit": "e789a0adcb3998f3f3b273f2daa80b838f7391c4",
+  "selection_ref": "e789a0adcb3998f3f3b273f2daa80b838f7391c4",
+  "skill": "change-qualification",
+  "node": "v26.12.1",
+  "installer": "skills@1.7.6",
+  "agent": "codex",
+  "commands": [
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "add",
+      "https://github.com/tugrulguner/skillpot/tree/e789a0adcb3998f3f3b273f2daa80b838f7391c4",
+      "--skill",
+      "change-qualification",
+      "--agent",
+      "codex",
+      "--yes"
+    ],
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "list",
+      "--json"
+    ],
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "remove",
+      "change-qualification",
+      "--agent",
+      "codex",
+      "--yes"
+    ]
+  ],
+  "placement": {
+    ".agents/skills/change-qualification": "copy"
+  },
+  "lock": {
+    "source": "tugrulguner/skillpot",
+    "ref": "e789a0adcb3998f3f3b273f2daa80b838f7391c4",
+    "sourceType": "github",
+    "skillPath": "skills/change-qualification/SKILL.md",
+    "computedHash": "c86c1b6bcaa7d95d8c7bc12613f0dc2636ff5d71880c2e42572ab5e2bef068b3"
+  },
+  "listed_names": [
+    "change-qualification"
+  ],
+  "list_scope": "project",
+  "selected_removal": true,
+  "lock_cleanup": true,
+  "sibling_preserved": true,
+  "files": {
+    "SKILL.md": {
+      "source_sha256": "d0a54843187ffa03ec406d4a30b38381ecd43339ee37dae209a640571d90b12c",
+      "installed_sha256": "d0a54843187ffa03ec406d4a30b38381ecd43339ee37dae209a640571d90b12c"
+    },
+    "assets/checklist.md": {
+      "source_sha256": "ab903d42786fee141305ade4264db001a4d62f7200f77ef46c91ac5f62395b55",
+      "installed_sha256": "ab903d42786fee141305ade4264db001a4d62f7200f77ef46c91ac5f62395b55"
+    },
+    "assets/practice/README.md": {
+      "source_sha256": "d43084311a255a863433c1ef4d98392f8ce7519fe83846852970353bcce1a242",
+      "installed_sha256": "d43084311a255a863433c1ef4d98392f8ce7519fe83846852970353bcce1a242"
+    },
+    "assets/practice/inputs/baseline.mjs": {
+      "source_sha256": "398cdc8def0184260f5650e0e2cd8641969857b7f5f9100df0f515e350875e7a",
+      "installed_sha256": "398cdc8def0184260f5650e0e2cd8641969857b7f5f9100df0f515e350875e7a"
+    },
+    "assets/practice/inputs/measure.mjs": {
+      "source_sha256": "1ddd2b63127ec2516627fd7b079e4f792beab1e725516f014f8c1a982fdb22f4",
+      "installed_sha256": "1ddd2b63127ec2516627fd7b079e4f792beab1e725516f014f8c1a982fdb22f4"
+    },
+    "assets/practice/inputs/observations.json": {
+      "source_sha256": "9244ba88764e3d08910e125a9dffb020dac4fff2010bb94bde8733d698d0a66b",
+      "installed_sha256": "9244ba88764e3d08910e125a9dffb020dac4fff2010bb94bde8733d698d0a66b"
+    },
+    "assets/practice/inputs/run.py": {
+      "source_sha256": "8b86981029cf7878d3079641334f7dc5abcc472a6c613b0ca4773c1aac09839b",
+      "installed_sha256": "8b86981029cf7878d3079641334f7dc5abcc472a6c613b0ca4773c1aac09839b"
+    },
+    "assets/practice/task.md": {
+      "source_sha256": "92053fb54a01091b0d27969b23d9a675f9eb3c87d920e68881004ea0ddae4424",
+      "installed_sha256": "92053fb54a01091b0d27969b23d9a675f9eb3c87d920e68881004ea0ddae4424"
+    },
+    "assets/report-template.md": {
+      "source_sha256": "97802b2fdae59b15d4f47a6ce241892f5294764e1cbb64ed35be626d2acbcf71",
+      "installed_sha256": "97802b2fdae59b15d4f47a6ce241892f5294764e1cbb64ed35be626d2acbcf71"
+    },
+    "compatibility.md": {
+      "source_sha256": "147596296ec323775807bbad1cbf1cdc21de54539db39a06029ba5d9d68cce2a",
+      "installed_sha256": "147596296ec323775807bbad1cbf1cdc21de54539db39a06029ba5d9d68cce2a"
+    },
+    "provenance.md": {
+      "source_sha256": "d780432e85fc174559be6619366ecc6e66da8d8c2e79c6ac7bdc6a01b99af05c",
+      "installed_sha256": "d780432e85fc174559be6619366ecc6e66da8d8c2e79c6ac7bdc6a01b99af05c"
+    }
+  },
+  "selected_lock_names": [
+    "change-qualification"
+  ],
+  "no_global_install": true,
+  "scope": "Public immutable source; project-local filesystem distribution only. No native activation, task evaluation, or universal compatibility."
+}

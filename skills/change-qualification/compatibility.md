@@ -1,0 +1,3 @@
+# Compatibility
+
+Offline use requires local reading of Markdown, JSON, Python and JavaScript as text and safe creation of a report. No plugin, Node, Python, network or paid service is required to review the case. Live evaluation depends on the target and explicit authorization. The example runner needs a separate matching website checkout with built files, Python 3.11+, Node with fetch, subprocesses, temporary storage and a loopback server. It is not an installed command. The baseline has a public default URL: do not launch it for practice. Installation verification does not establish automatic activation, agent quality or cross-host compatibility.
