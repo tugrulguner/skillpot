@@ -1,0 +1,282 @@
+{
+  "node": "v22.13.1",
+  "python": "3.11.6",
+  "system": "Darwin",
+  "machine": "arm64",
+  "scripts": {
+    "base": "398cdc8def0184260f5650e0e2cd8641969857b7f5f9100df0f515e350875e7a",
+    "candidate": "e99a97dbaaaf76435ea2f51dc92456061cd1b3667e451c14f82e0888d6ea11de"
+  },
+  "files": {
+    "index.html": "c3bbdd4b482d6dbbb54eeebb82f91c90bd8236c6ac4ca519ba5437a33ff521e6",
+    "quickstart/index.html": "3fa087ef51eb074ebf78bd73651e80583edf5ed9a80861d951aa3f11b5568303",
+    "catalogue/index.html": "5f840bbd2ac9a4352fb362adbc9c9bf419e4f0240039897a0e7b5aa2c32c2489",
+    "host-setup/index.html": "6e4a8107f7179efc4b6d964704dddb68142023e8809538269e93588be41eabd8",
+    "authoring/index.html": "37363c37b241883e8e29d93ef6c60cced46367c44f2bf4dc43b9fb9dc0a220cb",
+    "provenance-refresh/index.html": "3d73eb6bdaa97ea39a11ba3ba4329e6dda787727713f33485bfce64227ecd76f",
+    "limits/index.html": "77d2e1ed67c870de85e99130fa78f46ab6636f124f31d1115c529eebd57d5cae",
+    "assets/skillpot-lockup.png": "9523ca227b4499605c16844c9648bab82ac130a574cf26c700c8acc0af7580d3",
+    "assets/skillpot-mark.svg": "1fc7fff4f5384fce02e9205fc757f5a3448f64d08fb03f041f46b93f6c3b4334",
+    "assets/skillpot-workflow.png": "5def74a29c614bdce6d19c9f1e50ecbd1a0d300753b9f9f49ea6f07dab5a9cc4",
+    "llms.txt": "f8b722391bd6f3eb01f45a47896d0e03768b0603cce6eac036b91ba06033ab38",
+    "robots.txt": "f0a7dc1d3de3452ffbf362e490470bf87165933dc643fd6ef11cd0601c0dbb01",
+    "sitemap.xml": "dcbf28cd14c2fcf877cb1b4a9db2ae5cf0f1045a7f3ce727d4e186c8f2f68d45",
+    "downloads/quickstart.md": "60dccb4dfdddea2bb9cd2f6cb2dfc996a646dad49ecd18d5f02a8f8cf0c1090e",
+    "downloads/catalogue.md": "3f9437768d22ddc5383ceaf522f46b103e24d60facdcfaff141933219252598a",
+    "downloads/host-setup.md": "a3e23c1e51ff77896ee9309f0054e218dc10e2982a13d7fae1ccf9cc8e3f5c1c",
+    "downloads/authoring.md": "63814f416b88c31d8659cd276cfbc4fb246d4164da0464c711e954b37cd158d9",
+    "downloads/provenance-refresh.md": "7bc5d31a1f0159e1b677a9609a0ea5ef01e30c02c350c5da1c9e22f8af7403a2",
+    "downloads/limits.md": "f0a796108298692bc211f5c9b5b7357595ac25450d1b5016c272411c815a3ecf"
+  },
+  "controls": [
+    {
+      "case": "intact",
+      "route": "",
+      "altered_sha256": null,
+      "base": {
+        "ns": 2181637000,
+        "exit": 0,
+        "requests": 19,
+        "message": "Verified 7 pages and 12 assets/downloads at LOCAL against this exact build."
+      },
+      "candidate": {
+        "ns": 360370291,
+        "exit": 0,
+        "requests": 19,
+        "message": "Verified 7 pages and 12 assets/downloads at LOCAL against this exact build."
+      }
+    },
+    {
+      "case": "html",
+      "route": "/",
+      "altered_sha256": "196ffb480fe42b0136f3a33588281c2f3f2b522fec3f72e933db92ccf8a92430",
+      "base": {
+        "ns": 195586250,
+        "exit": 1,
+        "requests": 1,
+        "message": "Error: / does not match this built artifact"
+      },
+      "candidate": {
+        "ns": 194831666,
+        "exit": 1,
+        "requests": 1,
+        "message": "Error: / does not match this built artifact"
+      }
+    },
+    {
+      "case": "png",
+      "route": "/assets/skillpot-lockup.png",
+      "altered_sha256": "b4d00e1349f2482f6c879c51981dfa96c0f15525982d68ec1d28fde2689bece3",
+      "base": {
+        "ns": 331726292,
+        "exit": 1,
+        "requests": 8,
+        "message": "Error: assets/skillpot-lockup.png byte mismatch"
+      },
+      "candidate": {
+        "ns": 310158958,
+        "exit": 1,
+        "requests": 8,
+        "message": "Error: assets/skillpot-lockup.png byte mismatch"
+      }
+    },
+    {
+      "case": "missing",
+      "route": "/robots.txt",
+      "altered_sha256": null,
+      "base": {
+        "ns": 322866416,
+        "exit": 1,
+        "requests": 12,
+        "message": "Error: robots.txt: HTTP 404"
+      },
+      "candidate": {
+        "ns": 305460417,
+        "exit": 1,
+        "requests": 12,
+        "message": "Error: robots.txt: HTTP 404"
+      }
+    },
+    {
+      "case": "restored",
+      "route": "",
+      "altered_sha256": null,
+      "base": {
+        "ns": 318108542,
+        "exit": 0,
+        "requests": 19,
+        "message": "Verified 7 pages and 12 assets/downloads at LOCAL against this exact build."
+      },
+      "candidate": {
+        "ns": 326165708,
+        "exit": 0,
+        "requests": 19,
+        "message": "Verified 7 pages and 12 assets/downloads at LOCAL against this exact build."
+      }
+    },
+    {
+      "case": "warm",
+      "route": "",
+      "altered_sha256": null,
+      "base": {
+        "ns": 324340209,
+        "exit": 0,
+        "requests": 19,
+        "message": "Verified 7 pages and 12 assets/downloads at LOCAL against this exact build."
+      },
+      "candidate": {
+        "ns": 317751666,
+        "exit": 0,
+        "requests": 19,
+        "message": "Verified 7 pages and 12 assets/downloads at LOCAL against this exact build."
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "order": [
+        "base",
+        "candidate"
+      ],
+      "base": {
+        "compare_ns": 245196416,
+        "cli_ns": 326770000
+      },
+      "candidate": {
+        "compare_ns": 5285084,
+        "cli_ns": 178597458
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "base"
+      ],
+      "candidate": {
+        "compare_ns": 5290750,
+        "cli_ns": 206153333
+      },
+      "base": {
+        "compare_ns": 153060792,
+        "cli_ns": 243215250
+      }
+    },
+    {
+      "order": [
+        "base",
+        "candidate"
+      ],
+      "base": {
+        "compare_ns": 141753916,
+        "cli_ns": 207105167
+      },
+      "candidate": {
+        "compare_ns": 7080958,
+        "cli_ns": 220998500
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "base"
+      ],
+      "candidate": {
+        "compare_ns": 9576750,
+        "cli_ns": 283180458
+      },
+      "base": {
+        "compare_ns": 163335125,
+        "cli_ns": 284956916
+      }
+    },
+    {
+      "order": [
+        "base",
+        "candidate"
+      ],
+      "base": {
+        "compare_ns": 155277167,
+        "cli_ns": 243648792
+      },
+      "candidate": {
+        "compare_ns": 9310583,
+        "cli_ns": 286052834
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "base"
+      ],
+      "candidate": {
+        "compare_ns": 10737500,
+        "cli_ns": 285683709
+      },
+      "base": {
+        "compare_ns": 143115875,
+        "cli_ns": 193105458
+      }
+    },
+    {
+      "order": [
+        "base",
+        "candidate"
+      ],
+      "base": {
+        "compare_ns": 134682500,
+        "cli_ns": 187337917
+      },
+      "candidate": {
+        "compare_ns": 5321959,
+        "cli_ns": 196238291
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "base"
+      ],
+      "candidate": {
+        "compare_ns": 19905625,
+        "cli_ns": 340159416
+      },
+      "base": {
+        "compare_ns": 182231250,
+        "cli_ns": 320899208
+      }
+    },
+    {
+      "order": [
+        "base",
+        "candidate"
+      ],
+      "base": {
+        "compare_ns": 192665708,
+        "cli_ns": 293164292
+      },
+      "candidate": {
+        "compare_ns": 8497625,
+        "cli_ns": 311845417
+      }
+    },
+    {
+      "order": [
+        "candidate",
+        "base"
+      ],
+      "candidate": {
+        "compare_ns": 5452917,
+        "cli_ns": 176463334
+      },
+      "base": {
+        "compare_ns": 123402041,
+        "cli_ns": 166004292
+      }
+    }
+  ],
+  "inputs": {
+    "run.py": "8b86981029cf7878d3079641334f7dc5abcc472a6c613b0ca4773c1aac09839b",
+    "measure.mjs": "1ddd2b63127ec2516627fd7b079e4f792beab1e725516f014f8c1a982fdb22f4",
+    "task.md": "92053fb54a01091b0d27969b23d9a675f9eb3c87d920e68881004ea0ddae4424"
+  }
+}

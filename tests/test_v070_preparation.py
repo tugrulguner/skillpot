@@ -28,7 +28,7 @@ class V070PreparationTests(unittest.TestCase):
         previous = json.loads((RELEASES / "v0.6.0-distribution.json").read_text())
         bundles = {p.parent.name: p.parent for p in (ROOT / "skills").glob("*/SKILL.md")}
         # Only the published inventory belongs in the frozen release check.
-        for name in ("architecture-planning", "example-regression-check"):
+        for name in ("architecture-planning", "example-regression-check", "change-qualification"):
             self.assertIn(name, bundles)
             del bundles[name]
         self.assertEqual(set(bundles) - set(previous["skills"]), NEW)
