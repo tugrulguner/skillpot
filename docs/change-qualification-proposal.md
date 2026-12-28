@@ -1,6 +1,6 @@
 # Change qualification: is this exact change worth shipping?
 
-**Design only.** A maintainer has a promising patch, several passing checks and conflicting performance results. Today they must reconstruct which revision ran, what was promised and which losses matter. The proposed `change-qualification` skill owns one decision across those records, from agreement before work to a bounded handoff. It does not grant permission to act.
+**Historical design record.** See the [source-only implementation](change-qualification-first-use.md). A maintainer has a promising patch, several passing checks and conflicting performance results. Today they must reconstruct which revision ran, what was promised and which losses matter. The proposed `change-qualification` skill owns one decision across those records, from agreement before work to a bounded handoff. It does not grant permission to act.
 
 ## Why another skill?
 
