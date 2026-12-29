@@ -1,0 +1,3 @@
+# Provenance
+
+Original SkillPot workflow, version 0.1.0, MIT. Based on the [accepted design](https://github.com/tugrulguner/skillpot/blob/9ad3d364fbd30766ea6948355b1a53c9b20e88e7/docs/flaky-test-investigation-proposal.md). The four practice inputs copy the [case records](https://github.com/tugrulguner/skillpot/tree/9ad3d364fbd30766ea6948355b1a53c9b20e88e7/examples/flaky-test-investigation-proposal/inputs) unchanged. The practice guide identifies exact source ranges from the same revision. The task is adapted for standalone inspection. The redacted traceback, retry summaries and later controlled observations have different evidentiary weight. No reviewer answers are distributed.

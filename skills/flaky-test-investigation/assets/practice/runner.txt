@@ -1,0 +1,18 @@
+def invoke(source, value, cwd=None):
+    cwd = cwd or HERE
+    argv = [sys.executable, str(source)]
+    started = __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat()
+    try:
+        completed = subprocess.run(argv, input=json.dumps(value).encode("utf-8"), capture_output=True,
+                                   timeout=TIMEOUT_SECONDS, check=False, cwd=cwd)
+    except subprocess.TimeoutExpired as exc:
+        return {"classification": "TIMEOUT", **captured_output(exc.stdout, exc.stderr), "argv": argv, "cwd": str(cwd),
+                "started_at": started, "timeout_seconds": TIMEOUT_SECONDS}
+    except OSError as exc:
+        return {"classification": "LAUNCH_ERROR", "launch_error": str(exc), "argv": argv,
+                "cwd": str(cwd), "started_at": started, "timeout_seconds": TIMEOUT_SECONDS}
+    run = {"exit_code": completed.returncode, **captured_output(completed.stdout, completed.stderr),
+           "argv": argv, "cwd": str(cwd),
+           "started_at": started, "timeout_seconds": TIMEOUT_SECONDS}
+    if completed.returncode:
+        run["classification"] = "SETUP_OR_EXECUTION_ERROR"
