@@ -24,6 +24,8 @@ Published v0.7.0 contains twenty-one skills, including all previously published 
 - [Change qualification — source only](https://github.com/tugrulguner/skillpot/blob/main/docs/change-qualification-first-use.md): decide whether a candidate meets agreed criteria in change-qualification.md. Not in v0.7.0; use the pinned guide.
 - [Example regression check — source only](https://github.com/tugrulguner/skillpot/blob/main/docs/example-regression-check-first-use.md): map workflows to examples and paired observations in example-regression.md. Not in v0.7.0; use the pinned guide.
 
+[v0.8.0 preparation](https://github.com/tugrulguner/skillpot/blob/main/docs/releases/v0.8.0.md) covers 24 skills, including three source-only engineering workflows. It is not published. Use v0.7.0 for stable installs.
+
 ## Learn and maintain
 - [Authoring contract overview](https://skillpot.modepot.io/authoring/)
 - [Provenance and refresh](https://skillpot.modepot.io/provenance-refresh/)
