@@ -12,7 +12,8 @@ class Proposal(unittest.TestCase):
         roadmap = (ROOT / 'ROADMAP.md').read_text()
         self.assertEqual([s for s in roadmap.splitlines() if s.startswith('Latest published collection:')],
                          ['Latest published collection: [v0.8.0](https://github.com/tugrulguner/skillpot/releases/tag/v0.8.0),'])
-        for name in ('flaky-test-investigation', 'dependency-upgrade', 'migration-planning'):
+        self.assertEqual(roadmap.count('- [x] Implement `flaky-test-investigation`'), 1)
+        for name in ('dependency-upgrade', 'migration-planning'):
             self.assertEqual(roadmap.count('- [ ] Propose `' + name + '`'), 1)
 
     def test_recorded_contrasts(self):

@@ -5,7 +5,7 @@ until green can lose the only observation that would explain it. In the
 [worked case](../examples/flaky-test-investigation-proposal/README.md), two different
 subprocess outcomes produce the same exception at the same line.
 
-This is a design for `flaky-test-investigation`, not an installable skill.
+Historical design for the [source implementation](../skills/flaky-test-investigation/SKILL.md), not part of v0.8.0.
 [Bug reproduction](../skills/bug-repro/SKILL.md) aims to minimize a known trigger.
 [Verification loop](../skills/verification-loop/SKILL.md) checks a change against its
 acceptance criteria. Use this procedure before either when the trigger is unknown

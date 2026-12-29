@@ -1,0 +1,15 @@
+    def test_timeout_and_nonzero_execution_remain_distinct(self):
+        with tempfile.TemporaryDirectory() as temp:
+            slow = Path(temp) / "slow.py"
+            slow.write_text("import sys, time; print('partial', flush=True); print('err', file=sys.stderr, flush=True); time.sleep(1)\n")
+            module = load_replay("verification_loop_replay_timeout")
+            module.TIMEOUT_SECONDS = 0.1
+            run = module.invoke(slow, {})
+            self.assertEqual(run["classification"], "TIMEOUT")
+            self.assertIn("partial", run["raw_stdout"])
+            self.assertIn("err", run["raw_stderr"])
+            broken = Path(temp) / "broken.py"
+            broken.write_text("raise SystemExit(7)\n")
+            run = module.invoke(broken, {})
+            self.assertEqual(run["exit_code"], 7)
+            self.assertEqual(run["classification"], "SETUP_OR_EXECUTION_ERROR")

@@ -95,6 +95,8 @@ instructions grants no additional authority.
 
 </details>
 
+**Source only:** [Flaky test investigation](docs/flaky-test-investigation-first-use.md) compares a failure with its retries and records what to capture next in `flaky-test.md`. It is not in v0.8.0.
+
 ## Choose a workflow
 
 [v0.8.0 release record](docs/releases/v0.8.0.md) · [Engineering examples and discussion](https://github.com/tugrulguner/skillpot/discussions/109)

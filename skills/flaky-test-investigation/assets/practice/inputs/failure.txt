@@ -1,0 +1,14 @@
+.......................................................................................................................................................................................................................................................................................................................................................E........
+======================================================================
+ERROR: test_timeout_and_nonzero_execution_remain_distinct (test_verification_loop_example.VerificationLoopExampleTests.test_timeout_and_nonzero_execution_remain_distinct)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<checkout>/tests/test_verification_loop_example.py", line 393, in test_timeout_and_nonzero_execution_remain_distinct
+    self.assertEqual(run["exit_code"], 7)
+                     ~~~^^^^^^^^^^^^^
+KeyError: 'exit_code'
+
+----------------------------------------------------------------------
+Ran 352 tests in 93.831s
+
+FAILED (errors=1)

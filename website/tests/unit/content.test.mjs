@@ -95,3 +95,16 @@ for (const name of ['architecture-planning', 'example-regression-check', 'change
     }
   });
 }
+
+test('flaky test guide is source only and keeps the release installer separate', async () => {
+  for (const path of ['src/content/docs/index.mdx', 'src/content/docs/catalogue.md', 'src/content/docs/quickstart.md', 'public/llms.txt']) {
+    const text = await read(path);
+    const rows = text.split('\n').filter(line => line.includes('flaky-test-investigation-first-use.md'));
+    assert.equal(rows.length, 1, path);
+    assert.match(rows[0], /source only/i);
+    assert.ok(rows[0].includes('flaky-test.md'));
+    const stable = path.endsWith('/quickstart.md') ? publishedInstall.replace('claim-check', 'decision-brief') : publishedInstall;
+    assert.ok(text.includes(stable), path);
+    assert.ok(!text.includes('tree/v0.8.0 --skill flaky-test-investigation'));
+  }
+});

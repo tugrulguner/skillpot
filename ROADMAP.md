@@ -214,9 +214,9 @@ These entries do not claim completed evaluations or authorize implementation.
       recorded decision arithmetic verified; no agent task evaluation claimed.
 ### Proposed v0.9.0 workflows
 
-These are candidates, not a release commitment. Start with the recorded test failure.
+Source implementation and proposed additions are not a release commitment.
 
-- [ ] Propose `flaky-test-investigation`: compare failures and passes at the same
+- [x] Implement `flaky-test-investigation` 0.1.0 (source only, absent from v0.8.0): compare failures and passes at the same
       assertion, distinguish test, environment and product explanations, and record
       the smallest discriminating check in `flaky-test.md`. A retry cannot erase
       a failure. See the [design and worked case](docs/flaky-test-investigation-proposal.md).

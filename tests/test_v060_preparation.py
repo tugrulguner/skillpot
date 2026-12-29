@@ -18,7 +18,7 @@ class V060PreparationTests(unittest.TestCase):
         self.assertIs(record["passed"], True)
         bundles = {p.parent.name: p.parent for p in (ROOT / "skills").glob("*/SKILL.md")}
         # The post-v0.6.0 additions have independent distribution receipts.
-        for name in ("release-verification", "audit-evidence", "architecture-planning", "example-regression-check", "change-qualification"):
+        for name in ("release-verification", "audit-evidence", "architecture-planning", "example-regression-check", "change-qualification", "flaky-test-investigation"):
             self.assertIn(name, bundles)
             del bundles[name]
         self.assertEqual(len(bundles), 19)

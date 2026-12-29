@@ -1,0 +1,39 @@
+{
+  "python": "3.11.6",
+  "platform": "Darwin",
+  "sha256": {
+    "tests/test_verification_loop_example.py": "20a0af365042d0ece36ac01328574cc53fea012c27e445acb8965bfde363e56a",
+    "examples/verification-loop/replay.py": "5308709d8a516e6779814c2fa8c050c556f7e70110de6e127a4f7e2cf5b42a24",
+    "examples/flaky-test-investigation-proposal/inputs/probe.py": "85a8d0886a25a2d7064a6d615b122e97e648866ca732c64204a6b53332f72db4"
+  },
+  "runs": [
+    {
+      "case": "normal",
+      "outcome": "pass",
+      "first": "TIMEOUT",
+      "second": "SETUP_OR_EXECUTION_ERROR",
+      "exit_code": 7
+    },
+    {
+      "case": "delay",
+      "outcome": "KeyError: 'exit_code'",
+      "line": 393,
+      "first": "TIMEOUT",
+      "second": "TIMEOUT"
+    },
+    {
+      "case": "missing",
+      "outcome": "KeyError: 'exit_code'",
+      "line": 393,
+      "first": "TIMEOUT",
+      "second": "LAUNCH_ERROR"
+    },
+    {
+      "case": "restored",
+      "outcome": "pass",
+      "first": "TIMEOUT",
+      "second": "SETUP_OR_EXECUTION_ERROR",
+      "exit_code": 7
+    }
+  ]
+}
