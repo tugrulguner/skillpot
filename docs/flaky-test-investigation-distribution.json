@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "source_commit": "919b755e3e3a41ba6881654fec9ebbc0545de837",
+  "selection_ref": "919b755e3e3a41ba6881654fec9ebbc0545de837",
+  "skill": "flaky-test-investigation",
+  "node": "v26.12.1",
+  "installer": "skills@1.7.6",
+  "agent": "codex",
+  "commands": [
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "add",
+      "https://github.com/tugrulguner/skillpot/tree/919b755e3e3a41ba6881654fec9ebbc0545de837",
+      "--skill",
+      "flaky-test-investigation",
+      "--agent",
+      "codex",
+      "--yes"
+    ],
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "list",
+      "--json"
+    ],
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "remove",
+      "flaky-test-investigation",
+      "--agent",
+      "codex",
+      "--yes"
+    ]
+  ],
+  "placement": {
+    ".agents/skills/flaky-test-investigation": "copy"
+  },
+  "lock": {
+    "source": "tugrulguner/skillpot",
+    "ref": "919b755e3e3a41ba6881654fec9ebbc0545de837",
+    "sourceType": "github",
+    "skillPath": "skills/flaky-test-investigation/SKILL.md",
+    "computedHash": "442897a82877b58b9d0f8fe5458b9b0bf66899d3621649b4dfa3b3a4291fe40f"
+  },
+  "listed_names": [
+    "flaky-test-investigation"
+  ],
+  "list_scope": "project",
+  "selected_removal": true,
+  "lock_cleanup": true,
+  "sibling_preserved": true,
+  "files": {
+    "SKILL.md": {
+      "source_sha256": "2f88e98a37bd1b016a99bd0f8b3ec5cd04a659016287ffb9163b3edd22953d96",
+      "installed_sha256": "2f88e98a37bd1b016a99bd0f8b3ec5cd04a659016287ffb9163b3edd22953d96"
+    },
+    "assets/checklist.md": {
+      "source_sha256": "1d58f131db88e34b67ed65b99402c701bd7a59e56134ff4aa02309c6a7e4e504",
+      "installed_sha256": "1d58f131db88e34b67ed65b99402c701bd7a59e56134ff4aa02309c6a7e4e504"
+    },
+    "assets/practice/README.md": {
+      "source_sha256": "c182f44cc92ce347b761bcfcffab0d48895b541bedfe765600b090153333926c",
+      "installed_sha256": "c182f44cc92ce347b761bcfcffab0d48895b541bedfe765600b090153333926c"
+    },
+    "assets/practice/inputs/context.md": {
+      "source_sha256": "4ae4754ca5a370884d7c1b7897614fef4a2bd8b7d01e87fd61ce599a25e77410",
+      "installed_sha256": "4ae4754ca5a370884d7c1b7897614fef4a2bd8b7d01e87fd61ce599a25e77410"
+    },
+    "assets/practice/inputs/controls.json": {
+      "source_sha256": "8121a77733c0e8bc2ab31e1858cdd6e734522345a254bda35c510381b072e3b5",
+      "installed_sha256": "8121a77733c0e8bc2ab31e1858cdd6e734522345a254bda35c510381b072e3b5"
+    },
+    "assets/practice/inputs/failure.txt": {
+      "source_sha256": "191db19f79628df5118003616657555a9ce93a2ec5165775eaefeb75fcd1c69a",
+      "installed_sha256": "191db19f79628df5118003616657555a9ce93a2ec5165775eaefeb75fcd1c69a"
+    },
+    "assets/practice/inputs/probe.py": {
+      "source_sha256": "85a8d0886a25a2d7064a6d615b122e97e648866ca732c64204a6b53332f72db4",
+      "installed_sha256": "85a8d0886a25a2d7064a6d615b122e97e648866ca732c64204a6b53332f72db4"
+    },
+    "assets/practice/runner.txt": {
+      "source_sha256": "25e2b3b393e029cd760fa6dcdbebaff32f6f6aea9292d780225213d17d4f97d2",
+      "installed_sha256": "25e2b3b393e029cd760fa6dcdbebaff32f6f6aea9292d780225213d17d4f97d2"
+    },
+    "assets/practice/task.md": {
+      "source_sha256": "cba24e459e53c4aa5e5c57ffb6db201238bdfb2a0f5fcdae0c5b52f021d1ab8c",
+      "installed_sha256": "cba24e459e53c4aa5e5c57ffb6db201238bdfb2a0f5fcdae0c5b52f021d1ab8c"
+    },
+    "assets/practice/test.txt": {
+      "source_sha256": "0b74a7edc510059eb7106075d720989741c63a072f2ff909716eba9e874a91b9",
+      "installed_sha256": "0b74a7edc510059eb7106075d720989741c63a072f2ff909716eba9e874a91b9"
+    },
+    "assets/report-template.md": {
+      "source_sha256": "4d4a87c6a3c63eb1e585cc43460f937af4a07c1f15e86f3132b299e15e6c3a59",
+      "installed_sha256": "4d4a87c6a3c63eb1e585cc43460f937af4a07c1f15e86f3132b299e15e6c3a59"
+    },
+    "compatibility.md": {
+      "source_sha256": "8d95260195d92462fa9df645cf8e7c3544f4c0ee4aa6bb16dee76f34e7424143",
+      "installed_sha256": "8d95260195d92462fa9df645cf8e7c3544f4c0ee4aa6bb16dee76f34e7424143"
+    },
+    "provenance.md": {
+      "source_sha256": "74fa609caecd7999d486b4b6d23c6a751bf04d62cac17977144b357872abc537",
+      "installed_sha256": "74fa609caecd7999d486b4b6d23c6a751bf04d62cac17977144b357872abc537"
+    }
+  },
+  "selected_lock_names": [
+    "flaky-test-investigation"
+  ],
+  "no_global_install": true,
+  "scope": "Public immutable source; project-local filesystem distribution only. No native activation, task evaluation, or universal compatibility."
+}

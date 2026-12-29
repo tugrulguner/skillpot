@@ -203,6 +203,10 @@ benchmark-audit: it diagnoses a bottleneck rather than auditing whether a perfor
 claim is supported. Inspection-first; diagnostic execution requires bounded authority and does not authorize optimization or target edits.
 Included in published v0.8.0; existing installations are not automatically updated. Its separately pinned eleven-file bundle passed isolated installation, hash, source-lock, listing, selected-removal and sibling-preservation checks. See the [first-use guide](../docs/performance-investigation-first-use.md) and [distribution record](../docs/performance-investigation-distribution.json). Filesystem qualification is not native activation or task-efficacy evidence.
 
+## Flaky test investigation — source only
+
+`flaky-test-investigation` 0.1.0 compares intermittent failures and passing retries. **Source only:** [The pinned workflow](../docs/flaky-test-investigation-first-use.md) compares a failure with its retries and records what to capture next in `flaky-test.md`. It is not in v0.8.0.
+
 ## Selective installation
 
 Start with the [harness-neutral quickstart](../docs/quickstart.md). Use documented
