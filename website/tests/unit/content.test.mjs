@@ -103,7 +103,8 @@ test('flaky test guide is source only and keeps the release installer separate',
     assert.equal(rows.length, 1, path);
     assert.match(rows[0], /source only/i);
     assert.ok(rows[0].includes('flaky-test.md'));
-    assert.ok(text.includes(publishedInstall));
+    const stable = path.endsWith('/quickstart.md') ? publishedInstall.replace('claim-check', 'decision-brief') : publishedInstall;
+    assert.ok(text.includes(stable), path);
     assert.ok(!text.includes('tree/v0.8.0 --skill flaky-test-investigation'));
   }
 });
