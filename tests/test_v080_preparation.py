@@ -84,10 +84,13 @@ class V080Preparation(unittest.TestCase):
             self.assertCountEqual(package["changed_since_v070"],
                                   [k for k in checks if checks[k]["sha256"] != old[name][k]["sha256"]])
 
-    def test_unpublished_boundary(self):
+    def test_publication_boundary(self):
         notes = (REL / "v0.8.0.md").read_text()
         self.assertIn(PIN, notes)
-        self.assertIn("**Not published.**", notes)
+        publication, historical = notes.split("\n---\n", 1)
+        self.assertIn("**Published:** [SkillPot v0.8.0]", publication)
+        self.assertIn("df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4", publication)
+        self.assertIn("**Not published.**", historical)
         self.assertIn("**Older-command warning:**", notes)
         command = "npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.8.0 --skill "
         self.assertCountEqual(re.findall(r"^npx .+$", notes, re.M), [command + n for n in NEW])
@@ -95,5 +98,7 @@ class V080Preparation(unittest.TestCase):
                   "website/src/content/docs/index.mdx"):
             text = (ROOT / f).read_text()
             self.assertIn("v0.8.0.md", text)
-            self.assertIn("v0.7.0", text)
-            self.assertNotIn("tree/v0.8.0", text)
+            self.assertIn("v0.8.0", text)
+            self.assertIn("tree/v0.8.0", text)
+            self.assertNotIn("tree/v0.7.0", text)
+            self.assertNotIn("v0.8.0 preparation", text)

@@ -5,9 +5,9 @@ standalone resources and worked examples. It adds no new skill or collection rel
 Published v0.5.0 is the immutable seventeen-skill snapshot; these changes are current
 source, not an update applied to existing installations.
 
-Current source contains twenty-four bundles. [Change qualification](change-qualification-first-use.md), [architecture planning](architecture-planning-first-use.md) and [example regression check](example-regression-check-first-use.md) are source-only with separate distribution records.
+Current source contains twenty-four bundles. [Change qualification](change-qualification-first-use.md), [architecture planning](architecture-planning-first-use.md) and [example regression check](example-regression-check-first-use.md) are published in v0.8.0 with separate distribution records.
 
-Published v0.7.0 contains twenty-one bundles, up from nineteen in v0.6.0.
+Published v0.7.0 contained twenty-one bundles, up from nineteen in v0.6.0.
 [Release-verification](release-verification-first-use.md) and [audit-evidence](audit-evidence-first-use.md) first shipped in v0.7.0 and have separate distribution records. The fourteen-bundle record below
 retains its original scope; the five additions through v0.6.0 are `benchmark-audit`, `verification-loop`,
 `experiment-design`, `invariant-audit` and `performance-investigation`. The last two

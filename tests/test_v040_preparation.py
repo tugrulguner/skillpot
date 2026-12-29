@@ -29,8 +29,8 @@ class V040PreparationTests(unittest.TestCase):
         self.assertIn("only after the tag and public archives exist", text)
         self.assertIn("Do not rerun", text)
         self.assertIn("2b8040fece04dc159a44e72e909e376f5d0583a3", text)
-        self.assertIn("git clone --branch v0.7.0", (ROOT / "README.md").read_text())
-        self.assertIn("checkout --detach 6aeda1277d72525cdbebc1ade7cfc902cfdb3ec4",
+        self.assertIn("git clone --branch v0.8.0", (ROOT / "README.md").read_text())
+        self.assertIn("checkout --detach df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4",
                       (ROOT / "docs/quickstart.md").read_text())
         current = (ROOT / "skills/document-actions/SKILL.md").read_text()
         self.assertIn('status: "published"', current)

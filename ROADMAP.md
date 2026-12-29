@@ -159,7 +159,7 @@ These entries do not claim completed evaluations or authorize implementation.
       against bounded source/observations; produce `invariant-audit.md` with seven report
       sections, independent expected outcomes, counterexamples and a permission-aware
       handoff. The [accepted proposal](docs/invariant-audit-proposal.md) remains unchanged.
-      First use selects v0.7.0; at the recorded qualification pin, the complete nine-file
+      First use selects v0.8.0; at the recorded qualification pin, the complete nine-file
       bundle passed isolated installer/hash/lock/list/removal/sibling checks. No formal
       proof, target execution, task-efficacy or native-runtime claim. See [first use](docs/invariant-audit-first-use.md).
 - [x] Implement `performance-investigation` 0.1.0 (published in v0.6.0): use a measured symptom, comparable
@@ -168,7 +168,7 @@ These entries do not claim completed evaluations or authorize implementation.
       qualification. Diagnosis does not silently authorize optimization or system changes.
       The [proposal and worked packet](docs/performance-investigation-proposal.md) define
       the diagnostic procedure, seven-section report and bounded integrity checks. The
-      [first-use guide](docs/performance-investigation-first-use.md) selects v0.7.0; the eleven-file bundle
+      [first-use guide](docs/performance-investigation-first-use.md) selects v0.8.0; the eleven-file bundle
       passed isolated install/hash/lock/list/removal and sibling-preservation checks at
       its recorded qualification pin.
 - [x] Implement `release-verification` 0.1.0 (published in v0.7.0): produce `release-verification.md` binding
@@ -183,15 +183,15 @@ These entries do not claim completed evaluations or authorize implementation.
       distinctions; indexing evidence does not establish the underlying claim.
       See the [design proposal and worked index](docs/audit-evidence-proposal.md) and
       [pinned first use](docs/audit-evidence-first-use.md).
-- [x] Implement `architecture-planning` 0.1.0 (source only): turn project goals, current code, public
+- [x] Implement `architecture-planning` 0.1.0 (published in v0.8.0): turn project goals, current code, public
       contracts and constraints into an evidence-linked architecture plan covering
       component responsibilities, data flow, dependencies, alternatives/trade-offs,
       risks and incremental implementation/verification steps. Keep assumptions and
       open decisions explicit; planning does not authorize implementation.
       See the [design proposal and worked plan](docs/architecture-planning-proposal.md) and
       [pinned first use](docs/architecture-planning-first-use.md). Isolated installation
-      passed; no task evaluation or inclusion in v0.7.0 is claimed.
-- [x] Implement `example-regression-check` 0.1.0 (source only): reuse and create runnable examples under
+      passed; no agent task evaluation is claimed.
+- [x] Implement `example-regression-check` 0.1.0 (published in v0.8.0): reuse and create runnable examples under
       `examples/` covering the package's functionalities and real use cases. Maintain
       a feature/use-case-to-example coverage map with expected outcomes and assertions;
       compare baseline and candidate versions, including failure and boundary cases.
@@ -202,7 +202,7 @@ These entries do not claim completed evaluations or authorize implementation.
       [design proposal and executed Dexpot comparison](docs/example-regression-check-proposal.md)
       and [pinned first use](docs/example-regression-check-first-use.md). Isolated
       installation and example replay passed; no agent task evaluation is claimed.
-- [x] Implement `change-qualification` 0.1.0 (source only): agree on scope, baseline, and ship/no-ship
+- [x] Implement `change-qualification` 0.1.0 (published in v0.8.0): agree on scope, baseline, and ship/no-ship
       criteria before implementation. For authorized work, compare exact baseline
       and candidate builds with independent correctness checks, relevant failure
       cases, controlled experiments, and repeated paired benchmarks. Measure the
