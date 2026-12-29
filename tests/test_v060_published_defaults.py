@@ -6,8 +6,8 @@ import re
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-COMMIT = "6aeda1277d72525cdbebc1ade7cfc902cfdb3ec4"
-INSTALL = "npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.7.0 --skill "
+COMMIT = "df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4"
+INSTALL = "npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.8.0 --skill "
 
 
 class V060PublishedDefaultsTests(unittest.TestCase):
@@ -37,12 +37,12 @@ class V060PublishedDefaultsTests(unittest.TestCase):
         readme = (ROOT / "README.md").read_text()
         quickstart = (ROOT / "docs/quickstart.md").read_text()
         catalogue = (ROOT / "catalog/README.md").read_text()
-        self.assertIn("releases/tag/v0.7.0", readme)
+        self.assertIn("releases/tag/v0.8.0", readme)
         self.assertIn(INSTALL + "decision-brief", readme)
-        self.assertIn("tree/v0.7.0", quickstart)
-        self.assertIn("twenty-one skills", quickstart)
-        self.assertIn("published in v0.7.0", catalogue)
-        self.assertIn("stable quickstart selects v0.7.0", catalogue)
+        self.assertIn("tree/v0.8.0", quickstart)
+        self.assertIn("twenty-four skills", quickstart)
+        self.assertIn("published in v0.8.0", catalogue)
+        self.assertIn("stable quickstart selects v0.8.0", catalogue)
         names = ("claim-check", "change-impact", "bug-repro", "incident-triage",
                  "benchmark-audit", "experiment-design", "verification-loop",
                  "invariant-audit", "performance-investigation", "audit-evidence", "release-verification")
@@ -57,12 +57,12 @@ class V060PublishedDefaultsTests(unittest.TestCase):
         home = (ROOT / "website/src/content/docs/index.mdx").read_text()
         map_text = (ROOT / "website/public/llms.txt").read_text()
         excerpt = (ROOT / "website/src/components/SkillExcerpt.astro").read_text()
-        self.assertIn("Published v0.7.0 contains twenty-one skills", home)
+        self.assertIn("Published v0.8.0 contains twenty-four skills", home)
         self.assertIn(INSTALL + "claim-check", home)
-        self.assertIn("Invariant-audit 0.1.0** is published in v0.7.0", home)
-        self.assertIn("releases/tag/v0.7.0", map_text)
-        self.assertIn("6aeda1277d72525cdbebc1ade7cfc902cfdb3ec4", map_text)
-        self.assertIn("published collection v0.7.0", excerpt)
+        self.assertIn("Invariant-audit 0.1.0** is published in v0.8.0", home)
+        self.assertIn("releases/tag/v0.8.0", map_text)
+        self.assertIn("df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4", map_text)
+        self.assertIn("published collection v0.8.0", excerpt)
         self.assertIn("**Published:** [SkillPot v0.5.0]", (ROOT / "docs/releases/v0.5.0.md").read_text())
         old_record = json.loads((ROOT / "docs/releases/v0.5.0-distribution.json").read_text())
         self.assertEqual(old_record["summary"]["passed"], 17)

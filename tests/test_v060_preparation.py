@@ -91,9 +91,9 @@ class V060PreparationTests(unittest.TestCase):
                        "Older-command warning", "not native loading"):
             self.assertIn(phrase, text)
         readme = (ROOT / "README.md").read_text()
-        self.assertIn("Published v0.7.0 contains twenty-one skills", readme)
-        self.assertIn("tree/v0.7.0", readme)
-        self.assertIn("checkout --detach 6aeda1277d72525cdbebc1ade7cfc902cfdb3ec4", (ROOT / "docs/quickstart.md").read_text())
+        self.assertIn("Published v0.8.0 contains twenty-four skills", readme)
+        self.assertIn("tree/v0.8.0", readme)
+        self.assertIn("checkout --detach df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4", (ROOT / "docs/quickstart.md").read_text())
 
 
 if __name__ == "__main__":

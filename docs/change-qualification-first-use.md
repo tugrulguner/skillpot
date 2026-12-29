@@ -1,14 +1,16 @@
-# Change qualification: source-only first use
+# Change qualification: published first use
 
-`change-qualification` 0.1.0 helps a maintainer decide whether a specific change meets agreed requirements. It is **not included in published SkillPot v0.7.0**. Use this exact source revision.
+`change-qualification` 0.1.0 helps a maintainer decide whether a specific change meets agreed requirements. It is **included in published SkillPot v0.8.0**.
 
 ## Install one skill
 
 From an owned project with Git and Node.js 22.20+, inspect the intended target and preserve local edits before confirming replacement. Select your agent.
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/e789a0adcb3998f3f3b273f2daa80b838f7391c4 --skill change-qualification
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.8.0 --skill change-qualification
 ```
+
+The original receipt below records the pre-release source pin, not the tag. The [publication record](releases/v0.8.0.md) covers the tag.
 
 The [distribution record](change-qualification-distribution.json) covers project-local Codex placement in an isolated environment with Node v26.12.1. All 11 installed files matched source. Listing and lock selected only this skill. Removal cleared the selection and preserved a sibling. This checks placement, not automatic activation or agent task quality.
 
