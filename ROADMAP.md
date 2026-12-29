@@ -64,25 +64,24 @@ These checkboxes do not authorize merging a future change or publishing from an
 unreviewed branch. A collection release distributes instructions; it neither installs
 all skills nor changes existing user copies.
 
-Latest published collection: [v0.5.0](https://github.com/tugrulguner/skillpot/releases/tag/v0.5.0),
-at commit `044213fd00343e94b4d389c3ca2c0f2909feb79f`. The
-[publication record](docs/releases/v0.5.0.md) describes the two workflow corrections, retained
-upstream pins and independently verified public source archives.
+Latest published collection: [v0.8.0](https://github.com/tugrulguner/skillpot/releases/tag/v0.8.0),
+at commit `df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4`. The [publication record](docs/releases/v0.8.0.md)
+covers 24 skills, including architecture planning, example regression checks and
+change qualification. Use the [current quickstart](docs/quickstart.md); the tagged
+archive retains earlier setup commands.
 
 ## 3a. Published v0.4.0 collection
 
 The [v0.4.0 publication record](docs/releases/v0.4.0.md) records ten skills, adding
 `decision-brief` and `document-actions` to the eight in v0.3.0. It preserves reviewed
 upstream pins and existing maturity/evidence boundaries. The v0.4.0 tag is unchanged;
-current setup now selects v0.5.0 as described below. Family discovery deploys independently.
+setup later moved to v0.5.0. Family discovery deploys independently.
 
-## 3b. Published v0.5.0 patch
+## 3b. Published v0.5.0 collection
 
-The [v0.5.0 publication record](docs/releases/v0.5.0.md) covers the two original workflows'
-role, status, approval, timing and evidence-check corrections, with unchanged inputs,
-outputs, permissions and the same seventeen-skill collection. Current stable setup selects
-published v0.5.0. This source-facing alignment preserves the immutable published tag;
-family discovery deploys independently and each alignment change needs merge approval.
+The [v0.5.0 publication record](docs/releases/v0.5.0.md) covers seventeen skills,
+including corrections to decision-brief and document-actions. The v0.5.0 tag remains
+unchanged. Family discovery deploys independently.
 
 ## 4. Maintain and expand the library
 
@@ -106,9 +105,8 @@ family discovery deploys independently and each alignment change needs merge app
         release or runtime qualification is implied.
 - [x] Review the [claim-check proposal](docs/claim-check-proposal.md) and its authored
       draft/source/review packet; design accepted in [#46](https://github.com/tugrulguner/skillpot/issues/46).
-- [x] Implement the original [claim-check bundle](skills/claim-check/SKILL.md) as a
-      published in v0.5.0 working artifact. Source checks and authored examples
-      do not establish task efficacy; publication remains separate.
+- [x] Implement the original [claim-check bundle](skills/claim-check/SKILL.md) (published in v0.5.0). Source checks and authored examples
+      do not establish task efficacy.
 - [x] Implement original `change-impact`: evidence-linked `impact.md` and
       `verification.md`, read-only default, an authored change packet, selective
       automated installation and bounded source/distribution checks. No runtime
@@ -133,20 +131,19 @@ This consolidates the earlier engineering/audit candidates with the later additi
 new suggestions do not replace or automatically outrank existing candidates.
 `incident-triage`, originally a first-wave candidate, is implemented above.
 `benchmark-audit` was the other first-wave candidate. Its proposal/design is accepted
-in [#56](https://github.com/tugrulguner/skillpot/issues/56); the separate source-only
-implementation does not establish task efficacy or qualify benchmark results. Work one
+in [#56](https://github.com/tugrulguner/skillpot/issues/56); publication does not establish task efficacy or qualify benchmark results. Work one
 bounded skill at a time; further ordering depends on evidence readiness and explicit scope.
 Names and output filenames for remaining backlog items remain provisional until reviewed.
 These entries do not claim completed evaluations or authorize implementation.
 
-- [x] Implement `benchmark-audit` in published in v0.5.0: review whether a performance claim is supported
+- [x] Implement `benchmark-audit` (published in v0.5.0): review whether a performance claim is supported
       by raw trials, matched workloads/contracts, source and environment identities,
       complete comparison cells, errors and retained losses. Produce
       `benchmark-audit.md` with claim-level verdicts and evidence gaps;
       review existing evidence by default, without implicitly rerunning benchmarks.
       The [accepted proposal and worked packet](docs/benchmark-audit-proposal.md)
-      specify verdicts, provenance, comparison limits and acceptance cases. Source-only
-      implementation is distinct from publication and task-efficacy evidence.
+      specify verdicts, provenance, comparison limits and acceptance cases. These checks are not
+      evidence of task efficacy.
 - [x] Implement original `experiment-design` as a portable, inspection-first bundle
       producing the exact eight-section `experiment.md` plan, with permission and fresh
       destination guards, controls/units/repetition reasoning, full-schedule and budget
@@ -215,6 +212,25 @@ These entries do not claim completed evaluations or authorize implementation.
       [design proposal and executed verifier trial](docs/change-qualification-proposal.md)
       and [pinned first use](docs/change-qualification-first-use.md). Installation and
       recorded decision arithmetic verified; no agent task evaluation claimed.
+### Proposed v0.9.0 workflows
+
+These are candidates, not a release commitment. Start with the recorded test failure.
+
+- [ ] Propose `flaky-test-investigation`: compare failures and passes at the same
+      assertion, distinguish test, environment and product explanations, and record
+      the smallest discriminating check in `flaky-test.md`. A retry cannot erase
+      a failure. See the [design and worked case](docs/flaky-test-investigation-proposal.md).
+- [ ] Propose `dependency-upgrade`: compare current and proposed dependency graphs,
+      advisory ranges and affected consumer paths. Record compatibility checks, unresolved
+      risks and rollback in `dependency-upgrade.md`. No installs, network lookups or
+      lockfile changes by default; a clean audit alone does not prove compatibility.
+- [ ] Propose `migration-planning`: map breaking changes to affected callers, data and
+      owners in `migration-plan.md`. Define rollout order, mixed-version checks, stop
+      conditions and recovery before irreversible steps. Planning does not authorize
+      migration, deployment or data changes.
+
+### Conditional extension
+
 - [ ] Evaluate `control-evidence-map` as a later, conditional extension: first select
       an exact framework/customer checklist, version, applicability scope, owners and
       assessment period, and review authoritative requirements. Produce `control-map.md`
