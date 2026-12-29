@@ -1,0 +1,10 @@
+deploy	Run npm ci	2026-12-29T00:49:40.1465537Z added 412 packages, and audited 413 packages in 10s
+deploy	Run npm ci	2026-12-29T00:49:40.1470288Z found 0 vulnerabilities
+deploy	Run npm run build	2026-12-29T00:49:47.9845012Z # Subtest: SVG style inlining preserves attribute and sibling selector scope
+deploy	Run npm run build	2026-12-29T00:49:47.9845707Z ok 14 - SVG style inlining preserves attribute and sibling selector scope
+deploy	Run npm run build	2026-12-29T00:49:47.9847285Z # tests 14
+deploy	Run npm run build	2026-12-29T00:49:47.9847925Z # fail 0
+deploy	Run npm run build	2026-12-29T00:49:50.7505368Z # tests 5
+deploy	Run npm run build	2026-12-29T00:49:50.7507082Z # fail 0
+deploy	Run npm run test:browser	2026-12-29T00:50:15.3206229Z   29 passed (23.8s)
+deploy	Verify public content after DNS and TLS propagation	2026-12-29T00:50:25.1749162Z Verified 7 pages and 12 assets/downloads at https://skillpot.modepot.io against this exact build.

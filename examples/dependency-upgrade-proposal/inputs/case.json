@@ -1,0 +1,353 @@
+{
+  "alerts": [
+    {
+      "id": "GHSA-mh32-jxcr-mh9f",
+      "package": "astro",
+      "range": "<= 7.4.4",
+      "file": "website/package-lock.json"
+    },
+    {
+      "id": "GHSA-mh32-jxcr-mh9f",
+      "package": "astro",
+      "range": "<= 7.4.4",
+      "file": "website/package.json"
+    },
+    {
+      "id": "GHSA-r3h5-4585-7x3w",
+      "package": "astro",
+      "range": ">= 5.14.3, <= 7.4.6",
+      "file": "website/package-lock.json"
+    },
+    {
+      "id": "GHSA-r3h5-4585-7x3w",
+      "package": "astro",
+      "range": ">= 5.14.3, <= 7.4.6",
+      "file": "website/package.json"
+    },
+    {
+      "id": "GHSA-2xp8-p559-r942",
+      "package": "css-what",
+      "range": ">= 2.0.0, < 8.1.0",
+      "file": "website/package-lock.json"
+    },
+    {
+      "id": "GHSA-4x64-245j-54h4",
+      "package": "css-what",
+      "range": ">= 3.0.0, < 8.1.0",
+      "file": "website/package-lock.json"
+    },
+    {
+      "id": "GHSA-9j36-46c5-8qff",
+      "package": "css-what",
+      "range": ">= 3.0.0, < 8.1.0",
+      "file": "website/package-lock.json"
+    },
+    {
+      "id": "GHSA-67qx-9g9r-35qr",
+      "package": "domutils",
+      "range": ">= 2.8.0, <= 4.0.2",
+      "file": "website/package-lock.json"
+    },
+    {
+      "id": "GHSA-qx47-vpjg-465w",
+      "package": "domutils",
+      "range": ">= 3.1.0, <= 4.0.2",
+      "file": "website/package-lock.json"
+    },
+    {
+      "id": "GHSA-67xj-gfww-g738",
+      "package": "postcss-selector-parser",
+      "range": ">= 7.0.0, < 7.1.8",
+      "file": "website/package-lock.json"
+    },
+    {
+      "id": "GHSA-p4f5-76q4-ffq7",
+      "package": "vite",
+      "range": ">= 8.3.0, < 8.3.7",
+      "file": "website/package-lock.json"
+    }
+  ],
+  "base": {
+    "commit": "2c430e1fcc0448abba863c7eab5e8b3c9737a42a",
+    "lock_sha256": "d5e1631010c6c999c0b9c01bc4e367322d14e668c7082badf427c1a7b549cb1c",
+    "nodes": {
+      "node_modules/@expressive-code/core": {
+        "version": "0.44.3",
+        "requests": {
+          "postcss-nested": "^7.0.2"
+        }
+      },
+      "node_modules/astro": {
+        "version": "7.4.2",
+        "requests": {
+          "svgo": "^4.1.0",
+          "vite": "^8.3.4"
+        }
+      },
+      "node_modules/css-select": {
+        "version": "6.0.0",
+        "requests": {
+          "css-what": "^7.0.0",
+          "domutils": "^3.2.2"
+        }
+      },
+      "node_modules/css-what": {
+        "version": "7.0.0",
+        "requests": {}
+      },
+      "node_modules/domutils": {
+        "version": "3.2.2",
+        "requests": {}
+      },
+      "node_modules/miniflare": {
+        "version": "5.20261023.1-beta",
+        "requests": {
+          "ws": "8.21.0"
+        }
+      },
+      "node_modules/postcss-nested": {
+        "version": "7.0.2",
+        "requests": {
+          "postcss-selector-parser": "^7.0.0"
+        }
+      },
+      "node_modules/postcss-selector-parser": {
+        "version": "7.1.7",
+        "requests": {}
+      },
+      "node_modules/svgo": {
+        "version": "4.1.0",
+        "requests": {
+          "css-select": "^6.0.0",
+          "css-what": "^7.0.0"
+        }
+      },
+      "node_modules/vite": {
+        "version": "8.3.5",
+        "requests": {}
+      },
+      "node_modules/wrangler": {
+        "version": "4.154.0",
+        "requests": {
+          "miniflare": "5.20261023.1-beta"
+        }
+      },
+      "node_modules/ws": {
+        "version": "8.21.0",
+        "requests": {}
+      }
+    },
+    "manifest_sha256": "4086d9a3b0df80d8ddd8c8c1b2e3936b70b7e745cc1a552c58507ef5dcdedffc",
+    "overrides": {},
+    "dependencies": {
+      "@astrojs/markdown-satteri": "0.4.5",
+      "@astrojs/starlight": "0.42.7",
+      "astro": "7.4.2",
+      "mdast-util-from-markdown": "2.1.0",
+      "mdast-util-to-markdown": "2.2.1"
+    },
+    "devDependencies": {
+      "@astrojs/check": "0.9.12",
+      "@playwright/test": "1.64.1",
+      "typescript": "5.9.3",
+      "wrangler": "4.154.0"
+    },
+    "findings": [
+      "astro",
+      "css-select",
+      "css-what",
+      "domutils",
+      "miniflare",
+      "postcss-selector-parser",
+      "semver",
+      "svgo",
+      "vite",
+      "wrangler",
+      "ws"
+    ]
+  },
+  "attempt": {
+    "commit": null,
+    "lock_sha256": "4e5d615c99c632006bf51f7e99c9a81b5841219241b0ca2e16279a8839598593",
+    "nodes": {
+      "node_modules/@expressive-code/core": {
+        "version": "0.44.3",
+        "requests": {
+          "postcss-nested": "^7.0.2"
+        }
+      },
+      "node_modules/astro": {
+        "version": "7.5.3",
+        "requests": {
+          "svgo": "^4.1.0",
+          "vite": "^8.4.2"
+        }
+      },
+      "node_modules/css-select": {
+        "version": "6.0.0",
+        "requests": {
+          "css-what": "^7.0.0",
+          "domutils": "^3.2.2"
+        }
+      },
+      "node_modules/css-what": {
+        "version": "7.0.0",
+        "requests": {}
+      },
+      "node_modules/domutils": {
+        "version": "3.2.2",
+        "requests": {}
+      },
+      "node_modules/miniflare": {
+        "version": "5.20261217.1",
+        "requests": {
+          "ws": "8.23.1"
+        }
+      },
+      "node_modules/postcss-nested": {
+        "version": "7.0.2",
+        "requests": {
+          "postcss-selector-parser": "^7.0.0"
+        }
+      },
+      "node_modules/postcss-selector-parser": {
+        "version": "7.2.1",
+        "requests": {}
+      },
+      "node_modules/svgo": {
+        "version": "4.1.0",
+        "requests": {
+          "css-select": "^6.0.0",
+          "css-what": "^7.0.0"
+        }
+      },
+      "node_modules/vite": {
+        "version": "8.4.6",
+        "requests": {}
+      },
+      "node_modules/wrangler": {
+        "version": "4.177.0",
+        "requests": {
+          "miniflare": "5.20261217.1"
+        }
+      },
+      "node_modules/ws": {
+        "version": "8.23.1",
+        "requests": {}
+      }
+    },
+    "dependencies": {
+      "@astrojs/markdown-satteri": "0.4.5",
+      "@astrojs/starlight": "0.42.7",
+      "astro": "7.5.3",
+      "mdast-util-from-markdown": "2.1.0",
+      "mdast-util-to-markdown": "2.2.1"
+    },
+    "devDependencies": {
+      "@astrojs/check": "0.9.12",
+      "@playwright/test": "1.64.1",
+      "typescript": "5.9.3",
+      "wrangler": "4.177.0"
+    },
+    "findings": [
+      "@astrojs/mdx",
+      "@astrojs/starlight",
+      "astro",
+      "css-select",
+      "css-what",
+      "domutils",
+      "svgo"
+    ]
+  },
+  "candidate": {
+    "commit": "80ddf5097020553e53a5cc29d6c1150cc60fb52e",
+    "lock_sha256": "56d5857c1556b238aaa4c14693ae86b15b074148bd60636274cd755a66be769e",
+    "nodes": {
+      "node_modules/@expressive-code/core": {
+        "version": "0.44.3",
+        "requests": {
+          "postcss-nested": "^7.0.2"
+        }
+      },
+      "node_modules/astro": {
+        "version": "7.4.14",
+        "requests": {
+          "svgo": "^4.1.0",
+          "vite": "^8.4.0"
+        }
+      },
+      "node_modules/css-select": {
+        "version": "7.0.0",
+        "requests": {
+          "css-what": "^8.0.0",
+          "domutils": "^4.0.2"
+        }
+      },
+      "node_modules/css-what": {
+        "version": "8.1.0",
+        "requests": {}
+      },
+      "node_modules/domutils": {
+        "version": "4.1.2",
+        "requests": {}
+      },
+      "node_modules/miniflare": {
+        "version": "5.20261217.1",
+        "requests": {
+          "ws": "8.23.1"
+        }
+      },
+      "node_modules/postcss-nested": {
+        "version": "7.0.2",
+        "requests": {
+          "postcss-selector-parser": "^7.0.0"
+        }
+      },
+      "node_modules/postcss-selector-parser": {
+        "version": "7.2.1",
+        "requests": {}
+      },
+      "node_modules/svgo": {
+        "version": "4.1.0",
+        "requests": {
+          "css-select": "^6.0.0",
+          "css-what": "^7.0.0"
+        }
+      },
+      "node_modules/vite": {
+        "version": "8.4.6",
+        "requests": {}
+      },
+      "node_modules/wrangler": {
+        "version": "4.177.0",
+        "requests": {
+          "miniflare": "5.20261217.1"
+        }
+      },
+      "node_modules/ws": {
+        "version": "8.23.1",
+        "requests": {}
+      }
+    },
+    "manifest_sha256": "322c9cdabf70bffd2759860ca6635f36553efb37c7ad74b28f6bbfd8d87903f0",
+    "overrides": {
+      "svgo@4.1.0": {
+        "css-select": "7.0.0",
+        "css-what": "8.1.0"
+      }
+    },
+    "dependencies": {
+      "@astrojs/markdown-satteri": "0.4.5",
+      "@astrojs/starlight": "0.42.7",
+      "astro": "7.4.14",
+      "mdast-util-from-markdown": "2.1.0",
+      "mdast-util-to-markdown": "2.2.1"
+    },
+    "devDependencies": {
+      "@astrojs/check": "0.9.12",
+      "@playwright/test": "1.64.1",
+      "typescript": "5.9.3",
+      "wrangler": "4.177.0"
+    }
+  }
+}
