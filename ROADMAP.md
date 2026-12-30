@@ -228,7 +228,7 @@ Source implementation and proposed additions are not a release commitment.
 - [ ] Propose `migration-planning`: map breaking changes to affected callers, data and
       owners in `migration-plan.md`. Define rollout order, mixed-version checks, stop
       conditions and recovery before irreversible steps. Planning does not authorize
-      migration, deployment or data changes.
+      migration, deployment or data changes. See the [proposal and Intpot compatibility matrix](docs/migration-planning-proposal.md).
 
 ### Conditional extension
 
