@@ -46,6 +46,8 @@ not a prerequisite for ordinary installation.
 
 ## 1. Choose one workflow
 
+**Source only:** [Dependency upgrade](dependency-upgrade-first-use.md) compares resolved versions, advisory ranges and consumer checks in `dependency-upgrade.md`. It is not in v0.8.0.
+
 **Source only:** [Flaky test investigation](flaky-test-investigation-first-use.md) compares a failure with its retries and records what to capture next in `flaky-test.md`. It is not in v0.8.0.
 
 Start with the [task-first catalogue](../catalog/README.md):

@@ -1,4 +1,6 @@
 """Standalone source/receipt checks, not a live task or installer replay."""
+import hashlib
+import json
 from pathlib import Path
 import re
 import unittest
@@ -48,3 +50,43 @@ class DependencyUpgradeBundleTests(unittest.TestCase):
                      "defer", "proceed", "backport", "registry", "installed", "closure"):
             self.assertIn(term, body.lower())
         self.assertIn("dependency-upgrade.md", (practice / "task.md").read_text())
+
+    def test_distribution_receipt_matches_all_bytes_and_advertised_selection(self):
+        receipt = json.loads((ROOT / "docs/dependency-upgrade-distribution.json").read_text())
+        self.assertEqual((receipt["agent"], receipt["installer"]), ("codex", "skills@1.7.6"))
+        pin = receipt["source_commit"]
+        self.assertEqual(pin, "b699a0205c7dbd9a9fb9421907a800eb58bbedad")
+        self.assertRegex(pin, r"^[0-9a-f]{40}$")
+        self.assertEqual(receipt["selection_ref"], pin)
+        self.assertEqual(receipt["skill"], BUNDLE.name)
+        self.assertEqual(receipt["listed_names"], [BUNDLE.name])
+        self.assertEqual(receipt["list_scope"], "project")
+        self.assertEqual(receipt["placement"], {".agents/skills/dependency-upgrade": "copy"})
+        for key in ("selected_removal", "lock_cleanup", "sibling_preserved", "no_global_install"):
+            self.assertIs(receipt[key], True)
+        self.assertEqual(receipt["selected_lock_names"], [BUNDLE.name])
+        lock = receipt["lock"]
+        self.assertEqual((lock["source"], lock["sourceType"], lock["ref"], lock["skillPath"]),
+                         ("tugrulguner/skillpot", "github", pin, "skills/dependency-upgrade/SKILL.md"))
+        actual = {}
+        for p in BUNDLE.rglob("*"):
+            self.assertFalse(p.is_symlink(), p)
+            if p.is_file():
+                actual[p.relative_to(BUNDLE).as_posix()] = hashlib.sha256(p.read_bytes()).hexdigest()
+        self.assertEqual(len(actual), 11)
+        self.assertEqual(receipt["files"], {k: {"source_sha256": v, "installed_sha256": v} for k, v in actual.items()})
+        self.assertFalse(set(actual) & {"expected/dependency-upgrade.md", "expected/acceptance.md"})
+        url = f"https://github.com/tugrulguner/skillpot/tree/{pin}"
+        guide = (ROOT / "docs/dependency-upgrade-first-use.md").read_text()
+        self.assertEqual(re.findall(r"^npx .+$", guide, re.M), ["npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/b699a0205c7dbd9a9fb9421907a800eb58bbedad --skill dependency-upgrade"])
+        self.assertIn("not in published SkillPot v0.8.0", guide)
+        self.assertEqual(receipt["commands"][0], ["npx", "--yes", "skills@1.7.6", "add", url,
+                                                  "--skill", BUNDLE.name, "--agent", "codex", "--yes"])
+        self.assertEqual(receipt["commands"][1:], [
+            ["npx", "--yes", "skills@1.7.6", "list", "--json"],
+            ["npx", "--yes", "skills@1.7.6", "remove", BUNDLE.name, "--agent", "codex", "--yes"],
+        ])
+        for path in ("README.md", "catalog/README.md", "website/src/content/docs/index.mdx", "website/public/llms.txt"):
+            text = (ROOT / path).read_text()
+            self.assertIn("dependency-upgrade-first-use.md", text)
+            self.assertNotIn("tree/v0.8.0 --skill dependency-upgrade", text)

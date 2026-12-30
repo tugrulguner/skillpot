@@ -108,3 +108,16 @@ test('flaky test guide is source only and keeps the release installer separate',
     assert.ok(!text.includes('tree/v0.8.0 --skill flaky-test-investigation'));
   }
 });
+
+test('dependency upgrade guide is source only and keeps the release installer separate', async () => {
+  for (const path of ['src/content/docs/index.mdx', 'src/content/docs/catalogue.md', 'src/content/docs/quickstart.md', 'src/content/docs/host-setup.md', 'public/llms.txt']) {
+    const text = await read(path);
+    const rows = text.split('\n').filter(line => line.includes('dependency-upgrade-first-use.md'));
+    assert.equal(rows.length, 1, path);
+    assert.match(rows[0], /source only/i);
+    assert.ok(rows[0].includes('dependency-upgrade.md'));
+    const stable = /\/(quickstart|host-setup)\.md$/.test(path) ? publishedInstall.replace('claim-check', 'decision-brief') : publishedInstall;
+    assert.ok(text.includes(stable), path);
+    assert.ok(!text.includes('tree/v0.8.0 --skill dependency-upgrade'));
+  }
+});
