@@ -220,11 +220,11 @@ Source implementation and proposed additions are not a release commitment.
       assertion, distinguish test, environment and product explanations, and record
       the smallest discriminating check in `flaky-test.md`. A retry cannot erase
       a failure. See the [design and worked case](docs/flaky-test-investigation-proposal.md).
-- [ ] Propose `dependency-upgrade`: compare current and proposed dependency graphs,
+- [x] Implement `dependency-upgrade` 0.1.0 (source only, absent from v0.8.0): compare current and proposed dependency graphs,
       advisory ranges and affected consumer paths. Record compatibility checks, unresolved
       risks and rollback in `dependency-upgrade.md`. No installs, network lookups or
       lockfile changes by default; a clean audit alone does not prove compatibility.
-      See the [proposed workflow and website case](docs/dependency-upgrade-proposal.md).
+      See the [accepted design and website case](docs/dependency-upgrade-proposal.md).
 - [ ] Propose `migration-planning`: map breaking changes to affected callers, data and
       owners in `migration-plan.md`. Define rollout order, mixed-version checks, stop
       conditions and recovery before irreversible steps. Planning does not authorize
