@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "source_commit": "b699a0205c7dbd9a9fb9421907a800eb58bbedad",
+  "selection_ref": "b699a0205c7dbd9a9fb9421907a800eb58bbedad",
+  "skill": "dependency-upgrade",
+  "node": "v26.12.1",
+  "installer": "skills@1.7.6",
+  "agent": "codex",
+  "commands": [
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "add",
+      "https://github.com/tugrulguner/skillpot/tree/b699a0205c7dbd9a9fb9421907a800eb58bbedad",
+      "--skill",
+      "dependency-upgrade",
+      "--agent",
+      "codex",
+      "--yes"
+    ],
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "list",
+      "--json"
+    ],
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "remove",
+      "dependency-upgrade",
+      "--agent",
+      "codex",
+      "--yes"
+    ]
+  ],
+  "placement": {
+    ".agents/skills/dependency-upgrade": "copy"
+  },
+  "lock": {
+    "source": "tugrulguner/skillpot",
+    "ref": "b699a0205c7dbd9a9fb9421907a800eb58bbedad",
+    "sourceType": "github",
+    "skillPath": "skills/dependency-upgrade/SKILL.md",
+    "computedHash": "e42ef0fdef98f90e07f283223436bdf1cbd4d6021336111cd331b304466562a6"
+  },
+  "listed_names": [
+    "dependency-upgrade"
+  ],
+  "list_scope": "project",
+  "selected_removal": true,
+  "lock_cleanup": true,
+  "sibling_preserved": true,
+  "files": {
+    "SKILL.md": {
+      "source_sha256": "3e6684f699dbfe6da37dcc25fcfffdb5f8f99f96761f088c6073fe40e3dd6b1e",
+      "installed_sha256": "3e6684f699dbfe6da37dcc25fcfffdb5f8f99f96761f088c6073fe40e3dd6b1e"
+    },
+    "assets/checklist.md": {
+      "source_sha256": "80bc7eea6f7b004487969b9247cb750df904078e0589a27f5d4b39e51036a4b9",
+      "installed_sha256": "80bc7eea6f7b004487969b9247cb750df904078e0589a27f5d4b39e51036a4b9"
+    },
+    "assets/practice/README.md": {
+      "source_sha256": "3bf434001216018d61df811893083e0fbb39c586490ec04d2b584fa70306272b",
+      "installed_sha256": "3bf434001216018d61df811893083e0fbb39c586490ec04d2b584fa70306272b"
+    },
+    "assets/practice/inputs/case.json": {
+      "source_sha256": "a9101bd3384f291fadbbdb74e286e9aca1dfca9b803bf2ce619f61a2a07449ec",
+      "installed_sha256": "a9101bd3384f291fadbbdb74e286e9aca1dfca9b803bf2ce619f61a2a07449ec"
+    },
+    "assets/practice/inputs/deploy.txt": {
+      "source_sha256": "26f74ec33e1f7cd7cfb7a7b8875f3217612ffc5edb0ab34f253c7c29ef0818d9",
+      "installed_sha256": "26f74ec33e1f7cd7cfb7a7b8875f3217612ffc5edb0ab34f253c7c29ef0818d9"
+    },
+    "assets/practice/inputs/sources.md": {
+      "source_sha256": "be64b3bf5abc5953fedc1689d9bb3391d1f112814b26d0fbf1337d544faffb6c",
+      "installed_sha256": "be64b3bf5abc5953fedc1689d9bb3391d1f112814b26d0fbf1337d544faffb6c"
+    },
+    "assets/practice/inputs/svg-selectors.test.mjs": {
+      "source_sha256": "0dc2f7795831ece84d9c8b7f8584ac48424547dd96ad6a6669c045b57ecffbee",
+      "installed_sha256": "0dc2f7795831ece84d9c8b7f8584ac48424547dd96ad6a6669c045b57ecffbee"
+    },
+    "assets/practice/task.md": {
+      "source_sha256": "0ce445a1bcf5adecb6cb5e25d66574a6b9eec26d7038db0495a73a33eb20bc6e",
+      "installed_sha256": "0ce445a1bcf5adecb6cb5e25d66574a6b9eec26d7038db0495a73a33eb20bc6e"
+    },
+    "assets/report-template.md": {
+      "source_sha256": "9a535834cf4d5ef9e01d2fae96d7e4bfca5ec5a2cc4b71b9b1705bdacc1112b8",
+      "installed_sha256": "9a535834cf4d5ef9e01d2fae96d7e4bfca5ec5a2cc4b71b9b1705bdacc1112b8"
+    },
+    "compatibility.md": {
+      "source_sha256": "4e9609ed9062bb0d4a1e905934c8f360f6651b31af6a4ec6d5ebe6d0e6c83316",
+      "installed_sha256": "4e9609ed9062bb0d4a1e905934c8f360f6651b31af6a4ec6d5ebe6d0e6c83316"
+    },
+    "provenance.md": {
+      "source_sha256": "e5687d56ff007129e4576f5a948e6808f4f07bf07675f41dcd9b175811852706",
+      "installed_sha256": "e5687d56ff007129e4576f5a948e6808f4f07bf07675f41dcd9b175811852706"
+    }
+  },
+  "selected_lock_names": [
+    "dependency-upgrade"
+  ],
+  "no_global_install": true,
+  "scope": "Public immutable source; project-local filesystem distribution only. No native activation, task evaluation, or universal compatibility."
+}

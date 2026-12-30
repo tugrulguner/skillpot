@@ -5,8 +5,7 @@ still brings in an affected transitive version. The other candidate overrides
 an upstream version constraint. Which one can the team defend, and on what evidence?
 
 The [SkillPot website case](../examples/dependency-upgrade-proposal/README.md)
-uses a real update and a discarded attempt. This is a design, not a published
-or installable skill. [Change impact](../skills/change-impact/SKILL.md) traces
+uses a real update and a discarded attempt. This historical design now has a [source implementation](../skills/dependency-upgrade/SKILL.md) outside v0.8.0. [Change impact](../skills/change-impact/SKILL.md) traces
 consequences; [change qualification](../skills/change-qualification/SKILL.md)
 assesses agreed gates. Neither replaces reconciling every relevant resolved copy
 with its parent constraints, advisory intervals and actual consumer checks.

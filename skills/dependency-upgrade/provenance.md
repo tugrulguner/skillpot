@@ -1,0 +1,3 @@
+# Provenance
+
+Original SkillPot workflow 0.1.0, MIT. Based on the [approved design](https://github.com/tugrulguner/skillpot/blob/145d78d3e5a7f09663ee643293ff273394c9ee9e/docs/dependency-upgrade-proposal.md). The task and four inputs reproduce the [website case](https://github.com/tugrulguner/skillpot/tree/145d78d3e5a7f09663ee643293ff273394c9ee9e/examples/dependency-upgrade-proposal) byte for byte. The installed source notes distinguish selected historical log lines and a partial lock projection from complete inventories. The exercise instructions are adapted for offline use. No worked answers or reviewer criteria are installed. Keep later observations separate from the frozen records.

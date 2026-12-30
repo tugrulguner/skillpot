@@ -1,7 +1,7 @@
 # Investigate a test that passed on retry
 
 `flaky-test-investigation` 0.1.0 is source only, not in published SkillPot v0.8.0.
-The current source has 25 skills; the [stable quickstart](quickstart.md) selects from 24.
+The current source has 26 skills; the [stable quickstart](quickstart.md) selects from 24.
 
 ## Install just this skill
 
