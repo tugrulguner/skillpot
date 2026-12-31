@@ -207,6 +207,10 @@ Included in published v0.8.0; existing installations are not automatically updat
 
 `dependency-upgrade` 0.1.0 helps decide whether to take an update. **Source only:** [The pinned workflow](../docs/dependency-upgrade-first-use.md) compares resolved versions, advisory ranges and consumer checks in `dependency-upgrade.md`. It is not in v0.8.0.
 
+## Migration planning — source only
+
+`migration-planning` 0.1.0 helps plan a breaking change. **Source only:** [The pinned workflow](../docs/migration-planning-first-use.md) maps mixed versions, rollout gates and rollback order in `migration-plan.md`. It is not in v0.8.0.
+
 ## Flaky test investigation — source only
 
 `flaky-test-investigation` 0.1.0 compares intermittent failures and passing retries. **Source only:** [The pinned workflow](../docs/flaky-test-investigation-first-use.md) compares a failure with its retries and records what to capture next in `flaky-test.md`. It is not in v0.8.0.

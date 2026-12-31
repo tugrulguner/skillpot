@@ -48,6 +48,8 @@ not a prerequisite for ordinary installation.
 
 **Source only:** [Dependency upgrade](dependency-upgrade-first-use.md) compares resolved versions, advisory ranges and consumer checks in `dependency-upgrade.md`. It is not in v0.8.0.
 
+**Source only:** [Migration planning](migration-planning-first-use.md) maps mixed versions, rollout gates and rollback order in `migration-plan.md`. It is not in v0.8.0.
+
 **Source only:** [Flaky test investigation](flaky-test-investigation-first-use.md) compares a failure with its retries and records what to capture next in `flaky-test.md`. It is not in v0.8.0.
 
 Start with the [task-first catalogue](../catalog/README.md):
