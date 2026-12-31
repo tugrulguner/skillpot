@@ -225,10 +225,10 @@ Source implementation and proposed additions are not a release commitment.
       risks and rollback in `dependency-upgrade.md`. No installs, network lookups or
       lockfile changes by default; a clean audit alone does not prove compatibility.
       See the [accepted design and website case](docs/dependency-upgrade-proposal.md).
-- [ ] Propose `migration-planning`: map breaking changes to affected callers, data and
+- [x] Implement `migration-planning` 0.1.0 (source only, absent from v0.8.0): map breaking changes to affected callers, data and
       owners in `migration-plan.md`. Define rollout order, mixed-version checks, stop
       conditions and recovery before irreversible steps. Planning does not authorize
-      migration, deployment or data changes. See the [proposal and Intpot compatibility matrix](docs/migration-planning-proposal.md).
+      migration, deployment or data changes. See the [accepted design and Intpot compatibility matrix](docs/migration-planning-proposal.md).
 
 ### Conditional extension
 

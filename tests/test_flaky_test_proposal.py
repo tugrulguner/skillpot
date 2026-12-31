@@ -14,7 +14,7 @@ class Proposal(unittest.TestCase):
                          ['Latest published collection: [v0.8.0](https://github.com/tugrulguner/skillpot/releases/tag/v0.8.0),'])
         self.assertEqual(roadmap.count('- [x] Implement `flaky-test-investigation`'), 1)
         self.assertEqual(roadmap.count('- [x] Implement `dependency-upgrade`'), 1)
-        self.assertEqual(roadmap.count('- [ ] Propose `migration-planning`'), 1)
+        self.assertEqual(roadmap.count('- [x] Implement `migration-planning`'), 1)
 
     def test_recorded_contrasts(self):
         folder = CASE / 'inputs'

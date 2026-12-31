@@ -5,7 +5,7 @@ standalone resources and worked examples. It adds no new skill or collection rel
 Published v0.5.0 is the immutable seventeen-skill snapshot; these changes are current
 source, not an update applied to existing installations.
 
-Current source contains twenty-six bundles, including [dependency-upgrade](../skills/dependency-upgrade/SKILL.md) and [flaky-test-investigation](../skills/flaky-test-investigation/SKILL.md) in source only. [Change qualification](change-qualification-first-use.md), [architecture planning](architecture-planning-first-use.md) and [example regression check](example-regression-check-first-use.md) are published in v0.8.0 with separate distribution records.
+Current source contains twenty-seven bundles, including [migration-planning](../skills/migration-planning/SKILL.md), [dependency-upgrade](../skills/dependency-upgrade/SKILL.md) and [flaky-test-investigation](../skills/flaky-test-investigation/SKILL.md) in source only. [Change qualification](change-qualification-first-use.md), [architecture planning](architecture-planning-first-use.md) and [example regression check](example-regression-check-first-use.md) are published in v0.8.0 with separate distribution records.
 
 Published v0.7.0 contained twenty-one bundles, up from nineteen in v0.6.0.
 [Release-verification](release-verification-first-use.md) and [audit-evidence](audit-evidence-first-use.md) first shipped in v0.7.0 and have separate distribution records. The fourteen-bundle record below

@@ -21,11 +21,11 @@ class V050PublicationTests(unittest.TestCase):
         self.assertEqual(len(names), len(set(names)))
         current_names = {p.parent.name for p in (ROOT / "skills").glob("*/SKILL.md")}
         # Source-only additions do not rewrite the frozen seventeen-skill release.
-        self.assertEqual(set(names), current_names - {"invariant-audit", "performance-investigation", "release-verification", "audit-evidence", "architecture-planning", "example-regression-check", "change-qualification", "flaky-test-investigation", "dependency-upgrade"})
+        self.assertEqual(set(names), current_names - {"invariant-audit", "performance-investigation", "release-verification", "audit-evidence", "architecture-planning", "example-regression-check", "change-qualification", "flaky-test-investigation", "dependency-upgrade", "migration-planning"})
         self.assertNotIn("invariant-audit", names)
         self.assertNotIn("performance-investigation", names)
-        self.assertEqual(len(current_names), 26)
-        self.assertEqual(len(current_names - {"invariant-audit", "performance-investigation", "release-verification", "audit-evidence", "architecture-planning", "example-regression-check", "change-qualification", "flaky-test-investigation", "dependency-upgrade"}), 17)
+        self.assertEqual(len(current_names), 27)
+        self.assertEqual(len(current_names - {"invariant-audit", "performance-investigation", "release-verification", "audit-evidence", "architecture-planning", "example-regression-check", "change-qualification", "flaky-test-investigation", "dependency-upgrade", "migration-planning"}), 17)
         count = 0
         for row in record["skills"]:
             directory = ROOT / "skills" / row["name"]
