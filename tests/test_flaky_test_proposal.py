@@ -11,7 +11,7 @@ class Proposal(unittest.TestCase):
     def test_current_and_proposed(self):
         roadmap = (ROOT / 'ROADMAP.md').read_text()
         self.assertEqual([s for s in roadmap.splitlines() if s.startswith('Latest published collection:')],
-                         ['Latest published collection: [v0.8.0](https://github.com/tugrulguner/skillpot/releases/tag/v0.8.0),'])
+                         ['Latest published collection: [v0.9.0](https://github.com/tugrulguner/skillpot/releases/tag/v0.9.0),'])
         self.assertEqual(roadmap.count('- [x] Implement `flaky-test-investigation`'), 1)
         self.assertEqual(roadmap.count('- [x] Implement `dependency-upgrade`'), 1)
         self.assertEqual(roadmap.count('- [x] Implement `migration-planning`'), 1)

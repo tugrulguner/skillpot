@@ -80,8 +80,8 @@ class FlakyTestBundleTests(unittest.TestCase):
         self.assertFalse(set(actual) & {"expected/flaky-test.md", "expected/acceptance.md"})
         url = f"https://github.com/tugrulguner/skillpot/tree/{pin}"
         guide = (ROOT / "docs/flaky-test-investigation-first-use.md").read_text()
-        self.assertEqual(re.findall(r"^npx .+$", guide, re.M), ["npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/919b755e3e3a41ba6881654fec9ebbc0545de837 --skill flaky-test-investigation"])
-        self.assertIn("not in published SkillPot v0.8.0", guide)
+        self.assertEqual(re.findall(r"^npx .+$", guide, re.M), ["npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.9.0 --skill flaky-test-investigation"])
+        self.assertIn("included in published SkillPot v0.9.0", guide)
         self.assertEqual(receipt["commands"][0], ["npx", "--yes", "skills@1.7.6", "add", url,
                                                   "--skill", BUNDLE.name, "--agent", "codex", "--yes"])
         self.assertEqual(receipt["commands"][1:], [

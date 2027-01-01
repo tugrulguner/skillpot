@@ -31,18 +31,18 @@
 
 ## Quick start
 
-The published collection is **[v0.8.0](https://github.com/tugrulguner/skillpot/releases/tag/v0.8.0)**,
-with twenty-four skills, including architecture-planning, example-regression-check and change-qualification.
-Its immutable release commit is `df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4`.
+The published collection is **[v0.9.0](https://github.com/tugrulguner/skillpot/releases/tag/v0.9.0)**,
+with twenty-seven skills, including flaky-test-investigation, dependency-upgrade and migration-planning.
+Its immutable release commit is `a2bc648f47549344922279e508210ad3b3119e67`.
 The earlier published v0.5.0 release contained seventeen skills; its
 [historical publication record](docs/releases/v0.5.0.md) preserves that snapshot.
 Per-package prerequisites and upstream unreleased-feature boundaries still apply.
-See the [preparation/publication record](docs/releases/v0.8.0.md).
+See the [preparation/publication record](docs/releases/v0.9.0.md).
 
 Install one skill with one command (Node.js 22.20+ and Git):
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.8.0 --skill decision-brief
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.9.0 --skill decision-brief
 ```
 
 The existing open-source skills CLI downloads the selected complete bundle, creates
@@ -63,7 +63,7 @@ project scope and the published collection. Run it from a new source location yo
 ```sh
 (
   set -eu
-  git clone --branch v0.8.0 --depth 1 https://github.com/tugrulguner/skillpot.git skillpot-source
+  git clone --branch v0.9.0 --depth 1 https://github.com/tugrulguner/skillpot.git skillpot-source
   cd skillpot-source
   # Replace with an existing project you own.
   SKILL_ROOT="/absolute/owned-project/.claude/skills"
@@ -74,8 +74,8 @@ project scope and the published collection. Run it from a new source location yo
 ```
 
 The plain `mkdir` refuses an existing destination, including a same-name symlink.
-The immutable v0.8.0 archive retains older setup commands that select v0.7.0 and
-prepublication metadata. Keep the selected v0.8.0 checkout; use this current host guide
+The immutable v0.9.0 archive retains older setup commands that select v0.8.0 and
+prepublication metadata. Keep the selected v0.9.0 checkout; use this current host guide
 instead of rerunning an older checkout command from tagged docs.
 Preserve local edits rather than merging over them. The selected bundle includes
 `SKILL.md`, its pinned upstream guide and complete license notices; downloading the
@@ -95,29 +95,27 @@ instructions grants no additional authority.
 
 </details>
 
-**Source only:** [Dependency upgrade](docs/dependency-upgrade-first-use.md) compares resolved versions, advisory ranges and consumer checks in `dependency-upgrade.md`. It is not in v0.8.0.
+**New in v0.9.0:** [Dependency upgrade](docs/dependency-upgrade-first-use.md) compares resolved versions, advisory ranges and consumer checks in `dependency-upgrade.md`.
 
-**Source only:** [Migration planning](docs/migration-planning-first-use.md) maps mixed versions, rollout gates and rollback order in `migration-plan.md`. It is not in v0.8.0.
+**New in v0.9.0:** [Migration planning](docs/migration-planning-first-use.md) maps mixed versions, rollout gates and rollback order in `migration-plan.md`.
 
-**Source only:** [Flaky test investigation](docs/flaky-test-investigation-first-use.md) compares a failure with its retries and records what to capture next in `flaky-test.md`. It is not in v0.8.0.
+**New in v0.9.0:** [Flaky test investigation](docs/flaky-test-investigation-first-use.md) compares a failure with its retries and records what to capture next in `flaky-test.md`.
 
 ## Choose a workflow
 
-[v0.9.0 preparation](docs/releases/v0.9.0.md) covers 27 skills. It is not published. Use v0.8.0 for stable installs.
+[v0.9.0 release record](docs/releases/v0.9.0.md) · [Engineering examples and discussion](https://github.com/tugrulguner/skillpot/discussions/119)
 
-[v0.8.0 release record](docs/releases/v0.8.0.md) · [Engineering examples and discussion](https://github.com/tugrulguner/skillpot/discussions/109)
+**Included in v0.9.0:** [Change qualification](docs/change-qualification-first-use.md) weighs correctness and end-to-end costs against agreed criteria in `change-qualification.md`.
 
-**New in v0.8.0:** [Change qualification](docs/change-qualification-first-use.md) weighs correctness and end-to-end costs against agreed criteria in `change-qualification.md`.
+**Included in v0.9.0:** [Example regression check](docs/example-regression-check-first-use.md) compares runnable examples across two versions and identifies coverage gaps in `example-regression.md`.
 
-**New in v0.8.0:** [Example regression check](docs/example-regression-check-first-use.md) compares runnable examples across two versions and identifies coverage gaps in `example-regression.md`.
+**Included in v0.9.0:** [Architecture planning](docs/architecture-planning-first-use.md) compares designs and maps requirements to staged checks and rollback in `architecture-plan.md`.
 
-**New in v0.8.0:** [Architecture planning](docs/architecture-planning-first-use.md) compares designs and maps requirements to staged checks and rollback in `architecture-plan.md`.
+[Audit-evidence](docs/audit-evidence-first-use.md) maps assertions to records, provenance and limits. It is included in v0.9.0.
 
-[Audit-evidence](docs/audit-evidence-first-use.md) maps assertions to records, provenance and limits. It is included in v0.8.0.
+[Release-verification](docs/release-verification-first-use.md) is included in v0.9.0. It checks publication, discovery and consumer delivery without granting release authority.
 
-[Release-verification](docs/release-verification-first-use.md) is included in v0.8.0. It checks publication, discovery and consumer delivery without granting release authority.
-
-Published v0.8.0 contains twenty-four skills, including `decision-brief`,
+Published v0.9.0 contains twenty-seven skills, including `decision-brief`,
 `document-actions`, `invariant-audit`, and `performance-investigation`. Existing
 installations are not automatically updated. The bundles retain their construction-time publication labels so their bytes match the immutable release; collection availability is recorded here and in the Release. The original `verification-loop` 0.2.0 bundle runs
 acceptance-linked checks within existing local authorization, producing `verification.md`
@@ -132,11 +130,11 @@ Published workflows are described in their individual first-use guides:
 [bug-repro](docs/bug-repro-first-use.md), [incident-triage](docs/incident-triage-first-use.md),
 and [benchmark-audit](docs/benchmark-audit-first-use.md). Benchmark-audit produces
 `benchmark-audit.md` with four claim-level verdicts, and reviews existing evidence
-without running benchmarks or models. The stable v0.8.0 release contains these workflows.
+without running benchmarks or models. The stable v0.9.0 release contains these workflows.
 The original two workflows retain
 [published field-consistency corrections](docs/field-consistency.md) to those two
 skills. The stable clone above selects their published snapshot; the first-use guides
-select v0.8.0.
+select v0.9.0.
 Publication does not promote repository-readiness beyond its experimental scope.
 
 The original `experiment-design` bundle turns a decision and bounded evidence into a
@@ -152,7 +150,7 @@ first, not formal proof; use existing bounded execution permission only after in
 commands and side effects, otherwise propose the smallest next check. It does not update existing installs. Its complete nine-file installation, exact source lock, listing and selected removal were verified in an isolated project; see the [first-use guide](docs/invariant-audit-first-use.md).
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.8.0 --skill invariant-audit
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.9.0 --skill invariant-audit
 ```
 
 Published **performance-investigation 0.1.0** is a
@@ -164,10 +162,10 @@ not automatically updated.
 See the [performance-investigation first-use guide](docs/performance-investigation-first-use.md).
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.8.0 --skill performance-investigation
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.9.0 --skill performance-investigation
 ```
 
-The published v0.8.0 source above contains the complete eleven-file bundle.
+The published v0.9.0 source above contains the complete eleven-file bundle.
 Its isolated installation, exact eleven-file hashes, source lock, listing, removal and sibling preservation were verified; see the first-use guide.
 Inspect existing installation destinations before confirming: installation may
 replace local edits, and existing copies are not automatically updated.
@@ -175,7 +173,7 @@ replace local edits, and existing copies are not automatically updated.
 The [collection hardening guide](docs/skill-hardening.md) records a review of all
 fourteen bundles at the historical snapshot it records, corrected standalone references
 and worked-output consistency, and a fresh individual-installation matrix for every
-bundle at that historical snapshot. The published v0.8.0 collection contains twenty-four bundles, including `invariant-audit` and `performance-investigation`.
+bundle at that historical snapshot. The published v0.9.0 collection contains twenty-seven bundles, including `invariant-audit` and `performance-investigation`.
 
 Current source also contains a [Dexpot-only published-guide refresh](docs/published-upstream-refresh.md):
 instruction version 0.3.0 targets Dexpot v0.8.1's path-annotation correction and is included

@@ -85,14 +85,18 @@ class V090Preparation(unittest.TestCase):
     def test_publication_boundary(self):
         notes = (REL / "v0.9.0.md").read_text()
         self.assertIn(PIN, notes)
-        self.assertIn("**Not published.**", notes)
+        publication, historical = notes.split("\n---\n", 1)
+        self.assertIn("**Published:** [SkillPot v0.9.0]", publication)
+        self.assertIn("a2bc648f47549344922279e508210ad3b3119e67", publication)
+        self.assertIn("**Not published.**", historical)
         self.assertIn("**Older-command warning:**", notes)
         command = "npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.9.0 --skill "
         self.assertCountEqual(re.findall(r"^npx .+$", notes, re.M), [command + n for n in NEW])
         for f in ("README.md", "docs/quickstart.md", "catalog/README.md", "website/public/llms.txt",
                   "website/src/content/docs/index.mdx"):
             text = (ROOT / f).read_text()
-            self.assertIn("v0.9.0 preparation", text)
+            self.assertNotIn("v0.9.0 preparation", text)
+            self.assertIn("discussions/119", text)
             self.assertIn("releases/v0.9.0.md", text)
-            self.assertIn("tree/v0.8.0", text)
-            self.assertNotIn("tree/v0.9.0", text)
+            self.assertIn("tree/v0.9.0", text)
+            self.assertNotIn("tree/v0.8.0", text)

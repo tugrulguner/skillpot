@@ -1,17 +1,17 @@
 # Plan a migration one change at a time
 
-`migration-planning` 0.1.0 is source only, not in published SkillPot v0.8.0.
-The current source has 27 skills; the [stable quickstart](quickstart.md) selects from 24.
+`migration-planning` 0.1.0 is included in published SkillPot v0.9.0.
+The [stable quickstart](quickstart.md) selects from the published 27-skill collection.
 
 ## Install just this skill
 
 From the intended project with Git and Node.js 22.20+ available, inspect existing project and agent skill directories first. Back up local edits and stop on a conflict: the installer can replace files. Select your agent and project scope when prompted.
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/c08456046140e5b0ccb6dfbcf49248a72013f964 --skill migration-planning
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.9.0 --skill migration-planning
 ```
 
-Keep the whole directory. Check that the project lock selects the commit above. Follow the [host setup](https://skillpot.modepot.io/host-setup/) to load the skill explicitly. To remove it after saving edits, use `npx skills@1.7.6 remove migration-planning` in the project and confirm only the intended scope and agent.
+Keep the whole directory. Check that the project lock selects `v0.9.0`. The distribution record below covers the earlier source pin; see the [publication record](releases/v0.9.0.md) for tag verification. Follow the [host setup](https://skillpot.modepot.io/host-setup/) to load the skill explicitly. To remove it after saving edits, use `npx skills@1.7.6 remove migration-planning` in the project and confirm only the intended scope and agent.
 
 ## Try the installed case
 

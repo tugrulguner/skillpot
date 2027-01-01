@@ -10,7 +10,7 @@ These are agent instructions, not the underlying Python products. Install only t
 task you need; product dependencies, listeners, credentials, data changes, code pushes
 and public review publication remain separate authorization decisions.
 
-The published collection is v0.8.0 at `df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4`.
+The published collection is v0.9.0 at `a2bc648f47549344922279e508210ad3b3119e67`.
 Start from that inspected release checkout using the quickstart, so installing or
 updating your agent does not silently follow moving `main`. A merge alone is not
 another versioned or generally qualified release.
@@ -21,8 +21,8 @@ Hermes' established installer fetches a SKILL.md and its explicitly referenced s
 files. See the [official skills documentation](https://hermes-agent.nousresearch.com/docs/user-guide/features/skills#8-direct-url-url).
 No custom SkillPot installer or registry account is needed.
 
-From the inspected v0.8.0 release checkout (confirm `git rev-parse HEAD` is
-`df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4`):
+From the inspected v0.9.0 release checkout (confirm `git rev-parse HEAD` is
+`a2bc648f47549344922279e508210ad3b3119e67`):
 
 ```sh
 REV=$(git rev-parse HEAD)

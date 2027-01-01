@@ -13,7 +13,7 @@ artifacts, diagnose causes or authorize promotion/publication.
 With Node.js 22.20+ and Git, run from an owned project:
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.8.0 --skill benchmark-audit
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.9.0 --skill benchmark-audit
 ```
 
 Choose your agent, or append `--agent claude-code`, `--agent cursor`, `--agent codex`
@@ -23,9 +23,9 @@ can replace selected content. The standard Skills CLI handles complete resources
 agent links and `skills-lock.json`; SkillPot adds no runtime or custom installer.
 
 The [distribution record](benchmark-audit-distribution.json) binds the installed files
-to its recorded qualification pin; v0.8.0 contains the same bundle bytes. It verifies isolated add/list/remove and filesystem parity,
+to its recorded qualification pin; v0.9.0 contains the same bundle bytes. It verifies isolated add/list/remove and filesystem parity,
 not native agent activation, automatic selection, audit accuracy or model improvement.
-The current v0.8.0 release contains twenty-four skills.
+The current v0.9.0 release contains twenty-seven skills.
 
 ## Try the installed input-only practice packet
 

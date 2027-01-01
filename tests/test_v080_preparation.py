@@ -97,8 +97,8 @@ class V080Preparation(unittest.TestCase):
         for f in ("README.md", "docs/quickstart.md", "catalog/README.md", "website/public/llms.txt",
                   "website/src/content/docs/index.mdx"):
             text = (ROOT / f).read_text()
-            self.assertIn("v0.8.0.md", text)
-            self.assertIn("v0.8.0", text)
-            self.assertIn("tree/v0.8.0", text)
-            self.assertNotIn("tree/v0.7.0", text)
-            self.assertNotIn("v0.8.0 preparation", text)
+            self.assertIn("v0.9.0.md", text)
+            self.assertIn("v0.9.0", text)
+            self.assertIn("tree/v0.9.0", text)
+            self.assertNotIn("tree/v0.8.0", text)
+            self.assertNotIn("v0.9.0 preparation", text)
