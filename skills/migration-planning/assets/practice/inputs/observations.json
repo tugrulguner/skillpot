@@ -1,0 +1,372 @@
+{
+  "inputs": {
+    "check.py": "90b6a083e4e09c076dd6d32070d2b1c66df2f5bf84705dfcfe883da04d0a8f00",
+    "shop.py": "0b72e9f840349a40d9ca477b5be4b837500e3053288c81817a66e3cc94e427be"
+  },
+  "rows": [
+    {
+      "calls": [
+        {
+          "args": [
+            "-c",
+            "import runpy; print(runpy.run_path('shop.py')['total'](10, 20, 12))"
+          ],
+          "exit": 0,
+          "markers": [],
+          "stderr_bytes": 0,
+          "stdout": "42\n"
+        },
+        {
+          "args": [
+            "shop.py",
+            "status"
+          ],
+          "exit": 0,
+          "markers": [],
+          "stderr_bytes": 0,
+          "stdout": "ready\n"
+        },
+        {
+          "args": [
+            "shop.py",
+            "pair",
+            "10",
+            "32"
+          ],
+          "exit": 2,
+          "markers": [
+            "No such command"
+          ],
+          "stderr_bytes": 627,
+          "stdout": ""
+        },
+        {
+          "args": [
+            "shop.py",
+            "total",
+            "10",
+            "32"
+          ],
+          "exit": 2,
+          "markers": [
+            "Got unexpected extra argument"
+          ],
+          "stderr_bytes": 630,
+          "stdout": ""
+        },
+        {
+          "args": [
+            "shop.py",
+            "pair",
+            "bad",
+            "32"
+          ],
+          "exit": 2,
+          "markers": [
+            "No such command"
+          ],
+          "stderr_bytes": 627,
+          "stdout": ""
+        }
+      ],
+      "commit": "3f58bf0798a49e804c8c8fb13a1499ddfab48a9a",
+      "layout": "legacy",
+      "matched_files": 43,
+      "packages": {
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.4",
+        "Pygments": "2.21.1",
+        "annotated-doc": "0.0.7",
+        "annotated-types": "0.9.0",
+        "intpot": "0.5.1",
+        "markdown-it-py": "4.4.0",
+        "mdurl": "0.1.2",
+        "pydantic": "2.14.4",
+        "pydantic_core": "2.50.5",
+        "rich": "15.0.0",
+        "shellingham": "1.5.4",
+        "typer": "0.33.0",
+        "typing-inspection": "0.4.5",
+        "typing_extensions": "4.16.0"
+      },
+      "python": "3.11.12",
+      "runtime_sha256": "aa49782c8f1a6641a6535d6d9e5bbb472ef0211387481c5588e6a871a0d5dc31",
+      "system": "Darwin",
+      "version": "0.5.1",
+      "wheel_sha256": "2c12feef96718e0e223fa5fe1676af156057de8fdf0a264108ecb6cd110a5ae4"
+    },
+    {
+      "calls": [
+        {
+          "args": [
+            "-c",
+            "import runpy; print(runpy.run_path('shop.py')['total'](10, 20, 12))"
+          ],
+          "exit": 0,
+          "markers": [],
+          "stderr_bytes": 0,
+          "stdout": "42\n"
+        },
+        {
+          "args": [
+            "shop.py",
+            "status"
+          ],
+          "exit": 0,
+          "markers": [],
+          "stderr_bytes": 0,
+          "stdout": "ready\n"
+        },
+        {
+          "args": [
+            "shop.py",
+            "pair",
+            "10",
+            "32"
+          ],
+          "exit": 0,
+          "markers": [],
+          "stderr_bytes": 0,
+          "stdout": "42\n"
+        },
+        {
+          "args": [
+            "shop.py",
+            "total",
+            "10",
+            "32"
+          ],
+          "exit": 2,
+          "markers": [
+            "No such command"
+          ],
+          "stderr_bytes": 627,
+          "stdout": ""
+        },
+        {
+          "args": [
+            "shop.py",
+            "pair",
+            "bad",
+            "32"
+          ],
+          "exit": 2,
+          "markers": [
+            "valid integer"
+          ],
+          "stderr_bytes": 719,
+          "stdout": ""
+        }
+      ],
+      "commit": "3f58bf0798a49e804c8c8fb13a1499ddfab48a9a",
+      "layout": "bridge",
+      "matched_files": 43,
+      "packages": {
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.4",
+        "Pygments": "2.21.1",
+        "annotated-doc": "0.0.7",
+        "annotated-types": "0.9.0",
+        "intpot": "0.5.1",
+        "markdown-it-py": "4.4.0",
+        "mdurl": "0.1.2",
+        "pydantic": "2.14.4",
+        "pydantic_core": "2.50.5",
+        "rich": "15.0.0",
+        "shellingham": "1.5.4",
+        "typer": "0.33.0",
+        "typing-inspection": "0.4.5",
+        "typing_extensions": "4.16.0"
+      },
+      "python": "3.11.12",
+      "runtime_sha256": "aa49782c8f1a6641a6535d6d9e5bbb472ef0211387481c5588e6a871a0d5dc31",
+      "system": "Darwin",
+      "version": "0.5.1",
+      "wheel_sha256": "2c12feef96718e0e223fa5fe1676af156057de8fdf0a264108ecb6cd110a5ae4"
+    },
+    {
+      "calls": [
+        {
+          "args": [
+            "-c",
+            "import runpy; print(runpy.run_path('shop.py')['total'](10, 20, 12))"
+          ],
+          "exit": 1,
+          "markers": [
+            "ValueError: Tool 'total' has variadic parameter 'prices'"
+          ],
+          "stderr_bytes": 839,
+          "stdout": ""
+        },
+        {
+          "args": [
+            "shop.py",
+            "status"
+          ],
+          "exit": 1,
+          "markers": [
+            "ValueError: Tool 'total' has variadic parameter 'prices'"
+          ],
+          "stderr_bytes": 752,
+          "stdout": ""
+        },
+        {
+          "args": [
+            "shop.py",
+            "pair",
+            "10",
+            "32"
+          ],
+          "exit": 1,
+          "markers": [
+            "ValueError: Tool 'total' has variadic parameter 'prices'"
+          ],
+          "stderr_bytes": 752,
+          "stdout": ""
+        },
+        {
+          "args": [
+            "shop.py",
+            "total",
+            "10",
+            "32"
+          ],
+          "exit": 1,
+          "markers": [
+            "ValueError: Tool 'total' has variadic parameter 'prices'"
+          ],
+          "stderr_bytes": 752,
+          "stdout": ""
+        },
+        {
+          "args": [
+            "shop.py",
+            "pair",
+            "bad",
+            "32"
+          ],
+          "exit": 1,
+          "markers": [
+            "ValueError: Tool 'total' has variadic parameter 'prices'"
+          ],
+          "stderr_bytes": 752,
+          "stdout": ""
+        }
+      ],
+      "commit": "d20283736965274ab75824d5516ba1d2cd61db9a",
+      "layout": "legacy",
+      "matched_files": 43,
+      "packages": {
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.4",
+        "Pygments": "2.21.1",
+        "annotated-doc": "0.0.7",
+        "annotated-types": "0.9.0",
+        "intpot": "0.6.0",
+        "markdown-it-py": "4.4.0",
+        "mdurl": "0.1.2",
+        "pydantic": "2.14.4",
+        "pydantic_core": "2.50.5",
+        "rich": "15.0.0",
+        "shellingham": "1.5.4",
+        "typer": "0.33.0",
+        "typing-inspection": "0.4.5",
+        "typing_extensions": "4.16.0"
+      },
+      "python": "3.11.12",
+      "runtime_sha256": "12dc43fc6c4bbe3598ae023377fa6a20cd686fee1b1096ccd0bf5982fc7bf31d",
+      "system": "Darwin",
+      "version": "0.6.0",
+      "wheel_sha256": "37909d2a4172fe435571d7e711a0264c363058c40f46836be305f6c164ad98d2"
+    },
+    {
+      "calls": [
+        {
+          "args": [
+            "-c",
+            "import runpy; print(runpy.run_path('shop.py')['total'](10, 20, 12))"
+          ],
+          "exit": 0,
+          "markers": [],
+          "stderr_bytes": 0,
+          "stdout": "42\n"
+        },
+        {
+          "args": [
+            "shop.py",
+            "status"
+          ],
+          "exit": 0,
+          "markers": [],
+          "stderr_bytes": 0,
+          "stdout": "ready\n"
+        },
+        {
+          "args": [
+            "shop.py",
+            "pair",
+            "10",
+            "32"
+          ],
+          "exit": 0,
+          "markers": [],
+          "stderr_bytes": 0,
+          "stdout": "42\n"
+        },
+        {
+          "args": [
+            "shop.py",
+            "total",
+            "10",
+            "32"
+          ],
+          "exit": 2,
+          "markers": [
+            "No such command"
+          ],
+          "stderr_bytes": 627,
+          "stdout": ""
+        },
+        {
+          "args": [
+            "shop.py",
+            "pair",
+            "bad",
+            "32"
+          ],
+          "exit": 2,
+          "markers": [
+            "valid integer"
+          ],
+          "stderr_bytes": 719,
+          "stdout": ""
+        }
+      ],
+      "commit": "d20283736965274ab75824d5516ba1d2cd61db9a",
+      "layout": "bridge",
+      "matched_files": 43,
+      "packages": {
+        "Jinja2": "3.1.6",
+        "MarkupSafe": "3.0.4",
+        "Pygments": "2.21.1",
+        "annotated-doc": "0.0.7",
+        "annotated-types": "0.9.0",
+        "intpot": "0.6.0",
+        "markdown-it-py": "4.4.0",
+        "mdurl": "0.1.2",
+        "pydantic": "2.14.4",
+        "pydantic_core": "2.50.5",
+        "rich": "15.0.0",
+        "shellingham": "1.5.4",
+        "typer": "0.33.0",
+        "typing-inspection": "0.4.5",
+        "typing_extensions": "4.16.0"
+      },
+      "python": "3.11.12",
+      "runtime_sha256": "12dc43fc6c4bbe3598ae023377fa6a20cd686fee1b1096ccd0bf5982fc7bf31d",
+      "system": "Darwin",
+      "version": "0.6.0",
+      "wheel_sha256": "37909d2a4172fe435571d7e711a0264c363058c40f46836be305f6c164ad98d2"
+    }
+  ]
+}

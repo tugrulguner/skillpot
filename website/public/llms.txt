@@ -22,6 +22,7 @@ Published v0.8.0 contains twenty-four skills, including architecture-planning, e
 - [Architecture planning — included in v0.8.0](https://github.com/tugrulguner/skillpot/blob/main/docs/architecture-planning-first-use.md): compare designs and plan verification and rollback in architecture-plan.md.
 
 - **Source only:** [Dependency upgrade](https://github.com/tugrulguner/skillpot/blob/main/docs/dependency-upgrade-first-use.md) compares resolved versions, advisory ranges and consumer checks in `dependency-upgrade.md`. It is not in v0.8.0.
+- **Source only:** [Migration planning](https://github.com/tugrulguner/skillpot/blob/main/docs/migration-planning-first-use.md) maps mixed versions, rollout gates and rollback order in `migration-plan.md`. It is not in v0.8.0.
 - **Source only:** [Flaky test investigation](https://github.com/tugrulguner/skillpot/blob/main/docs/flaky-test-investigation-first-use.md) compares a failure with its retries and records what to capture next in `flaky-test.md`. It is not in v0.8.0.
 - [Change qualification — included in v0.8.0](https://github.com/tugrulguner/skillpot/blob/main/docs/change-qualification-first-use.md): decide whether a candidate meets agreed criteria in change-qualification.md.
 - [Example regression check — included in v0.8.0](https://github.com/tugrulguner/skillpot/blob/main/docs/example-regression-check-first-use.md): map workflows to examples and paired observations in example-regression.md.

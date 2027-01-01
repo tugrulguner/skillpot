@@ -97,6 +97,8 @@ instructions grants no additional authority.
 
 **Source only:** [Dependency upgrade](docs/dependency-upgrade-first-use.md) compares resolved versions, advisory ranges and consumer checks in `dependency-upgrade.md`. It is not in v0.8.0.
 
+**Source only:** [Migration planning](docs/migration-planning-first-use.md) maps mixed versions, rollout gates and rollback order in `migration-plan.md`. It is not in v0.8.0.
+
 **Source only:** [Flaky test investigation](docs/flaky-test-investigation-first-use.md) compares a failure with its retries and records what to capture next in `flaky-test.md`. It is not in v0.8.0.
 
 ## Choose a workflow

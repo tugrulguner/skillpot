@@ -6,7 +6,7 @@ configuration that fails to start? The [worked case](../examples/migration-plann
 uses a documented Intpot registration break and an authored application to
 show why checking only the endpoints misses the decision.
 
-This design is not an installed skill. [Dependency upgrade](../skills/dependency-upgrade/SKILL.md)
+The [source implementation](../skills/migration-planning/SKILL.md) follows this design. [Dependency upgrade](../skills/dependency-upgrade/SKILL.md)
 assesses a resolution. [Architecture planning](../skills/architecture-planning/SKILL.md)
 compares designs. This procedure takes a chosen destination and specifies which
 intermediate states are safe, how to reach them and how to leave them safely.

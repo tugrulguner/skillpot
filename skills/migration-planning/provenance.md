@@ -1,0 +1,3 @@
+# Provenance
+
+Original SkillPot workflow 0.1.0, MIT. Derived from the [accepted proposal](https://github.com/tugrulguner/skillpot/blob/48c435aa639bb2bd3a9e8af99d39c3dd8fe6f426/docs/migration-planning-proposal.md). The task and four inputs mirror the [Intpot case](https://github.com/tugrulguner/skillpot/tree/48c435aa639bb2bd3a9e8af99d39c3dd8fe6f426/examples/migration-planning-proposal) byte for byte. The shop and probe are authored examples using released packages, not upstream application code or a fleet migration. No packages or worked answers are bundled. Preserve the recorded observations separately from later trials.

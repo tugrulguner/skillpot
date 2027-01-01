@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "source_commit": "c08456046140e5b0ccb6dfbcf49248a72013f964",
+  "selection_ref": "c08456046140e5b0ccb6dfbcf49248a72013f964",
+  "skill": "migration-planning",
+  "node": "v26.12.1",
+  "installer": "skills@1.7.6",
+  "agent": "codex",
+  "commands": [
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "add",
+      "https://github.com/tugrulguner/skillpot/tree/c08456046140e5b0ccb6dfbcf49248a72013f964",
+      "--skill",
+      "migration-planning",
+      "--agent",
+      "codex",
+      "--yes"
+    ],
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "list",
+      "--json"
+    ],
+    [
+      "npx",
+      "--yes",
+      "skills@1.7.6",
+      "remove",
+      "migration-planning",
+      "--agent",
+      "codex",
+      "--yes"
+    ]
+  ],
+  "placement": {
+    ".agents/skills/migration-planning": "copy"
+  },
+  "lock": {
+    "source": "tugrulguner/skillpot",
+    "ref": "c08456046140e5b0ccb6dfbcf49248a72013f964",
+    "sourceType": "github",
+    "skillPath": "skills/migration-planning/SKILL.md",
+    "computedHash": "3517ae0967e701779a45e0d3f365c2d6181bbf075815523ed58f18655272d272"
+  },
+  "listed_names": [
+    "migration-planning"
+  ],
+  "list_scope": "project",
+  "selected_removal": true,
+  "lock_cleanup": true,
+  "sibling_preserved": true,
+  "files": {
+    "SKILL.md": {
+      "source_sha256": "dce63236ab060cd45de6b24f93736c74b855fe324adc34535f0943aff3a906f2",
+      "installed_sha256": "dce63236ab060cd45de6b24f93736c74b855fe324adc34535f0943aff3a906f2"
+    },
+    "assets/checklist.md": {
+      "source_sha256": "bd86378d9c6b78fe46c37ceba268abaeeaf9999da9c7904ad2e0c17f871646cc",
+      "installed_sha256": "bd86378d9c6b78fe46c37ceba268abaeeaf9999da9c7904ad2e0c17f871646cc"
+    },
+    "assets/practice/README.md": {
+      "source_sha256": "6767a00909c7abebf5168f96d64b3a430b9e2fe7f7fabb4216794417eca0e5bd",
+      "installed_sha256": "6767a00909c7abebf5168f96d64b3a430b9e2fe7f7fabb4216794417eca0e5bd"
+    },
+    "assets/practice/inputs/check.py": {
+      "source_sha256": "90b6a083e4e09c076dd6d32070d2b1c66df2f5bf84705dfcfe883da04d0a8f00",
+      "installed_sha256": "90b6a083e4e09c076dd6d32070d2b1c66df2f5bf84705dfcfe883da04d0a8f00"
+    },
+    "assets/practice/inputs/context.md": {
+      "source_sha256": "e357247f693c46cf910c2594b51b1bc0046a5f173a533de79f1f74b9f9bd9e4d",
+      "installed_sha256": "e357247f693c46cf910c2594b51b1bc0046a5f173a533de79f1f74b9f9bd9e4d"
+    },
+    "assets/practice/inputs/observations.json": {
+      "source_sha256": "af24ac77251fe6c80f0d5e290b1166259a594e9c6fd4979d9a9b86985ce4bc54",
+      "installed_sha256": "af24ac77251fe6c80f0d5e290b1166259a594e9c6fd4979d9a9b86985ce4bc54"
+    },
+    "assets/practice/inputs/shop.py": {
+      "source_sha256": "0b72e9f840349a40d9ca477b5be4b837500e3053288c81817a66e3cc94e427be",
+      "installed_sha256": "0b72e9f840349a40d9ca477b5be4b837500e3053288c81817a66e3cc94e427be"
+    },
+    "assets/practice/task.md": {
+      "source_sha256": "16671431c207a93f40f6344e31af150da59583333becc980ec0d79db5dca183d",
+      "installed_sha256": "16671431c207a93f40f6344e31af150da59583333becc980ec0d79db5dca183d"
+    },
+    "assets/report-template.md": {
+      "source_sha256": "ae7ad14c3a9c6cea4bf5e62139af6e6158c826bcd25bbad85b3fd8016b06fea7",
+      "installed_sha256": "ae7ad14c3a9c6cea4bf5e62139af6e6158c826bcd25bbad85b3fd8016b06fea7"
+    },
+    "compatibility.md": {
+      "source_sha256": "a486c7e26159a77512217672ccc391dca09d56f5feead8313ecd519f790e2bc6",
+      "installed_sha256": "a486c7e26159a77512217672ccc391dca09d56f5feead8313ecd519f790e2bc6"
+    },
+    "provenance.md": {
+      "source_sha256": "4a41b3e551e32d4464c579554831d8f2def96deb002b1fb9d6df9286a3e3c439",
+      "installed_sha256": "4a41b3e551e32d4464c579554831d8f2def96deb002b1fb9d6df9286a3e3c439"
+    }
+  },
+  "selected_lock_names": [
+    "migration-planning"
+  ],
+  "no_global_install": true,
+  "scope": "Public immutable source; project-local filesystem distribution only. No native activation, task evaluation, or universal compatibility."
+}
