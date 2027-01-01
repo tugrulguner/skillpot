@@ -1,13 +1,13 @@
 # Release-verification: published first use
 
-`release-verification` 0.1.0 checks what was published, what users are told to select, and what the selected route delivers. It writes one six-section `release-verification.md`. It is **included in published SkillPot v0.8.0**.
+`release-verification` 0.1.0 checks what was published, what users are told to select, and what the selected route delivers. It writes one six-section `release-verification.md`. It is **included in published SkillPot v0.9.0**.
 
 ## Install only this skill
 
 With Node.js 22.20+ and Git, run in your agent's project:
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.8.0 --skill release-verification
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.9.0 --skill release-verification
 ```
 
 Select your agent in the installer. Keep the full immutable URL and explicit skill selector. Inspect existing destinations and preserve your edits before confirming an update; the installer can replace selected content. The [historical commit-pinned distribution record](release-verification-distribution.json) documents eight byte-identical files, exact source lock, project listing, selected removal and sibling preservation with the Codex project layout. This is filesystem evidence, not native loading or task efficacy.

@@ -70,8 +70,8 @@ class ArchitecturePlanningBundleTests(unittest.TestCase):
         self.assertFalse(set(actual) & {"expected/architecture-plan.md", "expected/acceptance.md"})
         url = f"https://github.com/tugrulguner/skillpot/tree/{pin}"
         guide = (ROOT / "docs/architecture-planning-first-use.md").read_text()
-        self.assertIn("npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.8.0 --skill architecture-planning\n", guide)
-        self.assertIn("included in published SkillPot v0.8.0", guide)
+        self.assertIn("npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.9.0 --skill architecture-planning\n", guide)
+        self.assertIn("included in published SkillPot v0.9.0", guide)
         self.assertEqual(receipt["commands"][0], ["npx", "--yes", "skills@1.7.6", "add", url,
                                                   "--skill", BUNDLE.name, "--agent", "codex", "--yes"])
         self.assertEqual(receipt["commands"][1:], [

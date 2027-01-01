@@ -1,17 +1,17 @@
 # Investigate a test that passed on retry
 
-`flaky-test-investigation` 0.1.0 is source only, not in published SkillPot v0.8.0.
-The current source has 27 skills; the [stable quickstart](quickstart.md) selects from 24.
+`flaky-test-investigation` 0.1.0 is included in published SkillPot v0.9.0.
+The [stable quickstart](quickstart.md) selects from the published 27-skill collection.
 
 ## Install just this skill
 
 From the intended project with Git and Node.js 22.20+ available, inspect existing project and agent skill directories first. Back up local edits and stop on a conflict: the installer can replace files. Select your agent and project scope when prompted.
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/919b755e3e3a41ba6881654fec9ebbc0545de837 --skill flaky-test-investigation
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.9.0 --skill flaky-test-investigation
 ```
 
-Keep the whole directory. Check that the project lock selects the commit above. Follow the [host setup](https://skillpot.modepot.io/host-setup/) to load the skill explicitly. To remove it after saving edits, use `npx skills@1.7.6 remove flaky-test-investigation` in the project and confirm only the intended scope and agent.
+Keep the whole directory. Check that the project lock selects `v0.9.0`. The [pre-release source receipt](flaky-test-investigation-distribution.json) records its earlier commit pin; public tag selection was verified separately in the [v0.9.0 publication record](releases/v0.9.0.md). Follow the [host setup](https://skillpot.modepot.io/host-setup/) to load the skill explicitly. To remove it after saving edits, use `npx skills@1.7.6 remove flaky-test-investigation` in the project and confirm only the intended scope and agent.
 
 ## Try the installed packet
 

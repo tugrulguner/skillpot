@@ -1,16 +1,16 @@
 # Example regression check: published first use
 
-`example-regression-check` 0.1.0 maps real consumer workflows to assertions, compares two package versions and produces `example-regression.md`. It is **included in published SkillPot v0.8.0**.
+`example-regression-check` 0.1.0 maps real consumer workflows to assertions, compares two package versions and produces `example-regression.md`. It is **included in published SkillPot v0.9.0**.
 
 ## Install only this skill
 
 Run in an owned project with Git and Node.js 22.20+ and select your agent. Inspect the destination and preserve edits before confirming: installation can replace local content.
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.8.0 --skill example-regression-check
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.9.0 --skill example-regression-check
 ```
 
-The original receipt below records the pre-release source pin, not the tag. The [publication record](releases/v0.8.0.md) covers the tag.
+The original receipt below records the pre-release source pin, not the tag. The [publication record](releases/v0.9.0.md) covers the tag.
 
 The [distribution record](example-regression-check-distribution.json) covers an isolated project-local Codex selection on macOS 26.5.2 arm64 with Node v26.12.1. All 12 files matched. The list and lock contained only this selection; removal cleared it and preserved a sibling. This does not establish automatic activation or agent task quality.
 

@@ -11,18 +11,18 @@ may require its own Python environment, dependencies or credentials.
 With Node.js 22.20+ and Git available, run this in the project where you use your agent:
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.8.0 --skill decision-brief
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.9.0 --skill decision-brief
 ```
 
 This selects decision-brief; replace its name for another published skill.
 Choose the target agent if prompted. The existing skills CLI handles the
 complete bundle and agent directories automatically. No repository clone or manual
-file placement is required. This selects one skill from the published twenty-four-skill collection.
+file placement is required. This selects one skill from the published twenty-seven-skill collection.
 
 For one selected skill and host without selection prompts:
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.8.0 --skill decision-brief --agent claude-code -y
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.9.0 --skill decision-brief --agent claude-code -y
 ```
 
 Use `cursor`, `codex` or `hermes-agent` instead of `claude-code`, or pass several
@@ -42,17 +42,15 @@ existing ecosystem tool, not a SkillPot runtime. Native host installers remain u
 The file layouts and manual steps below are advanced inspection/fallback guidance,
 not a prerequisite for ordinary installation.
 
-[v0.9.0 preparation](releases/v0.9.0.md) covers 27 skills. It is not published. Use v0.8.0 for stable installs.
-
-[v0.8.0 release record](releases/v0.8.0.md) · [Engineering examples and discussion](https://github.com/tugrulguner/skillpot/discussions/109)
+[v0.9.0 release record](releases/v0.9.0.md) · [Engineering examples and discussion](https://github.com/tugrulguner/skillpot/discussions/119)
 
 ## 1. Choose one workflow
 
-**Source only:** [Dependency upgrade](dependency-upgrade-first-use.md) compares resolved versions, advisory ranges and consumer checks in `dependency-upgrade.md`. It is not in v0.8.0.
+**New in v0.9.0:** [Dependency upgrade](dependency-upgrade-first-use.md) compares resolved versions, advisory ranges and consumer checks in `dependency-upgrade.md`.
 
-**Source only:** [Migration planning](migration-planning-first-use.md) maps mixed versions, rollout gates and rollback order in `migration-plan.md`. It is not in v0.8.0.
+**New in v0.9.0:** [Migration planning](migration-planning-first-use.md) maps mixed versions, rollout gates and rollback order in `migration-plan.md`.
 
-**Source only:** [Flaky test investigation](flaky-test-investigation-first-use.md) compares a failure with its retries and records what to capture next in `flaky-test.md`. It is not in v0.8.0.
+**New in v0.9.0:** [Flaky test investigation](flaky-test-investigation-first-use.md) compares a failure with its retries and records what to capture next in `flaky-test.md`.
 
 Start with the [task-first catalogue](../catalog/README.md):
 
@@ -73,19 +71,19 @@ In a new source location you own:
 
 ```sh
 git clone https://github.com/tugrulguner/skillpot.git skillpot-source &&
-git -C skillpot-source checkout --detach df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4 &&
+git -C skillpot-source checkout --detach a2bc648f47549344922279e508210ad3b3119e67 &&
 cd skillpot-source
 ```
 
-That immutable public revision is the published `v0.8.0` collection and includes all
-twenty-four skills, including decision-brief, document-actions, invariant-audit and performance-investigation, and their worked examples. Examples retain their
+That immutable public revision is the published `v0.9.0` collection and includes all
+twenty-seven skills, including decision-brief, document-actions, invariant-audit and performance-investigation, and their worked examples. Examples retain their
 own historical product pins; they are not new runtime evidence for these guides.
 You may choose a newer reviewed published revision, but record its exact commit; do
 not silently refresh instructions. Read the chosen `SKILL.md`, provenance, compatibility
 and complete license before granting access or running commands.
 
-The immutable v0.8.0 archive retains older setup commands that select v0.7.0 and prepublication metadata.
-Keep this selected v0.8.0 checkout when following the current guide; do not rerun older
+The immutable v0.9.0 archive retains older setup commands that select v0.8.0 and prepublication metadata.
+Keep this selected v0.9.0 checkout when following the current guide; do not rerun older
 checkout commands from tagged documentation. Current publication labels do not rewrite the archive.
 
 Copy the **whole chosen skill directory**, not just `SKILL.md`. References, scripts,
@@ -209,7 +207,7 @@ remain separate records, not prerequisites for using the documented integrations
 
 ## Try document-actions from pinned source
 
-`document-actions` version 0.1.2 is **included in published v0.8.0**.
+`document-actions` version 0.1.2 is **included in published v0.9.0**.
 The stable checkout above already contains it. If starting separately, these POSIX
 shell steps select the same release commit and copy instructions and fictional input documents only.
 They do not launch a client, install dependencies or create external tasks.
@@ -218,7 +216,7 @@ From a new source location you own:
 
 ```sh
 git clone https://github.com/tugrulguner/skillpot.git skillpot-actions-source &&
-git -C skillpot-actions-source checkout --detach df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4 &&
+git -C skillpot-actions-source checkout --detach a2bc648f47549344922279e508210ad3b3119e67 &&
 cd skillpot-actions-source
 ```
 
@@ -306,7 +304,7 @@ client or model trial is required to inspect or copy the bundle.
 
 ## Try decision-brief from reviewed source
 
-`decision-brief` version 0.1.1 is **included in published v0.8.0**.
+`decision-brief` version 0.1.1 is **included in published v0.9.0**.
 The stable instructions above already select this collection. If starting separately,
 use the same immutable release revision below. These POSIX shell steps
 copy instructions and example inputs only; they do not launch an agent, install
@@ -318,11 +316,11 @@ From a new source location you own:
 
 ```sh
 git clone https://github.com/tugrulguner/skillpot.git skillpot-decision-source &&
-git -C skillpot-decision-source checkout --detach df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4 &&
+git -C skillpot-decision-source checkout --detach a2bc648f47549344922279e508210ad3b3119e67 &&
 cd skillpot-decision-source
 ```
 
-This is the published v0.8.0 snapshot, shared with the stable checkout above.
+This is the published v0.9.0 snapshot, shared with the stable checkout above.
 Do not replace the commit with moving `main` or an older source checkout
 before copying this skill. Inspect [the procedure](../skills/decision-brief/SKILL.md),
 its linked templates, provenance, compatibility and both complete notices first.

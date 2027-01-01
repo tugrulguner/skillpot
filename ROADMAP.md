@@ -64,10 +64,10 @@ These checkboxes do not authorize merging a future change or publishing from an
 unreviewed branch. A collection release distributes instructions; it neither installs
 all skills nor changes existing user copies.
 
-Latest published collection: [v0.8.0](https://github.com/tugrulguner/skillpot/releases/tag/v0.8.0),
-at commit `df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4`. The [publication record](docs/releases/v0.8.0.md)
-covers 24 skills, including architecture planning, example regression checks and
-change qualification. Use the [current quickstart](docs/quickstart.md); the tagged
+Latest published collection: [v0.9.0](https://github.com/tugrulguner/skillpot/releases/tag/v0.9.0),
+at commit `a2bc648f47549344922279e508210ad3b3119e67`. The [publication record](docs/releases/v0.9.0.md)
+covers 27 skills, including flaky test investigation, dependency upgrades and
+migration planning. Use the [current quickstart](docs/quickstart.md); the tagged
 archive retains earlier setup commands.
 
 ## 3a. Published v0.4.0 collection
@@ -156,7 +156,7 @@ These entries do not claim completed evaluations or authorize implementation.
       against bounded source/observations; produce `invariant-audit.md` with seven report
       sections, independent expected outcomes, counterexamples and a permission-aware
       handoff. The [accepted proposal](docs/invariant-audit-proposal.md) remains unchanged.
-      First use selects v0.8.0; at the recorded qualification pin, the complete nine-file
+      First use selects v0.9.0; at the recorded qualification pin, the complete nine-file
       bundle passed isolated installer/hash/lock/list/removal/sibling checks. No formal
       proof, target execution, task-efficacy or native-runtime claim. See [first use](docs/invariant-audit-first-use.md).
 - [x] Implement `performance-investigation` 0.1.0 (published in v0.6.0): use a measured symptom, comparable
@@ -165,7 +165,7 @@ These entries do not claim completed evaluations or authorize implementation.
       qualification. Diagnosis does not silently authorize optimization or system changes.
       The [proposal and worked packet](docs/performance-investigation-proposal.md) define
       the diagnostic procedure, seven-section report and bounded integrity checks. The
-      [first-use guide](docs/performance-investigation-first-use.md) selects v0.8.0; the eleven-file bundle
+      [first-use guide](docs/performance-investigation-first-use.md) selects v0.9.0; the eleven-file bundle
       passed isolated install/hash/lock/list/removal and sibling-preservation checks at
       its recorded qualification pin.
 - [x] Implement `release-verification` 0.1.0 (published in v0.7.0): produce `release-verification.md` binding
@@ -212,20 +212,20 @@ These entries do not claim completed evaluations or authorize implementation.
       [design proposal and executed verifier trial](docs/change-qualification-proposal.md)
       and [pinned first use](docs/change-qualification-first-use.md). Installation and
       recorded decision arithmetic verified; no agent task evaluation claimed.
-### Proposed v0.9.0 workflows
+### Published v0.9.0 workflows
 
-Source implementation and proposed additions are not a release commitment.
+These three workflows first shipped in v0.9.0.
 
-- [x] Implement `flaky-test-investigation` 0.1.0 (source only, absent from v0.8.0): compare failures and passes at the same
+- [x] Implement `flaky-test-investigation` 0.1.0 (published in v0.9.0): compare failures and passes at the same
       assertion, distinguish test, environment and product explanations, and record
       the smallest discriminating check in `flaky-test.md`. A retry cannot erase
       a failure. See the [design and worked case](docs/flaky-test-investigation-proposal.md).
-- [x] Implement `dependency-upgrade` 0.1.0 (source only, absent from v0.8.0): compare current and proposed dependency graphs,
+- [x] Implement `dependency-upgrade` 0.1.0 (published in v0.9.0): compare current and proposed dependency graphs,
       advisory ranges and affected consumer paths. Record compatibility checks, unresolved
       risks and rollback in `dependency-upgrade.md`. No installs, network lookups or
       lockfile changes by default; a clean audit alone does not prove compatibility.
       See the [accepted design and website case](docs/dependency-upgrade-proposal.md).
-- [x] Implement `migration-planning` 0.1.0 (source only, absent from v0.8.0): map breaking changes to affected callers, data and
+- [x] Implement `migration-planning` 0.1.0 (published in v0.9.0): map breaking changes to affected callers, data and
       owners in `migration-plan.md`. Define rollout order, mixed-version checks, stop
       conditions and recovery before irreversible steps. Planning does not authorize
       migration, deployment or data changes. See the [accepted design and Intpot compatibility matrix](docs/migration-planning-proposal.md).

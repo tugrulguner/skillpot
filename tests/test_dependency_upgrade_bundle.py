@@ -78,8 +78,8 @@ class DependencyUpgradeBundleTests(unittest.TestCase):
         self.assertFalse(set(actual) & {"expected/dependency-upgrade.md", "expected/acceptance.md"})
         url = f"https://github.com/tugrulguner/skillpot/tree/{pin}"
         guide = (ROOT / "docs/dependency-upgrade-first-use.md").read_text()
-        self.assertEqual(re.findall(r"^npx .+$", guide, re.M), ["npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/b699a0205c7dbd9a9fb9421907a800eb58bbedad --skill dependency-upgrade"])
-        self.assertIn("not in published SkillPot v0.8.0", guide)
+        self.assertEqual(re.findall(r"^npx .+$", guide, re.M), ["npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.9.0 --skill dependency-upgrade"])
+        self.assertIn("included in published SkillPot v0.9.0", guide)
         self.assertEqual(receipt["commands"][0], ["npx", "--yes", "skills@1.7.6", "add", url,
                                                   "--skill", BUNDLE.name, "--agent", "codex", "--yes"])
         self.assertEqual(receipt["commands"][1:], [

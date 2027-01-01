@@ -1,13 +1,13 @@
 # Audit-evidence: published first use
 
-`audit-evidence` 0.1.0 produces a five-section `evidence-index.md` that maps assertions to scoped records. It tracks provenance, freshness, gaps, conflicts and omissions without certifying the underlying claims. It is **included in published SkillPot v0.8.0**.
+`audit-evidence` 0.1.0 produces a five-section `evidence-index.md` that maps assertions to scoped records. It tracks provenance, freshness, gaps, conflicts and omissions without certifying the underlying claims. It is **included in published SkillPot v0.9.0**.
 
 ## Install only this skill
 
 With Node.js 22.20+ and Git, run this in your agent's project and choose your agent when prompted:
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.8.0 --skill audit-evidence
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.9.0 --skill audit-evidence
 ```
 
 Keep the full pinned URL and exact selector. Inspect installed destinations and preserve any local edits before confirming updates; the installer can replace selected content. See the [historical commit-pinned distribution record](audit-evidence-distribution.json) for the measured Codex project filesystem placement. That record does not establish native loading or model/task efficacy.

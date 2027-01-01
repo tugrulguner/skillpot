@@ -1,16 +1,16 @@
 # Architecture planning: published first use
 
-`architecture-planning` 0.1.0 turns a design question into one `architecture-plan.md`. It is **included in published SkillPot v0.8.0**.
+`architecture-planning` 0.1.0 turns a design question into one `architecture-plan.md`. It is **included in published SkillPot v0.9.0**.
 
 ## Install only this skill
 
 With Git and Node.js 22.20+ in an owned project, run the command and choose your agent. Inspect the destination and back up edits before confirming; an update can replace local work.
 
 ```sh
-npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.8.0 --skill architecture-planning
+npx skills@1.7.6 add https://github.com/tugrulguner/skillpot/tree/v0.9.0 --skill architecture-planning
 ```
 
-The original receipt below records the pre-release source pin, not the tag. The [publication record](releases/v0.8.0.md) covers the tag.
+The original receipt below records the pre-release source pin, not the tag. The [publication record](releases/v0.9.0.md) covers the tag.
 
 The [installation receipt](architecture-planning-distribution.json) covers project-local Codex selection on macOS 26.5.2 arm64 with Node v26.12.1. All nine files matched the pinned source. Listing, lock identity, selective removal, lock cleanup and preservation of a sibling passed. This is filesystem evidence, not native activation, task evaluation or a guarantee for other hosts.
 

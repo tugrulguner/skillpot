@@ -35,11 +35,11 @@ class FieldConsistencyScopeTests(unittest.TestCase):
         self.assertFalse(list(record.rglob("*.log")), "private runner logs must not be published")
 
     def test_stable_installation_still_selects_the_published_snapshot(self):
-        self.assertIn("git clone --branch v0.8.0 --depth 1",
+        self.assertIn("git clone --branch v0.9.0 --depth 1",
                       (ROOT / "README.md").read_text())
         setup = (ROOT / "docs/quickstart.md").read_text()
         for directory in ["skillpot-source", "skillpot-actions-source", "skillpot-decision-source"]:
-            self.assertIn(f"git -C {directory} checkout --detach df0ddd0f4bfe7d9d13bd53531e39acaf86c75ca4", setup)
+            self.assertIn(f"git -C {directory} checkout --detach a2bc648f47549344922279e508210ad3b3119e67", setup)
 
 
 if __name__ == "__main__":
