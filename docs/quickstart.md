@@ -42,6 +42,8 @@ existing ecosystem tool, not a SkillPot runtime. Native host installers remain u
 The file layouts and manual steps below are advanced inspection/fallback guidance,
 not a prerequisite for ordinary installation.
 
+[v0.9.0 preparation](releases/v0.9.0.md) covers 27 skills. It is not published. Use v0.8.0 for stable installs.
+
 [v0.8.0 release record](releases/v0.8.0.md) · [Engineering examples and discussion](https://github.com/tugrulguner/skillpot/discussions/109)
 
 ## 1. Choose one workflow

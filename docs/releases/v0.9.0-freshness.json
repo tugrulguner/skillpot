@@ -1,0 +1,257 @@
+{
+  "observed_at_utc": "2027-01-01T16:39:05Z",
+  "prior_record": "v0.8.0-freshness.json",
+  "repositories": {
+    "tugrulguner/dexpot": {
+      "default_branch": "main",
+      "default_commit": "f604003c53382f63b291ce6d39a4b4021647185a",
+      "latest_release": "v0.11.2",
+      "latest_release_commit": "3fc1b457044df4b464af80a247dd2e5fc87eeec1"
+    },
+    "tugrulguner/intpot": {
+      "default_branch": "main",
+      "default_commit": "93c11b236280a2390b589599ab730e302c962407",
+      "latest_release": "v0.18.0",
+      "latest_release_commit": "05c0ab16619e756bb67fb7bd3c40f87f3521a3b3"
+    },
+    "tugrulguner/refpot": {
+      "default_branch": "main",
+      "default_commit": "42797c5aa0582cb25e2adda44113c054be5c84f9",
+      "latest_release": "v0.1.3",
+      "latest_release_commit": "3dbdeeb62d5cbd1a93b8a75ec199bb3ec3d2fe0c"
+    },
+    "tugrulguner/summonpot": {
+      "default_branch": "main",
+      "default_commit": "0eccf0ceb25483326ebf64b0bdeed868aa27ebb0",
+      "latest_release": "v0.22.0",
+      "latest_release_commit": "d2a7f78c43a06a7566da358d102dac7223083061"
+    }
+  },
+  "packages": [
+    {
+      "name": "intpot-cli",
+      "repository": "tugrulguner/intpot",
+      "checks": {
+        "held_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/intpot/470584e21ee518e983087175f217c65664bd0ec5/src/intpot/templates/skills/intpot-cli.md",
+          "sha256": "adc110824726faea7d78bf5552962033f3ebc4263c54f8296bd9227c8dcf56a0"
+        },
+        "held_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/intpot/470584e21ee518e983087175f217c65664bd0ec5/LICENSE",
+          "sha256": "55bed0650003d5599eaebb636373bf83b27e73cd75bac6b1fa513f3b74b7eb7b"
+        },
+        "default_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/intpot/93c11b236280a2390b589599ab730e302c962407/src/intpot/templates/skills/intpot-cli.md",
+          "sha256": "44517497a853e0dab97ecbeb69df3b411591709e20e7153ebcfcc17a75be08ef"
+        },
+        "default_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/intpot/93c11b236280a2390b589599ab730e302c962407/LICENSE",
+          "sha256": "55bed0650003d5599eaebb636373bf83b27e73cd75bac6b1fa513f3b74b7eb7b"
+        },
+        "release_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/intpot/05c0ab16619e756bb67fb7bd3c40f87f3521a3b3/src/intpot/templates/skills/intpot-cli.md",
+          "sha256": "abc2eaf7deb82066c37536bd30a65f6d659b918a0290ed7f9b4f46943d6e3830"
+        },
+        "release_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/intpot/05c0ab16619e756bb67fb7bd3c40f87f3521a3b3/LICENSE",
+          "sha256": "55bed0650003d5599eaebb636373bf83b27e73cd75bac6b1fa513f3b74b7eb7b"
+        }
+      },
+      "changed_since_v080": [
+        "default_guide"
+      ]
+    },
+    {
+      "name": "intpot-python",
+      "repository": "tugrulguner/intpot",
+      "checks": {
+        "held_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/intpot/470584e21ee518e983087175f217c65664bd0ec5/src/intpot/templates/skills/intpot-python.md",
+          "sha256": "12d34072bb1fc6e2e50a750e50fddf036e83c8fc261f3b2ae3e168dd0b319c01"
+        },
+        "held_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/intpot/470584e21ee518e983087175f217c65664bd0ec5/LICENSE",
+          "sha256": "55bed0650003d5599eaebb636373bf83b27e73cd75bac6b1fa513f3b74b7eb7b"
+        },
+        "default_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/intpot/93c11b236280a2390b589599ab730e302c962407/src/intpot/templates/skills/intpot-python.md",
+          "sha256": "62fe5483e26efc1ae56f69c458755192dc70ac409c82bd2b5256e091505f210f"
+        },
+        "default_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/intpot/93c11b236280a2390b589599ab730e302c962407/LICENSE",
+          "sha256": "55bed0650003d5599eaebb636373bf83b27e73cd75bac6b1fa513f3b74b7eb7b"
+        },
+        "release_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/intpot/05c0ab16619e756bb67fb7bd3c40f87f3521a3b3/src/intpot/templates/skills/intpot-python.md",
+          "sha256": "bc3533732e9ba1358d6c1ba7c358954ed0b3d01c8cd541af341e1f4bdf341223"
+        },
+        "release_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/intpot/05c0ab16619e756bb67fb7bd3c40f87f3521a3b3/LICENSE",
+          "sha256": "55bed0650003d5599eaebb636373bf83b27e73cd75bac6b1fa513f3b74b7eb7b"
+        }
+      },
+      "changed_since_v080": [
+        "default_guide"
+      ]
+    },
+    {
+      "name": "summonpot",
+      "repository": "tugrulguner/summonpot",
+      "checks": {
+        "held_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/739d980dca48657a839e8f6a19649bfb6f54da80/src/summonpot/templates/skills/summonpot.md",
+          "sha256": "6854fdfc73876d0f27fd8bbd06dfafc0c874402c03806c822f9df6a6d2345e8a"
+        },
+        "held_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/739d980dca48657a839e8f6a19649bfb6f54da80/LICENSE",
+          "sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+        },
+        "default_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/0eccf0ceb25483326ebf64b0bdeed868aa27ebb0/src/summonpot/templates/skills/summonpot.md",
+          "sha256": "a3049481bec0c1b82bca1c05d692062573a086f4fdf18206c14066232d9d322e"
+        },
+        "default_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/0eccf0ceb25483326ebf64b0bdeed868aa27ebb0/LICENSE",
+          "sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+        },
+        "release_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/d2a7f78c43a06a7566da358d102dac7223083061/src/summonpot/templates/skills/summonpot.md",
+          "sha256": "5f66a285a79566e71489062e2588e82e1f4d1daa4ba2e3f7c4cd70b5022d8670"
+        },
+        "release_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/d2a7f78c43a06a7566da358d102dac7223083061/LICENSE",
+          "sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+        }
+      },
+      "changed_since_v080": [
+        "default_guide",
+        "release_guide"
+      ]
+    },
+    {
+      "name": "summonpot-pr-review",
+      "repository": "tugrulguner/summonpot",
+      "checks": {
+        "held_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/cdaf2f76ae5aa698aeed1d4654ecdb567eb6e2d5/.claude/skills/pr-review/SKILL.md",
+          "sha256": "9b3f55cd03bb1caace2843659a502c23434b239196a884d395fbc88239143bda"
+        },
+        "held_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/cdaf2f76ae5aa698aeed1d4654ecdb567eb6e2d5/LICENSE",
+          "sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+        },
+        "default_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/0eccf0ceb25483326ebf64b0bdeed868aa27ebb0/.claude/skills/pr-review/SKILL.md",
+          "sha256": "9b3f55cd03bb1caace2843659a502c23434b239196a884d395fbc88239143bda"
+        },
+        "default_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/0eccf0ceb25483326ebf64b0bdeed868aa27ebb0/LICENSE",
+          "sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+        },
+        "release_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/d2a7f78c43a06a7566da358d102dac7223083061/.claude/skills/pr-review/SKILL.md",
+          "sha256": "9b3f55cd03bb1caace2843659a502c23434b239196a884d395fbc88239143bda"
+        },
+        "release_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/d2a7f78c43a06a7566da358d102dac7223083061/LICENSE",
+          "sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+        }
+      },
+      "changed_since_v080": []
+    },
+    {
+      "name": "summonpot-code-review",
+      "repository": "tugrulguner/summonpot",
+      "checks": {
+        "held_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/cdaf2f76ae5aa698aeed1d4654ecdb567eb6e2d5/.claude/skills/review-code/SKILL.md",
+          "sha256": "e1d954a394747da05642d376a7f12c926822f8e13c6b38d60560d0cc78e13958"
+        },
+        "held_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/cdaf2f76ae5aa698aeed1d4654ecdb567eb6e2d5/LICENSE",
+          "sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+        },
+        "default_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/0eccf0ceb25483326ebf64b0bdeed868aa27ebb0/.claude/skills/review-code/SKILL.md",
+          "sha256": "e1d954a394747da05642d376a7f12c926822f8e13c6b38d60560d0cc78e13958"
+        },
+        "default_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/0eccf0ceb25483326ebf64b0bdeed868aa27ebb0/LICENSE",
+          "sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+        },
+        "release_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/d2a7f78c43a06a7566da358d102dac7223083061/.claude/skills/review-code/SKILL.md",
+          "sha256": "e1d954a394747da05642d376a7f12c926822f8e13c6b38d60560d0cc78e13958"
+        },
+        "release_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/summonpot/d2a7f78c43a06a7566da358d102dac7223083061/LICENSE",
+          "sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+        }
+      },
+      "changed_since_v080": []
+    },
+    {
+      "name": "dexpot",
+      "repository": "tugrulguner/dexpot",
+      "checks": {
+        "held_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/dexpot/a670e626cf73e1c4b21e0529294a87f1aa83e74f/src/dexpot/templates/skills/dexpot.md",
+          "sha256": "064792cb9897483af66fa1199cbcf4be97cc3e26417533dbb87a36e471a3fa0d"
+        },
+        "held_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/dexpot/a670e626cf73e1c4b21e0529294a87f1aa83e74f/LICENSE",
+          "sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+        },
+        "default_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/dexpot/f604003c53382f63b291ce6d39a4b4021647185a/src/dexpot/templates/skills/dexpot.md",
+          "sha256": "e42a565215d26a19d9056abbaa01c3c48fb9c31604e5b11cc47fd2fd62d0ed97"
+        },
+        "default_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/dexpot/f604003c53382f63b291ce6d39a4b4021647185a/LICENSE",
+          "sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+        },
+        "release_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/dexpot/3fc1b457044df4b464af80a247dd2e5fc87eeec1/src/dexpot/templates/skills/dexpot.md",
+          "sha256": "e42a565215d26a19d9056abbaa01c3c48fb9c31604e5b11cc47fd2fd62d0ed97"
+        },
+        "release_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/dexpot/3fc1b457044df4b464af80a247dd2e5fc87eeec1/LICENSE",
+          "sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+        }
+      },
+      "changed_since_v080": []
+    },
+    {
+      "name": "refpot-database",
+      "repository": "tugrulguner/refpot",
+      "checks": {
+        "held_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/refpot/3294ce39f0e5630c660fad2e5a1e3977bf52a17f/skills/refpot-database/SKILL.md",
+          "sha256": "573ec7a855392ed58d89b5e139348af9b6f1bd4a915043aebff9bf473d307df8"
+        },
+        "held_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/refpot/3294ce39f0e5630c660fad2e5a1e3977bf52a17f/LICENSE",
+          "sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+        },
+        "default_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/refpot/42797c5aa0582cb25e2adda44113c054be5c84f9/skills/refpot-database/SKILL.md",
+          "sha256": "04af65904d548baf5752feaf205780249cbef71d7a1dc760616c47a932372adf"
+        },
+        "default_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/refpot/42797c5aa0582cb25e2adda44113c054be5c84f9/LICENSE",
+          "sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+        },
+        "release_guide": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/refpot/3dbdeeb62d5cbd1a93b8a75ec199bb3ec3d2fe0c/skills/refpot-database/SKILL.md",
+          "sha256": "04af65904d548baf5752feaf205780249cbef71d7a1dc760616c47a932372adf"
+        },
+        "release_license": {
+          "url": "https://raw.githubusercontent.com/tugrulguner/refpot/3dbdeeb62d5cbd1a93b8a75ec199bb3ec3d2fe0c/LICENSE",
+          "sha256": "44c84c4f83c7c902b4d7d96ae40b395b4a9c943c1a145e7db92928ba2f21c958"
+        }
+      },
+      "changed_since_v080": []
+    }
+  ],
+  "scope": "Guide and license byte comparisons only. Changed keys compare content to the previous observation, not to the held revision. No upstream refresh or runtime qualification."
+}

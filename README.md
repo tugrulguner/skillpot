@@ -103,6 +103,8 @@ instructions grants no additional authority.
 
 ## Choose a workflow
 
+[v0.9.0 preparation](docs/releases/v0.9.0.md) covers 27 skills. It is not published. Use v0.8.0 for stable installs.
+
 [v0.8.0 release record](docs/releases/v0.8.0.md) · [Engineering examples and discussion](https://github.com/tugrulguner/skillpot/discussions/109)
 
 **New in v0.8.0:** [Change qualification](docs/change-qualification-first-use.md) weighs correctness and end-to-end costs against agreed criteria in `change-qualification.md`.
