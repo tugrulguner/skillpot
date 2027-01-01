@@ -230,6 +230,24 @@ These three workflows first shipped in v0.9.0.
       conditions and recovery before irreversible steps. Planning does not authorize
       migration, deployment or data changes. See the [accepted design and Intpot compatibility matrix](docs/migration-planning-proposal.md).
 
+### Proposed v0.10.0 workflows
+
+These are candidates, not a release commitment. Review one design and its
+worked evidence before separately deciding whether to implement it.
+
+- [ ] `ci-failure-investigation` — use workflow definitions, job attempts and
+      logs to identify which checks actually ran and what blocked the rest.
+      Produce `ci-failure.md` with evidence and the smallest useful next check.
+      See the [proposal](docs/ci-failure-investigation-proposal.md). No implicit reruns.
+- [ ] `compatibility-audit` — compare versioned API and configuration contracts
+      with existing caller examples and supported environments. Map breaks and
+      untested combinations in `compatibility.md` before planning a migration.
+      Do not execute consumers or change dependencies without approval.
+- [ ] `rollback-planning` — work from a deployment inventory, recovery objectives
+      and restore evidence to define triggers, owners, reversal steps and checks
+      in `rollback-plan.md`. Flag irreversible writes and stop where recovery is
+      unproved. Planning does not authorize restoration or traffic changes.
+
 ### Conditional extension
 
 - [ ] Evaluate `control-evidence-map` as a later, conditional extension: first select
