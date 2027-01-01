@@ -1,0 +1,316 @@
+[
+  {
+    "conclusion": "failure",
+    "event": "push",
+    "head_sha": "c71bc4a201622bcd90e8632b2a6653003725004e",
+    "id": 43033462032,
+    "name": "CI",
+    "path": ".github/workflows/ci.yml",
+    "run_attempt": 3,
+    "attempts": [
+      {
+        "attempt": 1,
+        "jobs": [
+          {
+            "conclusion": "success",
+            "id": 130566124265,
+            "name": "checks (py3.13)",
+            "steps": []
+          },
+          {
+            "conclusion": "success",
+            "id": 130566124668,
+            "name": "checks (py3.14)",
+            "steps": []
+          },
+          {
+            "conclusion": "success",
+            "id": 130566124728,
+            "name": "checks (py3.11)",
+            "steps": []
+          },
+          {
+            "conclusion": "success",
+            "id": 130566125100,
+            "name": "checks (py3.12)",
+            "steps": []
+          },
+          {
+            "conclusion": "failure",
+            "id": 130566125170,
+            "name": "browser / website",
+            "steps": [
+              [
+                "Run npm run build",
+                "success"
+              ],
+              [
+                "Run node node_modules/@playwright/test/cli.js install --with-deps chromium",
+                "failure"
+              ],
+              [
+                "Run npm run test:browser",
+                "skipped"
+              ]
+            ],
+            "log_fragments": [
+              "2026-11-11T13:54:58.7615446Z c71bc4a201622bcd90e8632b2a6653003725004e",
+              "2026-11-11T14:05:11.0558246Z E: Failed to fetch https://security.ubuntu.com/ubuntu/pool/universe/x/xfonts-scalable/xfonts-scalable_1.0.3-1.3build1_all.deb  Temporary failure resolving 'security.ubuntu.com'",
+              "2026-11-11T14:05:11.0576856Z Error: Installation process exited with code: 100",
+              "2026-11-11T14:05:11.0698142Z ##[error]Process completed with exit code 1."
+            ]
+          },
+          {
+            "conclusion": "failure",
+            "id": 130571661885,
+            "name": "verify",
+            "steps": [
+              [
+                "Require all verification jobs to succeed",
+                "failure"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "attempt": 2,
+        "jobs": [
+          {
+            "conclusion": "failure",
+            "id": 130572221291,
+            "name": "browser / website",
+            "steps": [
+              [
+                "Run npm run build",
+                "success"
+              ],
+              [
+                "Run node node_modules/@playwright/test/cli.js install --with-deps chromium",
+                "failure"
+              ],
+              [
+                "Run npm run test:browser",
+                "skipped"
+              ]
+            ],
+            "log_fragments": [
+              "2026-11-11T14:06:17.3004353Z c71bc4a201622bcd90e8632b2a6653003725004e",
+              "2026-11-11T14:16:38.3788231Z E: Failed to fetch https://security.ubuntu.com/ubuntu/pool/universe/x/xfonts-scalable/xfonts-scalable_1.0.3-1.3build1_all.deb  Temporary failure resolving 'security.ubuntu.com'",
+              "2026-11-11T14:16:38.3809796Z Error: Installation process exited with code: 100",
+              "2026-11-11T14:16:38.3926762Z ##[error]Process completed with exit code 1."
+            ]
+          },
+          {
+            "conclusion": "success",
+            "id": 130572224426,
+            "name": "checks (py3.14)",
+            "steps": []
+          },
+          {
+            "conclusion": "success",
+            "id": 130572225263,
+            "name": "checks (py3.11)",
+            "steps": []
+          },
+          {
+            "conclusion": "success",
+            "id": 130572314561,
+            "name": "checks (py3.13)",
+            "steps": []
+          },
+          {
+            "conclusion": "success",
+            "id": 130572314908,
+            "name": "checks (py3.12)",
+            "steps": []
+          },
+          {
+            "conclusion": "failure",
+            "id": 130578586736,
+            "name": "verify",
+            "steps": [
+              [
+                "Require all verification jobs to succeed",
+                "failure"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "attempt": 3,
+        "jobs": [
+          {
+            "conclusion": "failure",
+            "id": 130579579223,
+            "name": "browser / website",
+            "steps": [
+              [
+                "Run npm run build",
+                "success"
+              ],
+              [
+                "Run node node_modules/@playwright/test/cli.js install --with-deps chromium",
+                "failure"
+              ],
+              [
+                "Run npm run test:browser",
+                "skipped"
+              ]
+            ],
+            "log_fragments": [
+              "2026-11-11T14:19:28.0195159Z c71bc4a201622bcd90e8632b2a6653003725004e",
+              "2026-11-11T14:29:50.1113975Z E: Failed to fetch https://security.ubuntu.com/ubuntu/pool/universe/x/xfonts-scalable/xfonts-scalable_1.0.3-1.3build1_all.deb  Temporary failure resolving 'security.ubuntu.com'",
+              "2026-11-11T14:29:50.1131394Z Error: Installation process exited with code: 100",
+              "2026-11-11T14:29:50.1239874Z ##[error]Process completed with exit code 1."
+            ]
+          },
+          {
+            "conclusion": "success",
+            "id": 130579580999,
+            "name": "checks (py3.13)",
+            "steps": []
+          },
+          {
+            "conclusion": "success",
+            "id": 130579581420,
+            "name": "checks (py3.14)",
+            "steps": []
+          },
+          {
+            "conclusion": "success",
+            "id": 130579661211,
+            "name": "checks (py3.11)",
+            "steps": []
+          },
+          {
+            "conclusion": "success",
+            "id": 130579667464,
+            "name": "checks (py3.12)",
+            "steps": []
+          },
+          {
+            "conclusion": "failure",
+            "id": 130585514058,
+            "name": "verify",
+            "steps": [
+              [
+                "Require all verification jobs to succeed",
+                "failure"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "conclusion": "success",
+    "event": "push",
+    "head_sha": "27ab3af9489887f37088cb9dd591821b2cba05df",
+    "id": 43040174437,
+    "name": "CI",
+    "path": ".github/workflows/ci.yml",
+    "run_attempt": 1,
+    "attempts": [
+      {
+        "attempt": 1,
+        "jobs": [
+          {
+            "conclusion": "success",
+            "id": 130589535101,
+            "name": "checks (py3.13)",
+            "steps": []
+          },
+          {
+            "conclusion": "success",
+            "id": 130589535662,
+            "name": "checks (py3.12)",
+            "steps": []
+          },
+          {
+            "conclusion": "success",
+            "id": 130589535679,
+            "name": "checks (py3.14)",
+            "steps": []
+          },
+          {
+            "conclusion": "success",
+            "id": 130589535768,
+            "name": "checks (py3.11)",
+            "steps": []
+          },
+          {
+            "conclusion": "success",
+            "id": 130589536402,
+            "name": "browser / website",
+            "steps": [
+              [
+                "Run npm run build",
+                "success"
+              ],
+              [
+                "Run npm run test:browser",
+                "success"
+              ]
+            ]
+          },
+          {
+            "conclusion": "success",
+            "id": 130590302220,
+            "name": "verify",
+            "steps": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "conclusion": "failure",
+    "event": "push",
+    "head_sha": "27ab3af9489887f37088cb9dd591821b2cba05df",
+    "id": 43040174398,
+    "name": "Deploy website",
+    "path": ".github/workflows/deploy-website.yml",
+    "run_attempt": 1,
+    "attempts": [
+      {
+        "attempt": 1,
+        "jobs": [
+          {
+            "conclusion": "failure",
+            "id": 130589536405,
+            "name": "deploy",
+            "steps": [
+              [
+                "Check canonical repository sources",
+                "failure"
+              ],
+              [
+                "Run npm run build",
+                "skipped"
+              ],
+              [
+                "Run npm run test:browser",
+                "skipped"
+              ],
+              [
+                "Deploy the verified static artifact",
+                "skipped"
+              ],
+              [
+                "Verify public content after DNS and TLS propagation",
+                "skipped"
+              ]
+            ],
+            "log_fragments": [
+              "2026-11-11T14:37:44.2229562Z Could not fetch URL https://pypi.org/simple/pyyaml/: There was a problem confirming the ssl cert",
+              "2026-11-11T14:37:44.2358376Z ERROR: No matching distribution found for PyYAML==6.0.3"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
